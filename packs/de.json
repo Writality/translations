@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "11b7a6ec1117-de",
-  "sourceRevision": "11b7a6ec1117b64459fbfed3538b2b920a49eafd",
+  "version": "64661ed90eb4-de",
+  "sourceRevision": "64661ed90eb4f173bf5b0ed992107b63080986b4",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -204,6 +204,7 @@
       "seasonDatePicker": {
         "cancelSelection": "Auswahl aufheben",
         "clearDates": "Daten leeren",
+        "dayLabel": "{{month}} {{day}}",
         "loading": "Lade Jahreszeiten-Auswahl...",
         "noMonths": "Keine Monate",
         "pickEnd": "Ende auswählen",
@@ -215,6 +216,7 @@
         "configureMonthsFirst": "Konfiguriere zuerst die Monate",
         "description": "Konfiguriere Jahreszeiten.",
         "loading": "Lade Jahreszeiten...",
+        "newSeason": "New season",
         "pickRange": "Auswahlbereich",
         "season": "Jahreszeit",
         "seasonNamePlaceholder": "Jahreszeit-Name"
@@ -261,6 +263,124 @@
       "name": "{{appName}}"
     },
     "footer": {
+      "appStatusLabel": "{{appName}} status",
+      "online": {
+        "offline": "Offline",
+        "idle": "Nothing in progress",
+        "notInUse": "{{appName}} isn’t using the network right now.",
+        "offlineDetail": "You're offline, but don't worry. Writality works perfectly offline",
+        "usingNetwork": "Using the network",
+        "active": "{{appName}} is {{activities}}.",
+        "activity": {
+          "account": "connecting your username",
+          "update-check": "checking for updates",
+          "update-download": "downloading an update",
+          "update-count": "counting a completed update",
+          "music": "fetching music",
+          "language": "fetching language packs",
+          "link-preview": "loading a link preview"
+        }
+      },
+      "sync": {
+        "syncing": "Syncing",
+        "upToDate": "Up to date",
+        "upToDateDetail": "You're all synced up!",
+        "aloneDetail": "No other computer has synced this workspace yet.",
+        "changesWaiting": "Changes not synced yet",
+        "changesWaitingDetail": "They go to the sync folder when you pause writing.",
+        "saved": "Saved to the sync folder",
+        "savedDetail_one": "{{devices}} hasn’t loaded the latest changes yet.",
+        "savedDetail_other": "{{devices}} haven’t loaded the latest changes yet.",
+        "offTitle": "Sync is off",
+        "rightNow": "Right now",
+        "path": {
+          "label": "Where your changes are",
+          "waiting": "Changes waiting",
+          "saving": "Saving…",
+          "saved": "Saved {{date}}",
+          "nothingNew": "Nothing new to save",
+          "syncs": "Syncs between computers",
+          "syncFolder": "Sync folder",
+          "readsFolder": "Your other computers read this folder",
+          "offline": "Offline: sends once you reconnect",
+          "notYet": "Hasn’t loaded your latest changes",
+          "hasLatest": "Has your latest changes"
+        },
+        "publishing": "Saving this computer’s changes to the sync folder",
+        "adopting": "Loading changes from another computer",
+        "changedWhileLoading": "A change was saved here while loading, so nothing was replaced. Sync will check again shortly.",
+        "readyTitle": "Changes ready to load",
+        "replacedWhileLoading": "{{device}} saved again, so the newer changes are checked before loading.",
+        "ready": "Changes from {{device}} are ready to load.",
+        "readyRestored": "Changes from {{device}} are ready to load, including a backup from {{date}} that was restored there.",
+        "installedRestoreTitle": "Loaded a restored backup",
+        "installedRestore": "{{device}} restored a backup from {{date}}, so this computer now has that version. Your previous version was saved as a backup first.",
+        "restorePrevious": {
+          "action": "Restore previous version",
+          "confirm": "Bring back the version this computer had before the backup from {{device}} arrived? The current version is saved as a backup first. Then {{appName}} restarts."
+        },
+        "attentionTitle": "Sync needs attention",
+        "chooseWorkspace": "This sync folder holds several workspaces. Choose the one to use on this computer in sync settings.",
+        "workspaceCopy": "This workspace last synced from another folder on this computer. Say in sync settings whether it moved here or is a separate copy.",
+        "diverged": "This computer and {{device}} both have changes the other lacks.",
+        "divergedUnrelated": "This computer and {{device}} have versions of this workspace that share no history.",
+        "needsUpdate": "Changes from {{device}} need a newer version of {{appName}}.",
+        "loadFailed": "Could not load the changes from {{device}}.",
+        "editorSavesPending": "Your latest text is still saving. Try again in a moment.",
+        "withNetwork": "{{detail}} ({{network}})",
+        "action": {
+          "load": "Load changes",
+          "choose": "Choose a version"
+        },
+        "thisComputer": "This computer",
+        "alsoOpen": "Also open",
+        "hasYourChanges": "Has your changes from {{date}}",
+        "deviceRetired": "Inactive",
+        "syncNow": "Sync now",
+        "syncNowFailed": "Could not sync. Your work on this computer is unchanged.",
+        "syncedNow": "Sync finished.",
+        "syncingNow": "Syncing…",
+        "settings": "Sync settings",
+        "setUp": "Set up sync",
+        "choose": {
+          "title": "Choose which version to keep",
+          "description": "This computer and {{device}} both changed this workspace since they last synced. {{device}} saved its version on {{date}}.",
+          "descriptionUnrelated": "This computer and {{device}} have versions of this workspace that share no history, so {{appName}} cannot show what changed on each. {{device}} saved its version on {{date}}.",
+          "keepThis": "Keep this computer’s version",
+          "keepThisDetail": "The version from {{device}} is saved here as a backup, and {{device}} loads this one.",
+          "keeping": "Keeping this computer’s version…",
+          "loadOther": "Load the version from {{device}}",
+          "loadOtherDetail": "This computer’s version is saved as a backup, and the window reloads.",
+          "loading": "Loading the version from {{device}}…",
+          "later": "Decide later",
+          "kept": "Kept this computer’s version. The version from {{device}} is saved as a backup.",
+          "replaced": "{{device}} saved again while you were choosing, so nothing changed.",
+          "arriving": "The version from {{device}} is still arriving in the sync folder. Try again in a moment.",
+          "changedHere": "A change was saved while loading, so nothing was replaced. Try again.",
+          "failed": "Could not choose a version. Nothing was changed.",
+          "summaryEdited": "Edited {{names}}",
+          "summaryEditedMore": "Edited {{names}} and {{more}} more",
+          "summaryCreated_one": "1 new item",
+          "summaryCreated_other": "{{count}} new items",
+          "summaryDeleted_one": "1 deleted item",
+          "summaryDeleted_other": "{{count}} deleted items",
+          "summaryStructured": "Other workspace changes"
+        },
+        "problem": {
+          "no-folder": "No sync folder chosen",
+          "folder-unavailable": "Sync folder unavailable",
+          "permission-denied": "{{appName}} cannot write to the sync folder",
+          "disk-full": "The sync folder’s drive is full",
+          "publish-failed": "Could not save this computer’s changes to the sync folder",
+          "snapshot-invalid": "Changes from another computer failed verification and were not loaded",
+          "media-missing": "Changes from another computer wait for media files missing from the sync folder. Opening {{appName}} on that computer adds them",
+          "pull-failed": "Could not read changes from other computers"
+        },
+        "unavailableDetail": {
+          "no-folder": "Choose a folder in sync settings to start syncing.",
+          "folder-unavailable": "Check that the folder’s drive or sync app is available."
+        }
+      },
       "spellcheckEnabled": "Rechtschreibprüfung aktiviert",
       "spellcheckLanguageStatus": "Rechtschreibprüfsprache: {{language}}{{state}}",
       "spellcheckDisabledState": ", ausgeschaltett",
@@ -495,7 +615,43 @@
         "backgroundImage": "Hintergrundbild",
         "headerImage": "Bild der Kopfzeile",
         "selectProjectToManage": "Wähle oder erstelle ein Projekt zur Verwaltung von {{item}}.",
-        "noSearchMatches": "Kein {{item}} entspricht deiner Suche."
+        "noSearchMatches": "Kein {{item}} entspricht deiner Suche.",
+        "background": "Background",
+        "openFullscreen": "Open fullscreen",
+        "spellcheck": "Spellcheck",
+        "editorAppearance": "Editor appearance",
+        "editorSettings": "Editor settings",
+        "today": "Today",
+        "end": "End",
+        "pageOf": "Page {{page}} of {{total}}",
+        "previousPage": "Previous page",
+        "nextPage": "Next page",
+        "textColor": "Text colour",
+        "home": "Home",
+        "untitled": "Untitled",
+        "recent": "Recent",
+        "saveChanges": "Save changes",
+        "typeName": "Type name",
+        "nameRequired": "Name is required",
+        "chooseTypeIcon": "Choose type icon",
+        "chooseTypeColor": "Choose type color",
+        "descriptionOptional": "Description (optional)",
+        "readMore": "Read more",
+        "connections": "Connections",
+        "moreActions": "More actions",
+        "writingActivity": "Writing activity",
+        "activeWritingDays": "Active writing days",
+        "dimensions": "Dimensions",
+        "pause": "Pause",
+        "duplicate": "Duplicate",
+        "openSegment": "Open segment",
+        "theme": "Theme",
+        "projects": "Projects",
+        "chooseFolder": "Choose folder",
+        "changeFolder": "Change…",
+        "showFolder": "Show folder",
+        "chooseFiles": "Choose files",
+        "creatingConcept": "Creating concept…"
       },
       "actions": "Aktionen",
       "type": "Typ",
@@ -523,6 +679,9 @@
       "workspaceName": "Arbeitsbereichsname",
       "fontSize": "Schriftgröße",
       "justify": "Blocksatz",
+      "left": "Links",
+      "center": "Zentriert",
+      "right": "Right",
       "long": "Lang",
       "position": "Position",
       "eras": "Ären",
@@ -532,7 +691,9 @@
       "conceptName": "Konzeptname",
       "words": "Wörter",
       "count": {
-        "imported": "{{count}} importiert"
+        "imported": "{{count}} importiert",
+        "words_one": "{{count, number}} word",
+        "words_other": "{{count, number}} words"
       },
       "status": {
         "importing": "Importieren"
@@ -545,8 +706,10 @@
         "closeInspector": "Prüfer schließen",
         "inspector": "Prüfer"
       },
-      "left": "Links",
-      "center": "Zentriert"
+      "tryAgain": "Try again",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "zoom": "Zoom"
     },
     "table": {
       "clearFilter": "Filter löschen",
@@ -620,6 +783,7 @@
       "editor": {
         "fontFamily": "Schriftart",
         "moreFormattingOptions": "Weitere Formatierungsoptionen",
+        "heading": "Heading",
         "bold": "Fett",
         "italic": "Kursiv",
         "underline": "Unterstrichen",
@@ -711,6 +875,7 @@
       "volume": "Lautstärke",
       "mute": "Stummen",
       "unmute": "Endsummen",
+      "seekHint": "Drag or use the arrow keys to seek",
       "timeOfDuration": "{{time}} von {{duration}}",
       "skippedUnplayable": "Einen Titel übersprungen, der nicht abgespielt werden konnte.",
       "imageCredit": "Bildnachweis: {{attribution}}"
@@ -753,6 +918,12 @@
         "title": "Automatische Sicherung konnte nicht abgeschlossen werden",
         "description": "Deine Texte sind weiterhin verfügbar, aber {{appName}} konnte beim Start kein automatisches Backup erstellen. {{reason}}"
       },
+      "migrationWithoutBackup": {
+        "title": "This workspace was upgraded but it couldn't create a backup 🫪",
+        "description": "{{appName}} moved this workspace’s database to a newer format and couldn’t make a verified backup first. Your writing is here and intact, but the upgrade cannot be undone. Make a backup now so you have a recovery point.",
+        "withReason": "{{appName}} moved this workspace’s database to a newer format and couldn’t make a verified backup first: {{reason}} Your writing is here and intact, but the upgrade cannot be undone. Make a backup now so you have a recovery point.",
+        "backUpNow": "Back up now"
+      },
       "readableBackup": {
         "title": "Lesbare Sicherungen werden nicht aktualisiert",
         "description": "Deine Texte sind in {{appName}} sicher, aber die lesbaren Kopien in deinem Backup-Ordner sind möglicherweise nicht mehr auf dem neuesten Stand. {{reason}}",
@@ -763,7 +934,67 @@
         "description": "{{appName}} kann Markdown- oder Word-Kopien dieses Projekts in einem Ordner deiner Wahl speichern, damit deine Texte auch außerhalb der App lesbar bleiben.",
         "setUp": "Einrichten",
         "dontRemind": "Erinnere mich nicht daran."
+      },
+      "offComputerBackup": {
+        "title": "Your backups are only on this computer",
+        "description": "If this computer stops working, your daily backups are lost with it. Choose a folder that iCloud Drive, OneDrive, Google Drive or Dropbox syncs, and {{appName}} copies your two newest daily backups there.",
+        "chooseFolder": "Choose backup folder",
+        "dontRemind": "It’s backed up another way"
+      },
+      "backupCopyProblem": {
+        "title": "Your newest backup has no copy outside the workspace",
+        "folderUnavailable": "{{appName}} can’t reach {{folder}}. The daily backup is still in the workspace. Reconnect the folder and copy again, or choose another folder.",
+        "copyBehind": "The newest daily backup wasn’t copied to {{folder}}. It is still in the workspace. Copy again, or choose another folder.",
+        "settings": "Backup settings",
+        "copyFailed": "Could not copy backups to that folder."
+      },
+      "syncConflict": {
+        "title": "Changes to {{name}} from {{device}}",
+        "description": "Both computers edited the same passage. Your version is open, and {{device}}’s changes were saved as the “{{branch}}” branch.",
+        "compare": "Compare & merge"
+      },
+      "syncIgnored": {
+        "title_one": "A file in the sync folder was skipped",
+        "title_other": "{{count}} files in the sync folder were skipped",
+        "description_one": "{{files}} is not a {{appName}} snapshot, perhaps a copy your sync app made after a conflict. {{appName}} leaves it alone and loads nothing from it.",
+        "description_other": "{{files}} and {{more}} more are not {{appName}} snapshots, perhaps copies your sync app made after a conflict. {{appName}} leaves them alone and loads nothing from them.",
+        "descriptionAllNamed_one": "{{files}} is not a {{appName}} snapshot, perhaps a copy your sync app made after a conflict. {{appName}} leaves it alone and loads nothing from it.",
+        "descriptionAllNamed_other": "{{files}} are not {{appName}} snapshots, perhaps copies your sync app made after a conflict. {{appName}} leaves them alone and loads nothing from them."
       }
+    },
+    "ornaments": {
+      "marks": {
+        "sparkle": "Sparkle",
+        "star": "Star",
+        "asterisk": "Asterisk",
+        "diamond": "Diamond",
+        "dot": "Dot",
+        "blossom": "Blossom",
+        "leaf": "Leaf",
+        "laurel": "Laurel",
+        "feather": "Feather",
+        "moon": "Moon",
+        "sun": "Sun",
+        "rose": "Rose"
+      },
+      "lines": {
+        "straight": "Straight",
+        "double": "Double",
+        "dashed": "Dashed",
+        "dotted": "Dotted",
+        "beaded": "Beaded",
+        "echo": "Echo",
+        "swell": "Swell",
+        "none": "No line"
+      },
+      "noMark": "No mark",
+      "searchMarks": "Search marks",
+      "moreMarks": "More marks",
+      "moreMarksCurrent": "More marks: {{mark}}",
+      "noMarksFound": "No marks found",
+      "loadMoreMarks": "Show more ({{count}} remaining)",
+      "loadingMarks": "Loading marks…",
+      "loadMarksFailed": "Could not load marks"
     },
     "concept": {
       "typeDialog": {
@@ -1023,9 +1254,26 @@
         "description": "Legen Sie ein Wortziel und eine Frist fest, um das erforderliche tägliche Tempo im Blick zu behalten.",
         "wordGoal": "Wortziel",
         "remainingWords": "Verbleibende Wörter",
-        "complete": "Ziel erreicht."
+        "complete": "Ziel erreicht.",
+        "analyticsStartDate": "Analytics start date",
+        "analyticsStartDatePlaceholder": "All activity",
+        "analyticsStartDateHint": "Activity before this date is hidden from analytics. Your manuscript word count stays the same."
       },
       "smartGraph": {
+        "title": "Writing pace",
+        "period": "Writing pace period",
+        "nextPeriods": {
+          "week": "Next 7 days",
+          "month": "Next 30 days",
+          "year": "Next year"
+        },
+        "windowChart": "Net words since the start of today",
+        "writtenToday": "Net words today",
+        "writtenTodayTotal": "Net words today · {{words}}",
+        "windowTarget": "Aim for {{words}} more words in the next {{count}} days.",
+        "windowProjection": "At your current pace, you could add {{words}} words in the next {{count}} days.",
+        "windowSchedule_one": "{{words}} words per active writing day · {{count}} scheduled day",
+        "windowSchedule_other": "{{words}} words per active writing day · {{count}} scheduled days",
         "writtenSoFar": "Bisher geschrieben",
         "onTimePace": "Pünktlichkeitsrate",
         "currentPace": "Ihr aktuelles Tempo",
@@ -1058,22 +1306,36 @@
       },
       "progress": {
         "period": "Aktivitätszeitraum",
+        "shortPeriod": "Period",
         "periods": {
           "week": "Letzten 7 Tage",
           "month": "Letzten 30 Tage",
           "year": "Letzten 365 Tage",
           "all": "Gesamt"
         },
+        "shortPeriods": {
+          "week": "7d",
+          "month": "30d",
+          "year": "1y"
+        },
+        "shortMetrics": {
+          "wordsAdded": "Added",
+          "wordsRemoved": "Removed",
+          "netWords": "Net"
+        },
         "wordsAdded": "Wort hinzugefügt",
         "wordsRemoved": "Wörter entfernt",
         "netWords": "Nettowörter",
         "dailyAverage": "Nettowörter / Tag",
+        "wordsPerActiveDay": "Words / active day",
         "activeDays": "Aktive Tage",
         "segmentsTouched": "Betroffene Segmente",
         "conceptsCreated": "Neues Konzept",
         "bestDay": "Bester Tag (Wörter hinzugefügt)",
         "activityChart": "Wörter hinzugefügt und entfernt im Laufe der Zeit",
         "bySegment": "Aktivität nach Segment",
+        "segmentPeriod": "Segment activity period",
+        "segmentUnavailable": "Segment activity could not be loaded.",
         "distribution": "Segmentverteilung",
         "otherSegments": "Andere Segmente",
         "unavailableSegment": "Gelöschtes Segment #{{id}}",
@@ -1088,7 +1350,9 @@
       "libraryView": "Bibliotheksansicht",
       "bookshelfView": "Bücherregalansicht",
       "classicView": "Klassische Ansicht",
+      "mountains": "Mountains",
       "templateStory": "Vorlagengeschichte",
+      "toggleArchiveShelf": "Toggle archive",
       "noArchivedProjects": "Keine Projekte archiviert",
       "moveEarlier": "Nach vorne verschieben",
       "moveLater": "Nach hinten verschieben",
@@ -1106,6 +1370,8 @@
       "customizeBookEllipsis": "Buch anpassen…",
       "resetBookAppearance": "Auf Standard zurücksetzen",
       "bookMarks": "Markierungen",
+      "bookRuleLine": "Rule line",
+      "bookRuleMark": "Rule mark",
       "bookMarkSlot": "Platzierung von Ornamenten",
       "bookMarkSlots": {
         "frame": "Rahmen",
@@ -1187,7 +1453,13 @@
     },
     "timer": {
       "completeDescription": "Kleine Glocke, großer Fortschritt. Atme tief durch und mach weiter, wenn du bereit bist.",
-      "completeTitle": "Wow, das hast du wirklich geschafft!"
+      "completeTitle": "Wow, das hast du wirklich geschafft!",
+      "editHint": "Click to edit",
+      "minutes": "Minutes",
+      "rulerLabel": "Timer duration in minutes",
+      "runningHint": "Timer is running",
+      "seconds": "Seconds",
+      "startTimer": "Start timer"
     },
     "editor": {
       "image": {
@@ -1265,7 +1537,11 @@
         "addToDictionary": "Zum Wörterbuch hinzufügen"
       },
       "alignment": {
-        "trigger": "Textausrichtung"
+        "trigger": "Textausrichtung",
+        "firstLineIndent": {
+          "indent": "Indent first line",
+          "flush": "No indent"
+        }
       },
       "contextMenu": {
         "undo": "Rückgängig",
@@ -1307,7 +1583,12 @@
         "setDefaultFontSize": "{{size}} als Standard festlegen"
       },
       "divider": {
+        "style": "Divider style",
+        "line": "Divider line",
         "color": "Farbe des Trennelements",
+        "lineColor": "Line",
+        "markColor": "Mark",
+        "sameAsLine": "Same as line",
         "delete": "Trenner löschen"
       },
       "shareSnippet": {
@@ -1346,6 +1627,8 @@
         "restoreRule": "{{rule}} wiederherstellen",
         "loadingPreferences": "Grammatikeinstellungen werden geladen…"
       },
+      "unsupportedDocument": "Read-only preview. This version of Writality can’t edit some of the saved content. The original document is preserved.",
+      "unsupportedRestore": "This version of Writality can’t edit some of the content in this revision.",
       "recovery": {
         "message_one": "{{appName}} hat {{count}} Wort, das nicht gespeichert werden konnte, beibehalten ({{time}}).",
         "message": "{{appName}} hat {{count}} Wörter beibehalten, die um {{time}} nicht gespeichert werden konnten.",
@@ -1356,6 +1639,8 @@
         "discardDescription": "Dadurch wird die Kopie des Textes, die nicht gespeichert werden konnte, dauerhaft gelöscht. Der aktuell im Editor befindliche Text ist davon nicht betroffen.",
         "discardFailed": "Ungespeicherter Text konnte nicht verworfen werden.",
         "discarding": "Verwerfen…",
+        "otherBranch": "{{appName}} kept unsaved text for the branch “{{name}}”. Open that branch to restore or discard it.",
+        "openBranch": "Open branch",
         "conflict": "Dieser Text wurde an anderer Stelle geändert, daher wurden Ihre letzten Bearbeitungen nicht darüber gespeichert. Der Editor zeigt nun den gespeicherten Text an; Ihre Bearbeitungen werden darüber bereitgehalten, damit Sie sie wiederherstellen oder verwerfen können."
       },
       "closeGuard": {
@@ -1410,11 +1695,19 @@
       "textWeight": "Schriftstärke",
       "titleWeight": "Titelstärke",
       "textAlign": "Textausrichtung",
+      "titleAlign": "Title align",
       "backgroundColor": "Hintergrundfarbe",
       "showScrollbar": "Scrollleiste anzeigen",
       "showBubbleMenu": "Blasenmenü anzeigen",
       "showDocumentOutline": "Dokumentgliederung anzeigen",
       "showReferences": "Referenzen und Backlinks anzeigen",
+      "paragraphIndent": "Paragraph indent",
+      "paragraphIndentSize": "Indent size",
+      "paragraphIndentRules": {
+        "none": "Off",
+        "book": "Book style",
+        "all": "Every paragraph"
+      },
       "typewriterMode": "Schreibmaschinenmodus",
       "dimMode": "Abgedunkelter Modus",
       "typewriterBlur": "Schreibmaschinenunschärfe",
@@ -1466,8 +1759,18 @@
         "quotes": "Zitate",
         "raya": "Raya"
       },
+      "dimScope": "Keep in focus",
+      "dimScopes": {
+        "block": "Paragraph",
+        "sentence": "Sentence"
+      },
       "blur": "Weichzeichnung",
       "fit": "Anpassen",
+      "imageSize": {
+        "cover": "Cover",
+        "contain": "Contain",
+        "auto": "Original"
+      },
       "opacity": "Deckkraft",
       "positionX": "Position X",
       "positionY": "Position Y",
@@ -1566,6 +1869,42 @@
           "semibold": "Semibold (600)",
           "bold": "Bold (700)"
         }
+      },
+      "panel": {
+        "label": "Manuscript",
+        "pin": "Keep manuscript open",
+        "close": "Close manuscript",
+        "name": "Manuscript name",
+        "sections": {
+          "front_matter": "Front matter",
+          "body": "Body",
+          "back_matter": "Back matter"
+        },
+        "toggleSection": "Show or hide {{section}}",
+        "emptySection": "Drop a segment here",
+        "meta": {
+          "words": "{{words}} words",
+          "titlePage": "Title page",
+          "titleHidden": "Title hidden"
+        },
+        "space": {
+          "quarter_1": "Quarter page of space",
+          "quarter_2": "Half page of space",
+          "quarter_3": "Three quarters page of space",
+          "page_break": "Page break"
+        },
+        "dragGhost": "Insert segment",
+        "empty": {
+          "title": "No manuscript yet"
+        }
+      },
+      "reader": {
+        "mode": "Reader mode",
+        "switchManuscript": "Switch manuscript",
+        "scroll": "Scroll",
+        "page": "Page",
+        "missing": "This manuscript no longer exists.",
+        "loading": "Loading manuscript…"
       }
     },
     "mapEditor": {
@@ -1859,7 +2198,11 @@
       "listStyle": {
         "label": "Farbe auflisten",
         "calm": "Entspannt",
-        "colorful": "Farbenfroh"
+        "colorful": "Farbenfroh",
+        "segments": "Segments",
+        "concepts": "Concepts",
+        "folders": "Folders",
+        "types": "Types"
       },
       "tags": {
         "menuLabel": "Optionen zur Sichtbarkeit von Stichwörtern für {{scope}}",
@@ -1949,6 +2292,8 @@
         "entry": {
           "hideSegmentTitle": "Segmenttitel ausblenden",
           "showSegmentTitle": "Segmenttitel anzeigen",
+          "renameTitle": "Rename title",
+          "titlePlaceholder": "Title",
           "removeEntryDescription": "Dadurch wird der Eintrag aus der Manuskriptstruktur entfernt.",
           "removeEntryConfirm": "Eintrag löschen"
         }
@@ -1973,6 +2318,9 @@
     },
     "notes": {
       "editTagsAria": "Tags der Notiz {{id}} bearbeiten",
+      "actions": "Note actions",
+      "actionsAria": "Actions for {{name}}",
+      "markComplete": "Mark as complete",
       "linkedToEditor": "Diese Notiz ist mit dem Editor verknüpft",
       "linkedToEditorCount": "{{count}}-mal mit dem Editor verknüpft",
       "recoveryRestored": "Die nicht gespeicherten Absätze wurden am Ende der Notiz hinzugefügt.",
@@ -1985,7 +2333,8 @@
     },
     "banner": {
       "entities": {
-        "project": "Projekt"
+        "project": "Projekt",
+        "profile": "profile"
       },
       "actions": {
         "useProjectImage": "Projektbild verwenden",
@@ -1998,6 +2347,133 @@
         "removeImage": "{{entity}} Bannerbild entfernen",
         "changeBackgroundImage": "Hintergrundbild ändern",
         "editImage": "{{entity}} Bannerbild bearbeiten"
+      }
+    },
+    "versionHistory": {
+      "title": "History",
+      "loading": "Lade Version…",
+      "loadFailed": "Konnte diese Version nicht laden.",
+      "empty": "History begins with the next save.",
+      "unsupported": "This point in history uses content this version of Writality cannot display.",
+      "timeline": "History timeline",
+      "wordCountDelta": "Word count change {{count, number}}",
+      "changesAdded": "+{{count}} added",
+      "changesRemoved": "−{{count}} removed",
+      "noChanges": "No text changes",
+      "play": "Replay from here",
+      "stepBack": "Previous save",
+      "stepForward": "Next save",
+      "previousSession": "Previous session",
+      "nextSession": "Next session",
+      "speed": "Replay speed",
+      "compareCurrent": "Compare with current draft",
+      "comparisonHint": "Drag left to reveal the current draft, or press Enter",
+      "comparisonHidden": "Current draft hidden",
+      "comparisonWidth": "Current draft takes up {{percent}}% of the view",
+      "selectedSave": "Selected save",
+      "currentDraft": "Current draft",
+      "markMilestone": "Mark as milestone",
+      "unmarkMilestone": "Remove milestone",
+      "milestoneFailed": "Could not update the milestone.",
+      "milestoneJump": "Milestone, {{date}}",
+      "restore": "Restore this text",
+      "origin": {
+        "create": "Created",
+        "import": "Imported",
+        "repair": "Changed outside the editor",
+        "restore": "Restored",
+        "merge": "Merged"
+      },
+      "replaced": "Version ersetzt. Der vorherige Inhalt wurde als neue Version gespeichert.",
+      "replaceFailed": "Der Text konnte nicht ersetzt werden.",
+      "saveBeforeOpening": "Save your changes before opening history.",
+      "saveBeforeRestoring": "Save your changes before restoring this text.",
+      "readonlyReplace": {
+        "segments": "Schreibgeschützte Segmente können nicht ersetzt werden.",
+        "concepts": "Schreibgeschützte Konzepte können nicht ersetzt werden."
+      },
+      "speedValue": "{{speed}}×"
+    },
+    "documentBranches": {
+      "open": "Branches",
+      "openNamed": "Branch: {{name}}",
+      "list": "Branches of this document",
+      "primary": "Primary",
+      "alternateOpen": "“{{name}}” is open. The manuscript, search and links still use the primary branch.",
+      "importedOpen": "“{{name}}” is open. It has {{device}}’s edits, kept as a branch because both computers changed the same passage.",
+      "importedFrom": "Edits from {{device}} are kept as a branch because both computers changed the same passage.",
+      "new": "New branch from this text…",
+      "newFromSidebar": "Create branch…",
+      "newFromPrimaryDescription": "The new branch starts from the primary branch’s text.",
+      "sidebarActions": "Branch actions for {{name}}",
+      "branchIndicatorTitle": "Alternate branches",
+      "branchIndicatorDescription": "This document has alternate branches. Select it to view or switch branches.",
+      "formerPrimaryIndicatorTitle": "Former primary branch",
+      "formerPrimaryIndicatorDescription": "This branch used to be the primary branch before another branch replaced it.",
+      "rename": "Rename this branch…",
+      "makePrimary": "Make primary…",
+      "delete": "Delete this branch…",
+      "nameLabel": "Branch name",
+      "newTitle": "New branch",
+      "newDescription": "The branch starts from the text open now.",
+      "create": "Create branch",
+      "nameRequired": "Enter a name for the branch.",
+      "nameTaken": "Another branch of this document already has that name.",
+      "saveBeforeSwitching": "Save your changes before changing branches.",
+      "created": "Branch “{{name}}” created and opened.",
+      "createdInSidebar": "Branch “{{name}}” created.",
+      "createFailed": "Could not create the branch.",
+      "renameFailed": "Could not rename the branch.",
+      "makePrimaryTitle": "Make “{{name}}” the primary branch?",
+      "makePrimaryDescription": "The manuscript, search, links and word totals will use this branch’s text. The current primary keeps its text and history as a branch you can open again.",
+      "makePrimaryConfirm": "Make primary",
+      "madePrimary": "“{{name}}” is now the primary branch.",
+      "makePrimaryFailed": "Could not change the primary branch.",
+      "makePrimaryReadonly": "Turn off read-only to change the primary branch.",
+      "deleteTitle": "Delete “{{name}}”?",
+      "deleteDescription": "This branch will no longer be listed. Its text and history are kept, and you can bring it back from Deleted branches in this document’s branch menu. The primary branch and other branches are not changed.",
+      "deleted": "Branch “{{name}}” deleted.",
+      "deleteFailed": "Could not delete the branch.",
+      "deletedBranches": "Deleted branches",
+      "restoreDeleted": "Restore a deleted branch",
+      "restoreNamed": "Restore “{{name}}”",
+      "restored": "Branch “{{name}}” restored.",
+      "restoreFailed": "Could not restore the branch.",
+      "openedPrimaryInstead": "The branch that was open here no longer exists, so the primary branch is shown.",
+      "splitTitle": "Move this text to a new segment?",
+      "splitDescription": "Other branches of this document keep their current text. The new segment starts with one branch of its own.",
+      "merge": {
+        "open": "Compare and merge…",
+        "openCompare": "Compare with another branch…",
+        "title": "Merge into “{{name}}” from",
+        "compareTitle": "Compare “{{name}}” with",
+        "sourceLabel": "Branch to compare with",
+        "description": "The text below is what the merge would save. Highlighted text is included and struck-through text is left out. The other branch is not changed.",
+        "compareDescription": "Highlighted text is on this branch and struck-through text is on the other. This document is read-only, so nothing can be merged.",
+        "loading": "Comparing branches…",
+        "loadFailed": "Could not compare these branches.",
+        "saveBeforeComparing": "Save your changes before comparing branches.",
+        "identical": "“{{source}}” and “{{target}}” have the same text.",
+        "differences": "Differences between the branches",
+        "ambiguous": "These branches have been merged into each other, so Writality cannot tell which one changed each passage. Choose a version for every difference.",
+        "differs": "Differs between the branches",
+        "changedIn": "Changed in “{{name}}”",
+        "changedInBoth": "Changed in both branches",
+        "undecided": "Not decided",
+        "noText": "No text",
+        "choose": "Version to use",
+        "keepTarget": "Keep the text from “{{name}}”",
+        "takeSource": "Use the text from “{{name}}”",
+        "differenceCount_one": "{{count}} difference",
+        "differenceCount_other": "{{count}} differences",
+        "undecidedCount_one": "{{count}} difference left to decide",
+        "undecidedCount_other": "{{count}} differences left to decide",
+        "keepsAll": "Nothing is taken from “{{name}}”. Merging records these differences as decided, so they are not offered as new again.",
+        "nothingNew": "“{{name}}” has nothing new since it was last merged here.",
+        "takenCount_one": "{{count}} passage taken from “{{name}}”",
+        "takenCount_other": "{{count}} passages taken from “{{name}}”",
+        "confirm": "Merge into “{{name}}”",
+        "merged": "Merged from “{{name}}”. The previous text stays in history."
       }
     },
     "setup": {
@@ -2013,7 +2489,8 @@
         "restoreFailed": "Dieses Backup konnte nicht wiederhergestellt werden. Versuchen Sie es mit einem früheren Backup oder speichern Sie die Absturzdetails."
       },
       "errors": {
-        "restoreFailed": "Wiederherstellung aus dem gewählten Ordner fehlgeschlagen. Bitte stellen Sie sicher, dass dieser eine gültige Projektstruktur enthält."
+        "restoreFailed": "Wiederherstellung aus dem gewählten Ordner fehlgeschlagen. Bitte stellen Sie sicher, dass dieser eine gültige Projektstruktur enthält.",
+        "folderDialogFailed": "Could not open the folder picker. Try again, or restart Writality if it keeps failing."
       },
       "welcome": {
         "title": "Willkommen bei {{appName}}",
@@ -2100,6 +2577,8 @@
       "commandCount_other": "{{count}} Befehle",
       "description": "Befehle und Verknüpfungen durchsuchen",
       "footerHint": "Enter drücken um auszuwählen",
+      "loadSyncChanges": "Load changes from {{device}}",
+      "syncNow": "Sync now",
       "noCommands": "Keine Befehle stimmen überein \"{{query}}\"",
       "noResults": "Keine Ergebnisse gefunden für \"{{query}}\"",
       "placeholder": "Befehle suchen",
@@ -2115,6 +2594,54 @@
         "or": "Oder"
       }
     },
+    "online": {
+      "integration": {
+        "title": "Online",
+        "description": "For optional online features, such as your Writality username and, later, sharing and writing groups.",
+        "offlineIntro": "With this off, Writality only goes online to:",
+        "offlineReasons": {
+          "launchUpdate": "Check for updates once at launch",
+          "manualUpdate": "Check for updates when you ask",
+          "linkPreview": "Load a preview of a link you add",
+          "downloads": "Download music or language packs"
+        },
+        "privacy": "Your writing never even sniffs a server unless you choose to share it."
+      },
+      "profile": {
+        "status": {
+          "disabled": "Username unavailable while Online is off",
+          "notConnected": "Username not connected",
+          "connected": "Connected as @{{username}}"
+        },
+        "connect": "Connect your username",
+        "reserve": "Reserve a username",
+        "reserveDescription": "Usernames are reserved on writality.com. Reserve one there, then connect it here with the same email address.",
+        "openWebsite": "Open writality.com",
+        "emailDescription": "Writality will email you a six-digit code to connect this computer.",
+        "codeDescription": "Check your inbox for the code Writality just sent.",
+        "email": "Email address you reserved with",
+        "emailPlaceholder": "you@example.com",
+        "send": "Email me a code",
+        "code": "Six-digit code from your email",
+        "verify": "Connect",
+        "tryEmail": "Use a different email",
+        "connected": "Username connected.",
+        "disconnect": "Disconnect",
+        "enable": "Enable Online",
+        "sessionOnly": "Your computer couldn’t save this sign-in securely, so you’ll need to sign in again the next time you open Writality."
+      },
+      "errors": {
+        "disabled": "Online is turned off. Turn it on in Settings under Modules to use your username.",
+        "invalid-input": "That doesn’t look quite right. Check the email address or the six-digit code and try again.",
+        "invalid-code": "That code didn’t work. It may have a typo, have expired, or already been used. Check your email for the latest code or send a new one.",
+        "no-reservation": "There’s no username reserved with this email address. Try a different email, or reserve a username first.",
+        "rate-limited": "That’s a lot of tries in a short time. Wait a few minutes, then try again.",
+        "unavailable": "Writality couldn’t reach the server. Check your internet connection and try again.",
+        "sign-in-again": "You’ve been signed out. Send yourself a new code to sign back in.",
+        "storage-unavailable": "Writality couldn’t read your saved sign-in from this computer’s secure storage. Unlock your keyring and try again, or disconnect and sign in again.",
+        "revocation-unconfirmed": "You’re signed out on this computer, but Writality couldn’t reach the server to confirm it. Nothing else is needed from you."
+      }
+    },
     "settings": {
       "groups": {
         "workspace": "Arbeitsbereich",
@@ -2125,6 +2652,8 @@
       "sections": {
         "editor": "Editor",
         "import": "Dateien importieren",
+        "backupsSync": "Storage & Sync",
+        "updates": "Updates",
         "help": "Benötigen Sie Hilfe?"
       },
       "search": {
@@ -2140,7 +2669,11 @@
     "supportSettings": {
       "title": "Unterstütze {{appName}}",
       "heroTitle": "Kreativität muss kostenlos sein.",
-      "cta": "Auf Patreon unterstützen"
+      "freePromise": "{{appName}}’s core features will <em>always</em> remain free. It is a tool for writing, worldbuilding, and storytelling, without the usual paywalls or locked features.",
+      "maintenance": "I build and maintain {{appName}} on my lonesome. It takes a lot of time to fix bugs, test updates, and help writers when something inevitably goes wrong. I also pay for servers, hosting downloads, and signing the app.",
+      "voluntarySupport": "Support is entirely voluntary. If {{appName}} has become part of your writing routine and you’d like to chip in, your contribution helps cover those costs and gives me more time to work on the app. Thank you for using {{appName}} ✌️.",
+      "cta": "Auf Patreon unterstützen",
+      "kofiCta": "Support on Ko-fi"
     },
     "workspace": {
       "editorAppearance": {
@@ -2279,16 +2812,53 @@
         "chooseAria": "Profilfoto auswählen",
         "remove": "Foto entfernen"
       },
-      "metrics": {
-        "currentStreak": "Aktuelle Serie",
-        "longestStreak": "Längste Serie"
-      },
       "displayName": {
         "label": "Anzeigename"
       },
+      "description": {
+        "placeholder": "Add a description"
+      },
+      "visibility": {
+        "label": "World page visibility",
+        "public": "Public",
+        "private": "Private",
+        "publicHint": "Anyone with the link can see your world page. Select to make it private.",
+        "privateHint": "Your world page is hidden. Select to make it public.",
+        "offlineHint": "Applies to your world page once you connect a username."
+      },
+      "joined": "Joined {{date}}",
+      "world": {
+        "label": "World page"
+      },
+      "tabs": {
+        "label": "Profile views",
+        "writing": "Writing"
+      },
+      "metrics": {
+        "totalWords": "Total words",
+        "currentStreak": "Aktuelle Serie",
+        "longestStreak": "Längste Serie",
+        "days_one": "{{count}} day",
+        "days_other": "{{count}} days"
+      },
+      "activity": {
+        "year": "Activity year",
+        "recent": "Recent writing days",
+        "empty": "No writing recorded in {{year}}.",
+        "wordsAdded_one": "{{formatted}} word added",
+        "wordsAdded_other": "{{formatted}} words added",
+        "wordsRemoved_one": "{{formatted}} removed",
+        "wordsRemoved_other": "{{formatted}} removed"
+      },
+      "projects": {
+        "title": "Top projects",
+        "archived": "Archived",
+        "empty": "No projects yet."
+      },
       "errors": {
         "nameRequired": "Der Name darf nicht leer sein",
-        "updateFailed": "Profil konnte nicht aktualisiert werden"
+        "updateFailed": "Profil konnte nicht aktualisiert werden",
+        "syncFailed": "Saved on this computer, but your world page could not be updated. Your next change will try again."
       }
     },
     "modules": {
@@ -2380,11 +2950,14 @@
     },
     "workspaceLocation": {
       "currentDataLocation": "Ihr aktueller Datenspeicherort",
+      "renameMenu": "Rename folder…",
+      "openAnother": "Open another workspace…",
       "renameWorkspace": "Arbeitsbereich umbenennen",
       "warningDoNotClose": "Schließen Sie die App nicht, solange der Vorgang noch läuft.",
       "warningFreeSpace": "Stellen Sie sicher, dass auf dem Ziellaufwerk genügend freier Speicherplatz vorhanden ist.",
       "confirmTitle": "Verschiebung des Arbeitsbereichs bestätigen",
       "confirmDescription": "Dadurch wird Ihr Arbeitsbereichsordner verschoben, der gespeicherte Speicherort aktualisiert und die App neu gestartet.",
+      "typeToConfirm": "Type <name>{{name}}</name> to confirm",
       "workspaceNameFallback": "Name des Arbeitsbereichs",
       "moving": "Verschiebe...",
       "confirmAndMove": "Bestätigen und verschieben",
@@ -2397,7 +2970,47 @@
         "openPicker": "Der Ordnerauswahl-Dialog konnte nicht geöffnet werden",
         "openInFiles": "Der Arbeitsbereichsordner konnte nicht geöffnet werden",
         "move": "Das Verschieben des Arbeitsbereichs ist fehlgeschlagen",
-        "changeDir": "Der Arbeitsbereich konnte nicht geändert werden: {{message}}"
+        "changeDir": "Der Arbeitsbereich konnte nicht geändert werden: {{message}}",
+        "sameFolder": "The workspace is already in that folder.",
+        "restart": "Could not restart. Close and reopen the app to finish."
+      },
+      "storage": {
+        "title": "Storage",
+        "used": "{{size}} used",
+        "free": "{{size}} free on this disk",
+        "loadFailed": "Could not measure storage.",
+        "categories": {
+          "database": "Database",
+          "media": "Images and music",
+          "backups": "Backups",
+          "backupCopies": "Backup copies",
+          "sync": "Sync",
+          "other": "Other files"
+        },
+        "reclaimable": {
+          "summary": "{{size}} can be freed",
+          "review": "Review…",
+          "nothingToFree": "Nothing left to free",
+          "title": "Free up space",
+          "description": "{{appName}} doesn’t use these files anymore. They go to the Trash, so you can still get them back.",
+          "reasons": {
+            "unlistedBackup": {
+              "title": "Old backups missing from your backup list",
+              "description": "{{appName}} can’t restore these or clean them up by itself."
+            },
+            "unusedDatabase": {
+              "title": "Database files {{appName}} doesn’t use",
+              "description": "Your writing is in the database at the top of the workspace folder. That one is never listed here."
+            }
+          },
+          "details": "{{size}} · {{date}}",
+          "moveToTrash": "Move to Trash",
+          "moveAllToTrash": "Move all to Trash",
+          "moved_one": "Moved {{count}} item to the Trash",
+          "moved_other": "Moved {{count}} items to the Trash",
+          "trashFailed": "Could not move everything to the Trash. What’s left is still listed.",
+          "showFailed": "Could not show that file."
+        }
       }
     },
     "deleted": {
@@ -2495,6 +3108,7 @@
       }
     },
     "updates": {
+      "statusLoadFailed": "Could not load update status.",
       "checking": "Prüfen…",
       "checkForUpdates": "Auf Aktualisierungen überprüfen",
       "toast": {
@@ -2516,12 +3130,46 @@
         "unknownError": "Unbekannter Fehler",
         "failedUpdateGeneric": "Aktualisierung fehlgeschlagen. Bitte versuche es erneut."
       },
+      "state": {
+        "idle": {
+          "title": "You’re up to date",
+          "description": "{{appName}} checks for updates once when you start the app."
+        },
+        "checking": {
+          "title": "Checking for a new version",
+          "description": "Asking for the newest release of {{appName}}."
+        },
+        "available": {
+          "title": "Version {{version}} is available",
+          "description": "{{appName}} backs up your workspace before the download starts."
+        },
+        "downloading": {
+          "title": "Downloading version {{version}}",
+          "description": "You can keep writing while it downloads."
+        },
+        "downloaded": {
+          "title": "Version {{version}} is ready to install",
+          "description": "Installing restarts {{appName}}. Your latest changes need to finish saving first."
+        },
+        "storeManaged": {
+          "title": "Updated through the Microsoft Store",
+          "description": "New versions of {{appName}} arrive from the Store, not from this page."
+        }
+      },
+      "progress": "{{transferred}} of {{total}}",
+      "facts": {
+        "size": "Download size",
+        "released": "Released"
+      },
+      "whatsNew": "What’s new",
       "download": {
         "newVersionAvailable": "Neue Version verfügbar",
         "downloadUpdate": "Aktualisierung herunterladen",
         "installUpdate": "Installiere Aktualisierung"
       },
       "backups": {
+        "filesTitle": "Backup files",
+        "syncFolderTitle": "Sync folder",
         "searchPlaceholder": "Sicherungen suchen...",
         "createBackup": "Sicherung erstellen",
         "manualBackup": "Manuelle Sicherung",
@@ -2529,10 +3177,107 @@
         "deleteDescription": "Dies wird die ausgewählte Sicherung dauerhaft entfernen.",
         "totalSize": "Gesamtgröße",
         "restoreBackup": "Sicherung wiederherstellen",
+        "restoring": "Restoring…",
         "empty": "Noch keine Sicherungen. Erstellen Sie Ihr erstes Backup zum Schutz Ihrer Daten.",
         "description": "Bei Datenbanksicherungen werden ausschließlich Ihre {{appName}}-Daten gesichert. Projektbilder und andere Assets bleiben bei der Wiederherstellung an ihrem Platz.",
+        "copyTitle": "Daily backup copies",
+        "copyInFolderDescription": "Your two newest daily backups are kept here too, safe if the workspace folder is moved or deleted.",
+        "copyInCloudFolderDescription": "Your two newest daily backups are kept here too, safe if something happens to this computer.",
+        "copyInAppDataDescription": "Your two newest daily backups are kept in {{appName}}’s data folder too, safe if the workspace folder is moved or deleted.",
+        "copyUnavailable": "Unavailable until a backup folder can be reached.",
+        "newestCopy": "Last copied {{date}}",
         "localCopyFailed": "Die Einstellung für die Sicherungskopie konnte nicht geändert werden.",
-        "showLocalCopyFolderFailed": "Der Ordner für die Sicherungskopien konnte nicht geöffnet werden."
+        "showLocalCopyFolderFailed": "Der Ordner für die Sicherungskopien konnte nicht geöffnet werden.",
+        "folder": {
+          "none": "Only on this computer",
+          "loadFailed": "Could not load the folder settings.",
+          "noneDescription": "Choose a folder in your cloud storage. Sync reaches your other computers through it, and backup copies kept there survive this computer.",
+          "usedByEveryWorkspace": "Used by every workspace on this computer"
+        },
+        "copyFolder": {
+          "nestedClouds": "More than one sync app syncs this folder ({{providers}}). Two sync apps on one folder can cause conflicts.",
+          "noCloudSync": "This folder doesn’t seem to be in cloud storage, so it can’t sync automatically.",
+          "noCloudBackups": "This folder doesn’t seem to be in cloud storage, so the backup copies only exist on this computer.",
+          "syncedAnotherWay": "It’s synced another way",
+          "useDefault": "Use default folder",
+          "insideWorkspace": "Choose a folder outside the workspace. Copies inside it would be lost along with the workspace.",
+          "containsWorkspace": "Choose a folder that doesn’t contain the workspace. Backups and sync need to stay apart from your live files.",
+          "failed": "Could not copy backups to that folder. {{appName}} is still using the previous one.",
+          "folderUnavailable": "Can’t reach this folder, so no new copies are being made.",
+          "copyBehind": "The newest daily backup hasn’t been copied here yet.",
+          "copyNow": "Copy now",
+          "copyNowFailed": "Could not copy backups to this folder."
+        },
+        "sync": {
+          "title": "Sync this workspace",
+          "offDescription": "Keeps this workspace the same on all your computers. Sync goes through a cloud folder, like iCloud Drive or Dropbox, and turning it on asks you to choose one.",
+          "offInFolderDescription": "Keeps this workspace the same on all your computers, using the folder above. Turn it on on every computer you want to sync.",
+          "onInFolderDescription": "This is your sync folder. All your synced computers use it.",
+          "workspaceInCloud": "{{provider}} is syncing this workspace’s live files, and that can damage your project while it’s open. Move the workspace to a folder on this computer and {{appName}} will sync through {{provider}} instead.",
+          "moveAndSync": "Move and set up sync…",
+          "move": {
+            "title": "Move the workspace and sync through {{provider}}",
+            "description": "Your workspace moves to a folder on this computer, and the folder it was in becomes the sync folder. {{provider}} then only syncs finished snapshots between your computers, never files {{appName}} is still writing to.",
+            "destinationLabel": "Move the workspace to",
+            "destinationEmpty": "No folder chosen yet",
+            "syncFolderLabel": "Sync folder",
+            "otherComputers": "Close {{appName}} on your other computers first. The workspace leaves {{provider}} and disappears from them; on each one, create a workspace in a local folder and turn on sync with this folder to load it.",
+            "confirm": "Move and restart",
+            "moving": "Moving…",
+            "destinationInCloud": "{{provider}} syncs that folder too. Choose a folder that’s only on this computer.",
+            "destinationInvalid": "Choose a folder on this computer.",
+            "failed": "Could not move the workspace. Nothing was changed.",
+            "movedWithoutSync": "The workspace was moved, but sync couldn’t use {{folder}}. After the restart, turn on sync and choose a folder.",
+            "restart": "Restart"
+          },
+          "folderOverlapsWorkspace": "The sync folder and this workspace overlap. Choose a folder that isn’t inside the workspace and doesn’t contain it, then turn on sync.",
+          "failed": "Could not change sync.",
+          "load": "Load changes from {{device}}",
+          "savedAt": "Saved to the sync folder {{date}}",
+          "onlyThisComputer": "Only this computer so far",
+          "devicesHaveLatest_one": "{{devices}} has your latest",
+          "devicesHaveLatest_other": "{{devices}} have your latest",
+          "devicesBehind_one": "{{devices}} hasn’t loaded your latest",
+          "devicesBehind_other": "{{devices}} haven’t loaded your latest",
+          "chooseWorkspace": "This sync folder has more than one workspace. Choose the one to use on this computer.",
+          "useWorkspace": "Use this workspace",
+          "useWorkspaceNamed": "Use the workspace with {{projects}}",
+          "workspaceSavedBy": "Saved by {{device}}, {{date}}",
+          "workspaceEmpty": "No projects",
+          "workspaceUnlisted": "Projects not listed yet",
+          "chooseWorkspaceFailed": "Could not choose that workspace.",
+          "copy": {
+            "description": "This computer last synced this workspace from another folder:",
+            "originalRemains": "That folder still holds a workspace, so this may be a copy. Sync waits until you say which it is.",
+            "originalGone": "That folder no longer holds it, so it may have moved. Sync waits until you say which it is.",
+            "moved": {
+              "title": "Same workspace, moved here",
+              "detail": "Sync carries on from this folder. If the other folder opens again, {{appName}} asks there.",
+              "action": "Moved here"
+            },
+            "separate": {
+              "title": "A separate workspace",
+              "detail": "This folder syncs as a new workspace, and the other folder keeps syncing as before.",
+              "action": "Keep separate"
+            },
+            "failed": "Could not change sync. Nothing was changed."
+          },
+          "devicesTitle": "Other computers in this sync folder",
+          "deviceRetired": "Inactive",
+          "deviceAlsoOpen": "Also open",
+          "deviceLastSeen": "Last seen {{date}}",
+          "deviceLastSaved": "Last saved {{date}}",
+          "deviceActions": "Actions for {{device}}",
+          "removeDevice": "Remove…",
+          "removingDevice": "Removing…",
+          "removeDeviceTitle": "Remove {{device}} from sync?",
+          "removeDeviceDescription": "This deletes {{device}}’s folder from the sync folder. Turn sync off on that computer first, or the folder returns and its later changes may not merge.",
+          "removeDeviceOpenWarning": "{{device}} still has {{appName}} open with this workspace. Close it there before removing it.",
+          "removeDeviceConfirm": "Remove computer",
+          "removeDeviceCancel": "Cancel",
+          "removeDeviceSuccess": "Removed {{device}} from the sync folder.",
+          "removeDeviceFailed": "Could not remove {{device}} from the sync folder."
+        }
       },
       "notification": {
         "isAvailable": "ist verfügbar"
@@ -2546,12 +3291,16 @@
       "noSuccessfulRun": "Es wurde noch keine lesbare Sicherung abgeschlossen.",
       "pending": "{{count}} ausstehend",
       "toasts": {
-        "runComplete": "Lesbare Sicherung abgeschlossen"
+        "runComplete": "Lesbare Sicherung abgeschlossen",
+        "actionFailed": "Could not change readable backups"
       },
       "readable": {
         "enable": "Lesbare Sicherungen aktivieren",
         "description": "Lesbare Sicherung kopiert Segmente, Konzepte und Notizen als Markdown- oder Word-Dateien in einen Ordner Ihrer Wahl, sodass Ihre Arbeit auch außerhalb von {{appName}} zugänglich bleibt.",
-        "disabled": "Aktivieren Sie „Lesbare Sicherungskopien“, um Ordner, Formate und die manuelle Synchronisierung zu konfigurieren."
+        "disabled": "Aktivieren Sie „Lesbare Sicherungskopien“, um Ordner, Formate und die manuelle Synchronisierung zu konfigurieren.",
+        "implications": "Sicherungskopie {{seconds}} Sekunden, nachdem Sie die Eingabe beendet haben. Diese Dateien können nicht in {{appName}} wiederhergestellt werden.",
+        "moreAbout": "More about readable backups",
+        "detail": "The first backup writes files for everything you already have, which can take a while, especially with Word; you can keep writing meanwhile. Edits are also backed up at least every 2 minutes while you write. Markdown is faster and opens anywhere; Word keeps more formatting. Changing the folder starts fresh there and leaves the old files alone. To restore into {{appName}}, use the backups below."
       },
       "folder": {
         "title": "Sicherungsordner",
