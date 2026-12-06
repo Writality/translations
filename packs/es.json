@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "57597351d822-es",
-  "sourceRevision": "57597351d822019408889a39ea1123c9d3005d1b",
+  "version": "40b5ab52ac46-es",
+  "sourceRevision": "40b5ab52ac46179199129dbf9d9ee3098e12adc3",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -391,7 +391,6 @@
       "pixelSize": "{{count}}px",
       "lineHeightValue": "{{value}}x",
       "editorZoom": "Zoom del editor: {{zoom}}%",
-      "resetZoom": "Restablecer al 100%",
       "writingSession": "Sesión de escritura",
       "dailyGoalStatus": "Escrito hoy: {{current}} de {{goal}} palabras",
       "recentWritingActivity": "Actividad reciente de escritura",
@@ -725,11 +724,6 @@
         "exitReadOnlyMode": "Salir del modo de solo lectura",
         "resetSidebarToDefaultSize": "Restablecer barra lateral a tamaño predeterminado"
       },
-      "concept": {
-        "positionImage": "Posicionar imagen",
-        "addOrChangeImage": "Añadir/Cambiar imagen",
-        "removeImage": "Quitar imagen"
-      },
       "image": {
         "small200": "Pequeña (200 píxeles)",
         "medium400": "Mediana (400 píxeles)",
@@ -759,9 +753,6 @@
       },
       "sidebar": {
         "filterOnTags": "Filtrar por etiquetas"
-      },
-      "relationship": {
-        "swapSourceTarget": "Intercambiar origen y destino"
       },
       "moons": {
         "cycleLength": "Longitud del ciclo completo de la luna en días",
@@ -1056,11 +1047,8 @@
       },
       "imageSelector": {
         "imageAriaLabel": "Imagen del concepto",
-        "positionImageAriaLabel": "Posicionar imagen del concepto",
         "done": "Listo",
         "donePositioningAriaLabel": "Posicionamiento de imagen del concepto listo",
-        "editImageAriaLabel": "Editar imagen del concepto",
-        "removeCurrentImageAriaLabel": "Quitar imagen actual",
         "previousImage": "Imagen anterior",
         "nextImage": "Imagen siguiente",
         "goToImage": "Ir a la imagen {{index}}"
@@ -1068,7 +1056,6 @@
       "attributes": {
         "namePlaceholder": "Nombre del atributo",
         "keyAriaLabel": "Clave de atributo",
-        "removeAriaLabel": "Quitar valores de atributo",
         "cancelAddAriaLabel": "Cancelar añadir atributo",
         "emptyDescription": "Los atributos capturan datos rápidos sobre este concepto, tales como un rol, ubicación o apariencia, por lo que los detalles importantes son fáciles de referir.",
         "importPlaceholder": "Seleccionar concepto...",
@@ -1092,10 +1079,8 @@
         "relativeDate": "Fecha relativa",
         "datePending": "Fecha pendiente",
         "setDuration": "Establecer una duración",
-        "thisDate": "Esta fecha",
         "before": "antes",
         "after": "después",
-        "relativePreviewLabel": "{{date}}, {{duration}} {{direction}} {{source}}",
         "durationUnits": {
           "years_one": "año",
           "years_other": "años",
@@ -1110,9 +1095,6 @@
       "segmentVoices": {
         "focus": "Foco de conversación",
         "focusHelp": "Atenúa todo el texto que no sea diálogo en el segmento.",
-        "timeline": "Línea de tiempo del diálogo",
-        "nearbyTurns": "{{speaker}}: {{count}} turnos cercanos",
-        "counts": "{{speakers}} interlocutores/as · {{turns}} turnos",
         "empty": "No hay diálogo en este segmento.",
         "readError": "No se ha podido leer el diálogo de este segmento. Tu texto no ha cambiado."
       },
@@ -1130,31 +1112,18 @@
       "typeDialog": {
         "editTitle": "Editar relación del tipo",
         "createTitle": "Crear relación del tipo",
-        "labels": "Etiquetas",
         "swapLabels": "Intercambiar etiquetas",
         "forward": "Concepto A → Concepto B",
         "reverse": "Concepto B → Concepto A",
         "forwardExample": "ej. Padre de",
         "reverseExample": "ej. Hijo de",
-        "labelFallback": "Deja cualquiera de las etiquetas en blanco para usar el nombre del tipo en esa dirección.",
         "deleteTitle": "Borrar relación del tipo",
         "deleteDescription": "¿Estás seguro de eliminar \"{{name}}\"? Esto también lo eliminará de todos los lugares en los que se utiliza. Esta acción no se puede deshacer.",
         "unnamed": "esta relación del tipo"
       },
       "editor": {
-        "addDescription": "Crear una nueva relación entre entidades.",
-        "editTitle": "Editar relación",
-        "editDescription": "Actualizar el tipo o notas de esta relación.",
-        "currentlySource": "Actualmente el origen",
-        "currentlyTarget": "Actualmente el objetivo",
-        "flipSourceTarget": "Intercambiar origen y destino",
-        "entityToLink": "Concepto o segmento a vincular",
-        "selectEntityPlaceholder": "Seleccione un concepto o segmento a enlazar...",
         "createNewType": "Crear nuevo tipo…",
-        "typePlaceholder": "Por ejemplo, Familia | Facción | Amigo...",
-        "notesPlaceholder": "Notas (opcional)",
         "relationshipNotes": "Notas de relación",
-        "preview": "Vista previa:",
         "updateError": "No se ha podido actualizar la relación"
       },
       "deleteTitle": "Borrar relación",
@@ -1475,7 +1444,6 @@
         "exportAsPdf": "Exportar a PDF (.pdf)",
         "includeCoverInPdf": "Incluir portada",
         "exportAsHtml": "Exportar a HTML (.html)",
-        "exportAsEpub": "Exportar como EPUB (.epub)",
         "exportAsMarkdown": "Exportar a Markdown (.md)",
         "importFromWord": "Importar desde Word (.docx)",
         "importFromMarkdown": "Importar desde Markdown (.md)",
@@ -1491,11 +1459,9 @@
         "createLink": "Crear enlace",
         "createConcept": "Crear concepto a partir de la selección",
         "blockName": "Nombre del bloque",
-        "pressEnterToSave": "Presione Enter para guardar",
         "searchConceptsOrSegments": "Buscar conceptos o segmentos...",
         "couldNotFindAnything": "No se pudo encontrar nada :(",
         "splitSegment": "Crear segmento a partir de selección",
-        "splitSegmentTitle": "Nombrar nuevo segmento",
         "segmentName": "Nombre del segmento"
       },
       "mention": {
@@ -1516,7 +1482,6 @@
         }
       },
       "quickLinkConcept": "Enlace a \"{{name}}\"",
-      "quickLinkThisMention": "Enlazar esta mención",
       "quickLinkAllMentions_one": "Enlaza 1 mención desvinculada en este documento",
       "quickLinkAllMentions": "Enlazar todas las menciones desvinculadas {{count}} en este documento",
       "slash": {
@@ -1741,8 +1706,6 @@
         "exportPdfFailed": "Fallo al exportar a PDF",
         "exportHtmlSuccess": "Documento exportado a HTML con éxito",
         "exportHtmlFailed": "Fallo al exportar a HTML",
-        "exportEpubSuccess": "Documento exportado a EPUB con éxito",
-        "exportEpubFailed": "Fallo al exportar a EPUB",
         "exportMarkdownSuccess": "Documento exportado a Markdown con éxito",
         "exportMarkdownFailed": "Fallo al exportar a Markdown",
         "importWordSuccess": "Documento Word importado con éxito",
@@ -1817,17 +1780,8 @@
         "ariaLabel": "Ajustes de vista de Kanban",
         "showEmptyColumns": "Mostrar columnas vacías",
         "showNestedNotes": "Mostrar notas anidadas",
-        "boardVisibility": "Visibilidad del tablero",
         "showNestedNotesHelp": "Mostrar notas vinculadas a cada tarjeta directamente debajo de la tarjeta.",
-        "columnBorderStyle": "Estilo de borde de columna",
-        "columnColorMode": "Modo de color de columna",
-        "setColumnColor": "Establecer el color para {{name}}",
-        "columnAppearance": "Apariencia de la columna",
-        "columnTintStrength": "Intensidad del color de la columna",
-        "tintSubtle": "Sutil",
-        "tintSoft": "Suave",
-        "tintRich": "Enriquecido",
-        "tintBold": "Negrita"
+        "setColumnColor": "Establecer el color para {{name}}"
       },
       "cards": {
         "actionsAria": "Acciones para {{title}}",
@@ -2121,8 +2075,6 @@
       "world": "Mundo",
       "addPage": "Añadir página",
       "searchPages": "Buscar páginas para añadir",
-      "noMatchingPages": "No hay páginas que coincidan.",
-      "noPagesToAdd": "Todas las páginas predeterminadas están ya en la navegación. Busca para añadir un acceso directo.",
       "reorderInstructions": "Pulsa Espacio para agarrar una página, usa las flechas del teclado para moverla, presiona Espacio para soltarla.",
       "changePageIcon": "Cambiar icono",
       "hidePage": "Eliminar {{page}}",

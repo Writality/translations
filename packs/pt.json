@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "57597351d822-pt",
-  "sourceRevision": "57597351d822019408889a39ea1123c9d3005d1b",
+  "version": "40b5ab52ac46-pt",
+  "sourceRevision": "40b5ab52ac46179199129dbf9d9ee3098e12adc3",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -391,7 +391,6 @@
       "pixelSize": "{{count}}px",
       "lineHeightValue": "{{value}}×",
       "editorZoom": "Editor zoom: {{zoom}}%",
-      "resetZoom": "Reset to 100%",
       "writingSession": "Writing session",
       "dailyGoalStatus": "Today's writing: {{current}} of {{goal}} words",
       "recentWritingActivity": "Recent writing activity",
@@ -725,11 +724,6 @@
         "exitReadOnlyMode": "Sair do modo somente leitura",
         "resetSidebarToDefaultSize": "Redefinir barra lateral para o tamanho padrao"
       },
-      "concept": {
-        "positionImage": "Posicionar imagem ",
-        "addOrChangeImage": "Adicionar/alterar imagem",
-        "removeImage": "Remover imagem"
-      },
       "image": {
         "small200": "Pequena (200px)",
         "medium400": "Médio (400px)",
@@ -759,9 +753,6 @@
       },
       "sidebar": {
         "filterOnTags": "Filtrar por marcadores"
-      },
-      "relationship": {
-        "swapSourceTarget": "Trocar origem e destino"
       },
       "moons": {
         "cycleLength": "Duração do ciclo completo da lua em dias ",
@@ -1056,11 +1047,8 @@
       },
       "imageSelector": {
         "imageAriaLabel": "Imagem do conceito",
-        "positionImageAriaLabel": "Posicionar imagem do conceito",
         "done": "Concluído",
         "donePositioningAriaLabel": "Posicionamento da imagem do conceito concluído.",
-        "editImageAriaLabel": "Editar imagem do conceito",
-        "removeCurrentImageAriaLabel": "Remover imagem atual",
         "previousImage": "Imagem anterior",
         "nextImage": "Próxima imagem",
         "goToImage": "Ir para a imagem {{index}}"
@@ -1068,7 +1056,6 @@
       "attributes": {
         "namePlaceholder": "Nome do atributo",
         "keyAriaLabel": "Chave do atributo",
-        "removeAriaLabel": "Remover valor do atributo",
         "cancelAddAriaLabel": "Cancelar adição de atributo",
         "emptyDescription": "Keep quick facts here, such as a role, location, or appearance.",
         "importPlaceholder": "Selecione um conceito...",
@@ -1092,10 +1079,8 @@
         "relativeDate": "Relative date",
         "datePending": "Date pending",
         "setDuration": "Set a duration",
-        "thisDate": "This date",
         "before": "before",
         "after": "after",
-        "relativePreviewLabel": "{{date}}, {{duration}} {{direction}} {{source}}",
         "durationUnits": {
           "years_one": "year",
           "years_other": "years",
@@ -1110,9 +1095,6 @@
       "segmentVoices": {
         "focus": "Conversation focus",
         "focusHelp": "Dims all non-dialogue text throughout the segment.",
-        "timeline": "Dialogue timeline",
-        "nearbyTurns": "{{speaker}}: {{count}} nearby turns",
-        "counts": "{{speakers}} speakers · {{turns}} turns",
         "empty": "No dialogue in this segment.",
         "readError": "Could not read this segment’s dialogue. Your text is unchanged."
       },
@@ -1130,31 +1112,18 @@
       "typeDialog": {
         "editTitle": "Edit relationship type",
         "createTitle": "Create relationship type",
-        "labels": "Labels",
         "swapLabels": "Swap labels",
         "forward": "Concept A → Concept B",
         "reverse": "Concept B → Concept A",
         "forwardExample": "e.g. Parent of",
         "reverseExample": "e.g. Child of",
-        "labelFallback": "Leave either label blank to use the type name in that direction.",
         "deleteTitle": "Delete relationship type",
         "deleteDescription": "Are you sure you want to delete \"{{name}}\"? This will also remove it from all places it is used. This action cannot be undone.",
         "unnamed": "this relationship type"
       },
       "editor": {
-        "addDescription": "Criar relacionamento entre as entidades.",
-        "editTitle": "Edit relationship",
-        "editDescription": "Update this relationship's type or notes.",
-        "currentlySource": "Atualmente a fonte",
-        "currentlyTarget": "Atualmente o alvo",
-        "flipSourceTarget": "Trocar origem e destino",
-        "entityToLink": "Concept or segment to link",
-        "selectEntityPlaceholder": "Select a concept or segment to link...",
         "createNewType": "Criar tipo…",
-        "typePlaceholder": "Ex: família, facção, amigo...",
-        "notesPlaceholder": "Notas (opcional)",
         "relationshipNotes": "Notas de relacionamento",
-        "preview": "Pré-visualizar:",
         "updateError": "Could not update relationship"
       },
       "deleteTitle": "Excluir Relacionamento",
@@ -1475,7 +1444,6 @@
         "exportAsPdf": "Exportar como PDF (.pdf)",
         "includeCoverInPdf": "Include cover",
         "exportAsHtml": "Exportar como HTML (.html)",
-        "exportAsEpub": "Export as EPUB (.epub)",
         "exportAsMarkdown": "Exportar como Markdown (.md)",
         "importFromWord": "Importar de Word (.docx)",
         "importFromMarkdown": "Importar de Markdown (.md)",
@@ -1491,11 +1459,9 @@
         "createLink": "Criar link",
         "createConcept": "Criar conceito a partir da seleção",
         "blockName": "Nome do bloco",
-        "pressEnterToSave": "Pressione Enter para salvar",
         "searchConceptsOrSegments": "Pesquisar conceitos ou segmentos...",
         "couldNotFindAnything": "Não foi possível encontrar nada :(",
         "splitSegment": "Criar segmento a partir da seleção",
-        "splitSegmentTitle": "Nomear novo segmento",
         "segmentName": "Nome do segmento"
       },
       "mention": {
@@ -1516,7 +1482,6 @@
         }
       },
       "quickLinkConcept": "Link to \"{{name}}\"",
-      "quickLinkThisMention": "Link this mention",
       "quickLinkAllMentions_one": "Link 1 unlinked mention in this document",
       "quickLinkAllMentions": "Link all {{count}} unlinked mentions in this document",
       "slash": {
@@ -1741,8 +1706,6 @@
         "exportPdfFailed": "Falha ao exportar para PDF",
         "exportHtmlSuccess": "Documento exportado para HTML com sucesso",
         "exportHtmlFailed": "Falha ao exportar para HTML",
-        "exportEpubSuccess": "Document exported to EPUB successfully",
-        "exportEpubFailed": "Failed to export to EPUB",
         "exportMarkdownSuccess": "Documento exportado para Markdown com sucesso",
         "exportMarkdownFailed": "Falha ao exportar para Markdown",
         "importWordSuccess": "Documento Word importado com sucesso",
@@ -1817,17 +1780,8 @@
         "ariaLabel": "Configurações da visualização kanban",
         "showEmptyColumns": "Exibir colunas vazias",
         "showNestedNotes": "Exibir notas aninhadas",
-        "boardVisibility": "Board visibility",
         "showNestedNotesHelp": "Exibir notas ligadas a cada cartão diretamente sob o cartão.",
-        "columnBorderStyle": "Estilo da borda da coluna",
-        "columnColorMode": "Modo de cor da coluna",
-        "setColumnColor": "Set colour for {{name}}",
-        "columnAppearance": "Column appearance",
-        "columnTintStrength": "Column tint strength",
-        "tintSubtle": "Subtle",
-        "tintSoft": "Soft",
-        "tintRich": "Rich",
-        "tintBold": "Bold"
+        "setColumnColor": "Set colour for {{name}}"
       },
       "cards": {
         "actionsAria": "Ações para {{title}}",
@@ -2121,8 +2075,6 @@
       "world": "Mundo",
       "addPage": "Add page",
       "searchPages": "Search pages to add",
-      "noMatchingPages": "No matching pages.",
-      "noPagesToAdd": "All default pages are already in navigation. You can search to add a custom pages.",
       "reorderInstructions": "Press Space to pick up a page, use the arrow keys to move it, then press Space to drop it.",
       "changePageIcon": "Change icon",
       "hidePage": "Remove {{page}}",

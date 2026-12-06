@@ -1,56 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:59:41.969Z",
+  "generatedAt": "2026-12-06T13:00:50.945Z",
   "languages": [
     {
       "locale": "de",
       "name": "German",
       "nativeName": "Deutsch",
-      "version": "57597351d822-de",
-      "completionPercent": 73.6,
+      "version": "40b5ab52ac46-de",
+      "completionPercent": 65.1,
       "downloadUrl": "https://raw.githubusercontent.com/Writality/translations/main/packs/de.json",
-      "sha256": "291875251a1985916910fa26fb878785925e2321190e2119a51985669e0a5a6d",
-      "sizeBytes": 188049
+      "sha256": "f37a75ffbc0049e25eedc09ce0d3a607a87c52bbf7f2748166ff2b795aeb5945",
+      "sizeBytes": 185369
     },
     {
       "locale": "es",
       "name": "Spanish",
       "nativeName": "Español",
-      "version": "57597351d822-es",
-      "completionPercent": 95.2,
+      "version": "40b5ab52ac46-es",
+      "completionPercent": 84.6,
       "downloadUrl": "https://raw.githubusercontent.com/Writality/translations/main/packs/es.json",
-      "sha256": "12ed2554f615479f07bcf8cee05436329cd45c8433a6c44b76c9a17fb6c40771",
-      "sizeBytes": 190157
+      "sha256": "ba1bf586b3f2aca782d6f6dd66c5c96f77d34d30b6969247d3840298066c059f",
+      "sizeBytes": 187541
     },
     {
       "locale": "fr",
       "name": "French",
       "nativeName": "Français",
-      "version": "57597351d822-fr",
-      "completionPercent": 61.3,
+      "version": "40b5ab52ac46-fr",
+      "completionPercent": 54.1,
       "downloadUrl": "https://raw.githubusercontent.com/Writality/translations/main/packs/fr.json",
-      "sha256": "2e53afa550f514bb29d84db5d1e77635fd3b3d79621a1a66144aa42f58f8d723",
-      "sizeBytes": 182305
+      "sha256": "165408f33c2ffe17c9b44d9afde7a9c0ccab4095745a59812a6e04d08df9931c",
+      "sizeBytes": 179667
     },
     {
       "locale": "it",
       "name": "Italian",
       "nativeName": "Italiano",
-      "version": "57597351d822-it",
-      "completionPercent": 11.5,
+      "version": "40b5ab52ac46-it",
+      "completionPercent": 10.3,
       "downloadUrl": "https://raw.githubusercontent.com/Writality/translations/main/packs/it.json",
-      "sha256": "864bb94bcac0c11e192cb92921f7780046bfe5ca55bea53e2c5dfefbe1ca2d7a",
-      "sizeBytes": 99613
+      "sha256": "a47f54b6134402ef0b621e3783670b1eb7306f96757a08da0d31aff6866e8d17",
+      "sizeBytes": 97500
     },
     {
       "locale": "pt",
       "name": "Portuguese",
       "nativeName": "Português",
-      "version": "57597351d822-pt",
-      "completionPercent": 45.9,
+      "version": "40b5ab52ac46-pt",
+      "completionPercent": 40.9,
       "downloadUrl": "https://raw.githubusercontent.com/Writality/translations/main/packs/pt.json",
-      "sha256": "ea8461024325e1b1886beee0a9373c41ac8bce76d01553359ccd71c6c51be0ee",
-      "sizeBytes": 174264
+      "sha256": "a818aee20ac0911fd30c5e0cc3b15cb2b6ffdfcf04988b7ee37e70d96e4b00f9",
+      "sizeBytes": 171835
     }
   ]
 }

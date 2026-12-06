@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "57597351d822-de",
-  "sourceRevision": "57597351d822019408889a39ea1123c9d3005d1b",
+  "version": "40b5ab52ac46-de",
+  "sourceRevision": "40b5ab52ac46179199129dbf9d9ee3098e12adc3",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -391,7 +391,6 @@
       "pixelSize": "{{count}}px",
       "lineHeightValue": "{{value}}×",
       "editorZoom": "Editor vergrößern : {{zoom}}%",
-      "resetZoom": "Auf 100% zurücksetzen",
       "writingSession": "Schreibrunde",
       "dailyGoalStatus": "Heutiges Schreiben: {{current}} von {{goal}} Wörtern",
       "recentWritingActivity": "Kürzliche Schreibaktivität",
@@ -725,11 +724,6 @@
         "exitReadOnlyMode": "Nur-Lese-Modus beenden",
         "resetSidebarToDefaultSize": "Sidebar auf Standardgröße zurücksetzen"
       },
-      "concept": {
-        "positionImage": "Bild Position",
-        "addOrChangeImage": "Bild hinzufügen/ändern",
-        "removeImage": "Bild entfernen"
-      },
       "image": {
         "small200": "Klein (200px)",
         "medium400": "Mittel (400px)",
@@ -759,9 +753,6 @@
       },
       "sidebar": {
         "filterOnTags": "Nach Tags filtern"
-      },
-      "relationship": {
-        "swapSourceTarget": "Ausgangs- und Zieltext tauschen"
       },
       "moons": {
         "cycleLength": "Länge des vollen Zyklus des Mondes in Tagen",
@@ -1056,11 +1047,8 @@
       },
       "imageSelector": {
         "imageAriaLabel": "Konzeptbild",
-        "positionImageAriaLabel": "Konzeptbild positionieren",
         "done": "Fertig",
         "donePositioningAriaLabel": "Positionierung des Konzeptbildes abschließen",
-        "editImageAriaLabel": "Konzeptbild bearbeiten",
-        "removeCurrentImageAriaLabel": "Aktuelles Bild entfernen",
         "previousImage": "Vorheriges Bild",
         "nextImage": "Nächstes Bild",
         "goToImage": "Gehe zu Bild {{index}}"
@@ -1068,7 +1056,6 @@
       "attributes": {
         "namePlaceholder": "Eigenschaftsname",
         "keyAriaLabel": "Eigenschaftsschlüssel",
-        "removeAriaLabel": "Eigenschaftswert entfernen",
         "cancelAddAriaLabel": "Eigenschaft hinzufügen abbrechen",
         "emptyDescription": "Attribute fassen wichtige Informationen zu diesem Konzept zusammen, wie beispielsweise eine Rolle, einen Ort oder ein Aussehen, sodass wichtige Details leicht nachzuschlagen sind.",
         "importPlaceholder": "Konzept auswählen...",
@@ -1092,10 +1079,8 @@
         "relativeDate": "Relatives Datum",
         "datePending": "Datum ausstehend",
         "setDuration": "Dauer festlegen",
-        "thisDate": "Dieses Datum",
         "before": "vor",
         "after": "nach",
-        "relativePreviewLabel": "{{date}}, {{duration}} {{direction}} {{source}}",
         "durationUnits": {
           "years_one": "Jahr",
           "years_other": "Jahre",
@@ -1110,9 +1095,6 @@
       "segmentVoices": {
         "focus": "Unterhaltung fokussieren",
         "focusHelp": "Sämtliche Texte ohne Dialog im Segment abdunkeln.",
-        "timeline": "Dialog Zeitleiste",
-        "nearbyTurns": "{{speaker}}: {{count}} benachbarte Beiträge",
-        "counts": "{{speakers}} Sprecher · {{turns}} Runden",
         "empty": "Kein Dialog in diesem Segment.",
         "readError": "Der Dialog dieses Segments konnte nicht gelesen werden. Ihr Text ist unverändert."
       },
@@ -1130,31 +1112,18 @@
       "typeDialog": {
         "editTitle": "Beziehungstyp bearbeiten",
         "createTitle": "Beziehungstyp erstellen",
-        "labels": "Labels",
         "swapLabels": "Labels tauschen",
         "forward": "Konzept A → Konzept B",
         "reverse": "Konzept B → Konzept A",
         "forwardExample": "z.B. Elternteil von",
         "reverseExample": "z.B. Kind von",
-        "labelFallback": "Lassen Sie eines der beiden Felder leer, um den Typnamen in dieser Richtung zu verwenden.",
         "deleteTitle": "Beziehungstyp löschen",
         "deleteDescription": "Möchtest du „{{name}}“ wirklich löschen? Dadurch wird es auch an allen Stellen entfernt, an denen es verwendet wird. Diese Aktion kann nicht rückgängig gemacht werden.",
         "unnamed": "diesen Beziehungstyp"
       },
       "editor": {
-        "addDescription": "Erstelle eine neue Beziehung zwischen Objekten.",
-        "editTitle": "Beziehung bearbeiten",
-        "editDescription": "Aktualisiere den Typ oder die Notizen dieser Beziehung.",
-        "currentlySource": "Aktuell die Quelle",
-        "currentlyTarget": "Aktuell das Ziel",
-        "flipSourceTarget": "Quelle und Ziel tauschen",
-        "entityToLink": "Zu verknüpfendes Konzept oder Segment",
-        "selectEntityPlaceholder": "Wählen Sie ein Konzept oder Segment aus, um eine Verknüpfung herzustellen...",
         "createNewType": "Neuen Typ erstellen...",
-        "typePlaceholder": "z.B. Familie | Fraktion | Freund...",
-        "notesPlaceholder": "Notizen (optional)",
         "relationshipNotes": "Beziehungsnotizen",
-        "preview": "Vorschau:",
         "updateError": "Die Beziehung konnte nicht aktualisiert werden"
       },
       "deleteTitle": "Beziehung löschen",
@@ -1475,7 +1444,6 @@
         "exportAsPdf": "Als PDF (.pdf) exportieren",
         "includeCoverInPdf": "Titelbild hinzufügen",
         "exportAsHtml": "Als HTML (.html) exportieren",
-        "exportAsEpub": "Als EPUB (.epub) exportieren",
         "exportAsMarkdown": "Als Markdown (.md) exportieren",
         "importFromWord": "Aus Word (.docx) importieren",
         "importFromMarkdown": "Aus Markdown (.md) importieren",
@@ -1491,11 +1459,9 @@
         "createLink": "Link erstellen",
         "createConcept": "Konzept aus der Auswahl erstellen",
         "blockName": "Blockname",
-        "pressEnterToSave": "Drücken Sie Enter zum Speichern",
         "searchConceptsOrSegments": "Konzepte oder Segmente suchen...",
         "couldNotFindAnything": "Es konnte nichts gefunden werden :(",
         "splitSegment": "Segment aus Auswahl erstellen",
-        "splitSegmentTitle": "Neues Segment benennen",
         "segmentName": "Segmentname"
       },
       "mention": {
@@ -1516,7 +1482,6 @@
         }
       },
       "quickLinkConcept": "Link zu \"{{name}}\"",
-      "quickLinkThisMention": "Diese Erwähnung verknüpfen",
       "quickLinkAllMentions_one": "Link 1 nicht verlinkte Erwähnung in diesem Dokument",
       "quickLinkAllMentions": "Verknüpfen Sie alle {{count}} nicht verlinkten Erwähnungen in diesem Dokument",
       "slash": {
@@ -1741,8 +1706,6 @@
         "exportPdfFailed": "Der Export als PDF ist fehlgeschlagen",
         "exportHtmlSuccess": "Das Dokument wurde erfolgreich als HTML exportiert",
         "exportHtmlFailed": "Der Export in HTML ist fehlgeschlagen",
-        "exportEpubSuccess": "Das Dokument wurde erfolgreich als EPUB exportiert",
-        "exportEpubFailed": "Der Export in das EPUB-Format ist fehlgeschlagen",
         "exportMarkdownSuccess": "Das Dokument wurde erfolgreich als Markdown-Datei exportiert",
         "exportMarkdownFailed": "Der Export nach Markdown ist fehlgeschlagen",
         "importWordSuccess": "Word-Dokument erfolgreich importiert",
@@ -1817,17 +1780,8 @@
         "ariaLabel": "Kanban Ansichtseinstellungen",
         "showEmptyColumns": "Zeige leere Spalten",
         "showNestedNotes": "Zeige verschachtelte Notizen",
-        "boardVisibility": "Sichtbarkeit des Boards",
         "showNestedNotesHelp": "Zeigt die mit jeder Karte verknüpften Notizen direkt unter der Karte an.",
-        "columnBorderStyle": "Spaltenrand Stil",
-        "columnColorMode": "Spaltenfarben-Modus",
-        "setColumnColor": "Farbe für {{name}} setzen",
-        "columnAppearance": "Darstellung der Spalte",
-        "columnTintStrength": "Farbintensität der Spalte",
-        "tintSubtle": "Subtil",
-        "tintSoft": "Weich",
-        "tintRich": "Reich",
-        "tintBold": "Fett"
+        "setColumnColor": "Farbe für {{name}} setzen"
       },
       "cards": {
         "actionsAria": "Aktionen für {{title}}",
@@ -2121,8 +2075,6 @@
       "world": "Welt",
       "addPage": "Seite hinzufügen",
       "searchPages": "Seiten zum Hinzufügen suchen",
-      "noMatchingPages": "Keine passenden Seiten.",
-      "noPagesToAdd": "Alle Standardseiten sind bereits in der Navigation enthalten. Sie können nach benutzerdefinierten Seiten suchen, um diese hinzuzufügen.",
       "reorderInstructions": "Drücke die Leertaste, um eine Seite aufzunehmen, bewege sie mit den Pfeiltasten und drücke dann die Leertaste, um sie abzulegen.",
       "changePageIcon": "Symbol ändern",
       "hidePage": "{{page}} entfernen",

@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "57597351d822-it",
-  "sourceRevision": "57597351d822019408889a39ea1123c9d3005d1b",
+  "version": "40b5ab52ac46-it",
+  "sourceRevision": "40b5ab52ac46179199129dbf9d9ee3098e12adc3",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -218,7 +218,6 @@
       "pixelSize": "{{count}}px",
       "lineHeightValue": "{{value}}×",
       "editorZoom": "Editor zoom: {{zoom}}%",
-      "resetZoom": "Reset to 100%",
       "writingSession": "Writing session",
       "dailyGoalStatus": "Today's writing: {{current}} of {{goal}} words",
       "recentWritingActivity": "Recent writing activity",
@@ -498,11 +497,6 @@
         "exitReadOnlyMode": "Disattiva modalità di sola lettura",
         "resetSidebarToDefaultSize": "Ripristina la dimensione predefinita della barra laterale"
       },
-      "concept": {
-        "positionImage": "Posizione immagine",
-        "addOrChangeImage": "Aggiungi/Cambia immagine",
-        "removeImage": "Rimuovi immagine"
-      },
       "image": {
         "small200": "Piccola (200px)",
         "medium400": "Media (400px)",
@@ -532,9 +526,6 @@
       },
       "sidebar": {
         "filterOnTags": "Filtra sui tag"
-      },
-      "relationship": {
-        "swapSourceTarget": "Scambia origine e destinazione"
       },
       "moons": {
         "cycleLength": "Durata del ciclo lunare completo in giorni",
@@ -684,11 +675,8 @@
       },
       "imageSelector": {
         "imageAriaLabel": "Concept image",
-        "positionImageAriaLabel": "Position concept image",
         "done": "Done",
         "donePositioningAriaLabel": "Done positioning concept image",
-        "editImageAriaLabel": "Edit concept image",
-        "removeCurrentImageAriaLabel": "Remove current image",
         "previousImage": "Previous image",
         "nextImage": "Next image",
         "goToImage": "Go to image {{index}}"
@@ -696,7 +684,6 @@
       "attributes": {
         "namePlaceholder": "Attribute name",
         "keyAriaLabel": "Attribute key",
-        "removeAriaLabel": "Remove attribute value",
         "cancelAddAriaLabel": "Cancel add attribute",
         "emptyDescription": "Attributes capture quick facts about this concept, such as a role, location, or appearance, so important details stay easy to reference.",
         "importPlaceholder": "Select concept...",
@@ -720,10 +707,8 @@
         "relativeDate": "Relative date",
         "datePending": "Date pending",
         "setDuration": "Set a duration",
-        "thisDate": "This date",
         "before": "before",
         "after": "after",
-        "relativePreviewLabel": "{{date}}, {{duration}} {{direction}} {{source}}",
         "durationUnits": {
           "years_one": "year",
           "years_other": "years",
@@ -738,19 +723,8 @@
     },
     "relationships": {
       "editor": {
-        "addDescription": "Create a new relationship between entities.",
-        "editTitle": "Edit relationship",
-        "editDescription": "Update this relationship's type or notes.",
-        "currentlySource": "Currently the source",
-        "currentlyTarget": "Currently the target",
-        "flipSourceTarget": "Flip source and target",
-        "entityToLink": "Concept or segment to link",
-        "selectEntityPlaceholder": "Select a concept or segment to link...",
         "createNewType": "Create new type…",
-        "typePlaceholder": "Eg. Family | Faction | Friend...",
-        "notesPlaceholder": "Notes (optional)",
         "relationshipNotes": "Relationship notes",
-        "preview": "Preview:",
         "updateError": "Could not update relationship"
       },
       "deleteTitle": "Delete Relationship",
@@ -903,7 +877,6 @@
         "exportAsPdf": "Export as PDF (.pdf)",
         "includeCoverInPdf": "Include cover",
         "exportAsHtml": "Export as HTML (.html)",
-        "exportAsEpub": "Export as EPUB (.epub)",
         "exportAsMarkdown": "Export as Markdown (.md)",
         "importFromWord": "Import from Word (.docx)",
         "importFromMarkdown": "Import from Markdown (.md)",
@@ -919,11 +892,9 @@
         "createLink": "Create Link",
         "createConcept": "Create concept from selection",
         "blockName": "Block name",
-        "pressEnterToSave": "Press Enter to save",
         "searchConceptsOrSegments": "Search concepts or segments...",
         "couldNotFindAnything": "Could not find anything :(",
         "splitSegment": "Create segment from selection",
-        "splitSegmentTitle": "Name new segment",
         "segmentName": "Segment name"
       },
       "mention": {
@@ -944,7 +915,6 @@
         }
       },
       "quickLinkConcept": "Link to \"{{name}}\"",
-      "quickLinkThisMention": "Link this mention",
       "quickLinkAllMentions_one": "Link 1 unlinked mention in this document",
       "quickLinkAllMentions": "Link all {{count}} unlinked mentions in this document",
       "slash": {
@@ -1101,8 +1071,6 @@
         "exportPdfFailed": "Failed to export to PDF",
         "exportHtmlSuccess": "Document exported to HTML successfully",
         "exportHtmlFailed": "Failed to export to HTML",
-        "exportEpubSuccess": "Document exported to EPUB successfully",
-        "exportEpubFailed": "Failed to export to EPUB",
         "exportMarkdownSuccess": "Document exported to Markdown successfully",
         "exportMarkdownFailed": "Failed to export to Markdown",
         "importWordSuccess": "Word document imported successfully",
@@ -1167,16 +1135,7 @@
         "ariaLabel": "Kanban view settings",
         "showEmptyColumns": "Show empty columns",
         "showNestedNotes": "Show nested notes",
-        "boardVisibility": "Board visibility",
-        "showNestedNotesHelp": "Show notes linked to each card directly under the card.",
-        "columnBorderStyle": "Column border style",
-        "columnColorMode": "Column colour mode",
-        "columnAppearance": "Column appearance",
-        "columnTintStrength": "Column tint strength",
-        "tintSubtle": "Subtle",
-        "tintSoft": "Soft",
-        "tintRich": "Rich",
-        "tintBold": "Bold"
+        "showNestedNotesHelp": "Show notes linked to each card directly under the card."
       },
       "cards": {
         "actionsAria": "Actions for {{title}}",
@@ -1430,8 +1389,6 @@
       "world": "World",
       "addPage": "Add page",
       "searchPages": "Search pages to add",
-      "noMatchingPages": "No matching pages.",
-      "noPagesToAdd": "All default pages are already in navigation. You can search to add a custom pages.",
       "reorderInstructions": "Press Space to pick up a page, use the arrow keys to move it, then press Space to drop it.",
       "changePageIcon": "Change icon",
       "hidePage": "Remove {{page}}",
