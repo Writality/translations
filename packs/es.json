@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "40b5ab52ac46-es",
-  "sourceRevision": "40b5ab52ac46179199129dbf9d9ee3098e12adc3",
+  "version": "798dbadfa158-es",
+  "sourceRevision": "798dbadfa158fdb8072f11ef5eb0ad16427af235",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -126,8 +126,7 @@
         "sections": {
           "moons": "Lunas",
           "week": "Semana"
-        },
-        "title": "Editor del sistema de tiempo"
+        }
       },
       "eras": {
         "description": "Configurar eras.",

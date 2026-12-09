@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "40b5ab52ac46-it",
-  "sourceRevision": "40b5ab52ac46179199129dbf9d9ee3098e12adc3",
+  "version": "798dbadfa158-it",
+  "sourceRevision": "798dbadfa158fdb8072f11ef5eb0ad16427af235",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -73,8 +73,7 @@
         "sections": {
           "moons": "Moons",
           "week": "Week"
-        },
-        "title": "Time system editor"
+        }
       },
       "eras": {
         "description": "Configure eras.",
