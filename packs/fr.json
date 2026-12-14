@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "0c81e999ad0b-fr",
-  "sourceRevision": "0c81e999ad0b1a947982615ad668b27bf413f3e6",
+  "version": "463b08b65110-fr",
+  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -558,7 +558,6 @@
         "noSegmentsYet": "Aucun segment pour l'instant",
         "noType": "Aucun type",
         "notSetUp": "Non configuré",
-        "noteCount": "Note #{{id}}",
         "notes": "Notes",
         "optionalResearchNote": "Note de recherche optionnelle",
         "paragraphSpacing": "Espacement des paragraphes",
@@ -1778,8 +1777,6 @@
       "settings": {
         "ariaLabel": "Paramètres de la vue Kanban",
         "showEmptyColumns": "Afficher les colonnes vides",
-        "showNestedNotes": "Afficher les notes imbriquées",
-        "showNestedNotesHelp": "Afficher les notes liées à chaque carte directement sous la carte.",
         "setColumnColor": "Définir la couleur pour {{name}}"
       },
       "cards": {
@@ -1787,17 +1784,12 @@
         "removeFromBoard": "Retirer du tableau",
         "editTagsAria": "Modifier les tags sur {{entityType}} {{entityId}}",
         "noMatchingTags": "Aucun tag correspondant",
-        "nestedNotes": "Notes imbriquées",
         "conceptFallback": "Concept #{{id}}",
         "segmentFallback": "Segment #{{id}}",
         "noContent": "Aucun contenu",
-        "openLinkedEntity": "Ouvrir la {{entityType}} {{name}} liée",
         "deleted": "{{type}} supprimé.",
         "deleteTitle": "Supprimer {{type}}",
         "deleteFailed": "Impossible de supprimer cette carte."
-      },
-      "list": {
-        "newNote": "Nouvelle note"
       },
       "dialog": {
         "placeholder": "Écrit ta note"

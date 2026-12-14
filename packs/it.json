@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "0c81e999ad0b-it",
-  "sourceRevision": "0c81e999ad0b1a947982615ad668b27bf413f3e6",
+  "version": "463b08b65110-it",
+  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -383,7 +383,6 @@
         "noSegmentsYet": "Ancora nessun segmento",
         "noType": "Nessun tipo",
         "notSetUp": "Non configurato",
-        "noteCount": "Nota #{{id}}",
         "notes": "Note",
         "optionalResearchNote": "Nota di ricerca facoltativa",
         "paragraphSpacing": "Spaziatura dei paragrafi",
@@ -1132,26 +1131,19 @@
     "kanban": {
       "settings": {
         "ariaLabel": "Kanban view settings",
-        "showEmptyColumns": "Show empty columns",
-        "showNestedNotes": "Show nested notes",
-        "showNestedNotesHelp": "Show notes linked to each card directly under the card."
+        "showEmptyColumns": "Show empty columns"
       },
       "cards": {
         "actionsAria": "Actions for {{title}}",
         "removeFromBoard": "Remove from board",
         "editTagsAria": "Edit tags on {{entityType}} {{entityId}}",
         "noMatchingTags": "No matching tags",
-        "nestedNotes": "Nested notes",
         "conceptFallback": "Concept #{{id}}",
         "segmentFallback": "Segment #{{id}}",
         "noContent": "No content",
-        "openLinkedEntity": "Open linked {{entityType}} {{name}}",
         "deleted": "{{type}} deleted.",
         "deleteTitle": "Delete {{type}}",
         "deleteFailed": "Could not delete this card."
-      },
-      "list": {
-        "newNote": "New note"
       },
       "dialog": {
         "placeholder": "Write your note"

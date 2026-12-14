@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "0c81e999ad0b-pt",
-  "sourceRevision": "0c81e999ad0b1a947982615ad668b27bf413f3e6",
+  "version": "463b08b65110-pt",
+  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -558,7 +558,6 @@
         "noSegmentsYet": "Nenhum segmento ainda",
         "noType": "Nenhum tipo",
         "notSetUp": "Não configurado",
-        "noteCount": "Nota #{{id}}",
         "notes": "Notas",
         "optionalResearchNote": "Nota de pesquisa opcional",
         "paragraphSpacing": "Espaçamento entre parágrafos:",
@@ -1778,8 +1777,6 @@
       "settings": {
         "ariaLabel": "Configurações da visualização kanban",
         "showEmptyColumns": "Exibir colunas vazias",
-        "showNestedNotes": "Exibir notas aninhadas",
-        "showNestedNotesHelp": "Exibir notas ligadas a cada cartão diretamente sob o cartão.",
         "setColumnColor": "Set colour for {{name}}"
       },
       "cards": {
@@ -1787,17 +1784,12 @@
         "removeFromBoard": "Remover do quadro",
         "editTagsAria": "Editar marcadores em {{entityType}} {{entityId}}",
         "noMatchingTags": "Sem marcadores correspondentes",
-        "nestedNotes": "Notas aninhadas",
         "conceptFallback": "Conceito #{{id}}",
         "segmentFallback": "Segmento #{{id}}",
         "noContent": "Nenhum conteúdo",
-        "openLinkedEntity": "Abrir {{entityType}} {{name}} vinculado",
         "deleted": "{{type}} excluído.",
         "deleteTitle": "Excluir {{type}}",
         "deleteFailed": "Não foi possível excluir este cartão."
-      },
-      "list": {
-        "newNote": "Nova nota"
       },
       "dialog": {
         "placeholder": "Escreva sua nota"

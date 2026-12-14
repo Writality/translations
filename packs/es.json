@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "0c81e999ad0b-es",
-  "sourceRevision": "0c81e999ad0b1a947982615ad668b27bf413f3e6",
+  "version": "463b08b65110-es",
+  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -558,7 +558,6 @@
         "noSegmentsYet": "Aún no hay segmentos",
         "noType": "Sin tipo",
         "notSetUp": "Sin configurar",
-        "noteCount": "Nota #{{id}}",
         "notes": "Notas",
         "optionalResearchNote": "Nota de investigación opcional",
         "paragraphSpacing": "Espacio entre párrafos",
@@ -1778,8 +1777,6 @@
       "settings": {
         "ariaLabel": "Ajustes de vista de Kanban",
         "showEmptyColumns": "Mostrar columnas vacías",
-        "showNestedNotes": "Mostrar notas anidadas",
-        "showNestedNotesHelp": "Mostrar notas vinculadas a cada tarjeta directamente debajo de la tarjeta.",
         "setColumnColor": "Establecer el color para {{name}}"
       },
       "cards": {
@@ -1787,17 +1784,12 @@
         "removeFromBoard": "Eliminar del tablero",
         "editTagsAria": "Editar etiquetas en {{entityType}} {{entityId}}",
         "noMatchingTags": "No hay etiquetas que coincidan",
-        "nestedNotes": "Notas anidadas",
         "conceptFallback": "Concepto #{{id}}",
         "segmentFallback": "Segmento #{{id}}",
         "noContent": "No hay contenido",
-        "openLinkedEntity": "Abrir enlace {{entityType}} {{name}}",
         "deleted": "{{type}} eliminado.",
         "deleteTitle": "Borrar {{type}}",
         "deleteFailed": "No se pudo eliminar esta tarjeta."
-      },
-      "list": {
-        "newNote": "Nueva nota"
       },
       "dialog": {
         "placeholder": "Escribe tu nota"

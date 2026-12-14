@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "0c81e999ad0b-de",
-  "sourceRevision": "0c81e999ad0b1a947982615ad668b27bf413f3e6",
+  "version": "463b08b65110-de",
+  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -558,7 +558,6 @@
         "noSegmentsYet": "Noch keine Segmente",
         "noType": "Kein Typ",
         "notSetUp": "Nicht eingerichtet",
-        "noteCount": "Notiz #{{id}}",
         "notes": "Notizen",
         "optionalResearchNote": "Optionale Recherchenotizen",
         "paragraphSpacing": "Absatzabstand",
@@ -1778,8 +1777,6 @@
       "settings": {
         "ariaLabel": "Kanban Ansichtseinstellungen",
         "showEmptyColumns": "Zeige leere Spalten",
-        "showNestedNotes": "Zeige verschachtelte Notizen",
-        "showNestedNotesHelp": "Zeigt die mit jeder Karte verknüpften Notizen direkt unter der Karte an.",
         "setColumnColor": "Farbe für {{name}} setzen"
       },
       "cards": {
@@ -1787,17 +1784,12 @@
         "removeFromBoard": "Vom Board entfernen",
         "editTagsAria": "Tags auf {{entityType}} {{entityId}} bearbeiten",
         "noMatchingTags": "Keine passenden Tags",
-        "nestedNotes": "Verschachtelte Notizen",
         "conceptFallback": "Konzept #{{id}}",
         "segmentFallback": "Segment #{{id}}",
         "noContent": "Kein Inhalt",
-        "openLinkedEntity": "Verknüpfte {{entityType}} {{name}} öffnen",
         "deleted": "{{type}} gelöscht.",
         "deleteTitle": "{{type}} löschen",
         "deleteFailed": "Diese Karte konnte nicht gelöscht werden."
-      },
-      "list": {
-        "newNote": "Neue Notiz"
       },
       "dialog": {
         "placeholder": "Schreibe deine Notiz"
