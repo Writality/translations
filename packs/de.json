@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "463b08b65110-de",
-  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
+  "version": "1c2abca1b86f-de",
+  "sourceRevision": "1c2abca1b86f6f0cef7e77b93a25f4d0a72bc268",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2557,11 +2557,7 @@
           "connected": "Connected as @{{username}}"
         },
         "connect": "Connect your username",
-        "reserve": "Reserve a username",
-        "reserveDescription": "Usernames are reserved on writality.com. Reserve one there, then connect it here with the same email address.",
-        "openWebsite": "Open writality.com",
         "emailDescription": "Writality will email you a six-digit code to connect this computer.",
-        "codeDescription": "Check your inbox for the code Writality just sent.",
         "email": "Email address you reserved with",
         "emailPlaceholder": "you@example.com",
         "send": "Email me a code",

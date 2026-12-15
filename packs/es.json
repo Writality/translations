@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "463b08b65110-es",
-  "sourceRevision": "463b08b65110cde76ab10ebad81c7b1030d79ca0",
+  "version": "1c2abca1b86f-es",
+  "sourceRevision": "1c2abca1b86f6f0cef7e77b93a25f4d0a72bc268",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2557,11 +2557,7 @@
           "connected": "Conectado como @{{username}}"
         },
         "connect": "Conecta tu nombre de usuario",
-        "reserve": "Reserva un nombre de usuario",
-        "reserveDescription": "Los nombres de usuario se reservan en writality.com. Reserva uno allí y luego conéctalo aquí con la misma dirección de correo electrónico.",
-        "openWebsite": "Abrir writality.com",
         "emailDescription": "Writality te enviará un correo con un código de seis dígitos para conectar este equipo.",
-        "codeDescription": "Comprueba tu bandeja de entrada para ver el código que Writality te acaba de enviar.",
         "email": "Dirección de correo con la que has reservado",
         "emailPlaceholder": "you@example.com",
         "send": "Envíame un código",
