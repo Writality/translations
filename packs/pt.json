@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "f62b187c009c-pt",
-  "sourceRevision": "f62b187c009c8a6032d9ab69af826c75173c69d8",
+  "version": "1e578bd27e78-pt",
+  "sourceRevision": "1e578bd27e788d857d484a9fce3950f2d7d5a2cf",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -1384,9 +1384,6 @@
     "dashboard": {
       "editProjectName": "Edit project name",
       "projectSummary": "Project summary",
-      "tabs": {
-        "progress": "Progress"
-      },
       "recentItemsUnavailable": "Recent items could not be loaded.",
       "continueEditing": "Continuar editando",
       "noSegmentsCreated": "Nenhum segmento criado",
@@ -1445,7 +1442,6 @@
         "goalNeedsMomentum": "Adicione atividade de escrita para calcular o seu ritmo atual.",
         "noDeadlineForecastVerdict": "Neste ritmo, você terminará perto de {{date}}.",
         "behindVerdict": "{{count}} dias ativos à frente neste ritmo.",
-        "momentumVerdict": "Visualização do impulso",
         "goalSummary": "{{remaining}} palavras restantes. Estabeleça {{perDay}} palavras por dia como meta em cada dia ativo de escrita.",
         "noDeadlineGoalSummary": "{{remaining}} palavras restantes. Cerca de {{days}} dias de escrita no seu ritmo atual.",
         "noDeadlineNeedsActivitySummary": "Faltam {{remaining}} palavras. Faça uma atividade de escrita para estimar sua data final.",
@@ -1465,7 +1461,6 @@
         "currentPace": "Current pace",
         "neededPace": "Needed pace",
         "composition": "Project composition",
-        "storySegments": "Story segments",
         "readingTime": "Reading time"
       },
       "progress": {
@@ -1498,7 +1493,6 @@
         "bestDay": "Best day (words added)",
         "activityChart": "Words added and removed over time",
         "bySegment": "Activity by segment",
-        "segmentPeriod": "Segment activity period",
         "segmentUnavailable": "Segment activity could not be loaded.",
         "distribution": "Segment distribution",
         "otherSegments": "Other segments",
@@ -1512,8 +1506,6 @@
     "overview": {
       "stories": "Histórias",
       "libraryView": "Library view",
-      "bookshelfView": "Bookshelf view",
-      "classicView": "Classic view",
       "mountains": "Mountains",
       "templateStory": "História modelo",
       "toggleArchiveShelf": "Toggle archive",
@@ -2394,15 +2386,8 @@
         "failure": "Não foi possível exportar a imagem do gráfico"
       },
       "preferences": {
-        "tooltip": "Preferências do gráfico",
         "close": "Fechar preferências do gráfico",
         "display": "Exibir",
-        "arrows": "Setas",
-        "showConcepts": "Show concepts",
-        "showSegments": "Show segments",
-        "showRelationships": "Show relationships",
-        "showImages": "Exibir imagens (quando disponível)",
-        "showMentions": "Show mentions",
         "animate": "Animar",
         "nodeSize": "Tamanho do nó",
         "nodeBorderRadius": "Raio da borda do nó",
@@ -2523,7 +2508,6 @@
       "turnOn": "Turn on",
       "turnOnModule": "Turn on {{module}} and add {{page}}",
       "modulesRow": "Modules",
-      "modulesTitle": "Project modules",
       "openModuleSettings": "Open module settings",
       "noMatches": "Nothing matches “{{query}}”.",
       "nothingToAdd": "Every page is in your navigation. Create a concept or segment to pin one here.",
@@ -2543,7 +2527,6 @@
       "goToFolder": "Ir para pasta {{name}}",
       "untitledConcept": "Untitled concept",
       "untitledSegment": "Untitled segment",
-      "untitledNote": "Untitled note",
       "docsTab": "Docs",
       "sidebarSections": "Sidebar sections",
       "searchDocs": "Search docs…",
@@ -3285,11 +3268,6 @@
         "done": "World page updated",
         "failed": "Your world page could not be updated. Try again in a moment."
       },
-      "tabs": {
-        "label": "Profile views",
-        "writing": "Writing",
-        "notes": "Notes"
-      },
       "metrics": {
         "totalWords": "Total words",
         "currentStreak": "Current streak",
@@ -3298,13 +3276,7 @@
         "days_other": "{{count}} days"
       },
       "activity": {
-        "year": "Activity year",
-        "recent": "Recent writing days",
-        "empty": "No writing recorded in {{year}}.",
-        "wordsAdded_one": "{{formatted}} word added",
-        "wordsAdded_other": "{{formatted}} words added",
-        "wordsRemoved_one": "{{formatted}} removed",
-        "wordsRemoved_other": "{{formatted}} removed"
+        "year": "Activity year"
       },
       "projects": {
         "title": "Projects",

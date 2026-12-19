@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "f62b187c009c-it",
-  "sourceRevision": "f62b187c009c8a6032d9ab69af826c75173c69d8",
+  "version": "1e578bd27e78-it",
+  "sourceRevision": "1e578bd27e788d857d484a9fce3950f2d7d5a2cf",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -819,7 +819,6 @@
         "goalNeedsMomentum": "Add writing activity to calculate your current pace.",
         "noDeadlineForecastVerdict": "At this pace, you’ll finish around {{date}}.",
         "behindVerdict": "{{count}} active days behind at this pace.",
-        "momentumVerdict": "Momentum view",
         "goalSummary": "{{remaining}} words left. Aim for {{perDay}} words on each active writing day.",
         "noDeadlineGoalSummary": "{{remaining}} words left. About {{days}} writing days at your current pace.",
         "noDeadlineNeedsActivitySummary": "{{remaining}} words left. Add writing activity to estimate your finish date.",
@@ -834,7 +833,6 @@
     },
     "overview": {
       "stories": "Stories",
-      "classicView": "Classic view",
       "templateStory": "Template Story",
       "noArchivedProjects": "No projects archived",
       "moveEarlier": "Move earlier",
@@ -1268,15 +1266,8 @@
         "failure": "Could not export graph image"
       },
       "preferences": {
-        "tooltip": "Graph preferences",
         "close": "Close graph preferences",
         "display": "Display",
-        "arrows": "Arrows",
-        "showConcepts": "Show concepts",
-        "showSegments": "Show segments",
-        "showRelationships": "Show relationships",
-        "showImages": "Show images (when available)",
-        "showMentions": "Show mentions",
         "animate": "Animate",
         "nodeSize": "Node size",
         "nodeBorderRadius": "Node border radius",
@@ -1394,8 +1385,7 @@
       "breadcrumb": "Breadcrumb",
       "goToFolder": "Go to folder {{name}}",
       "untitledConcept": "Untitled concept",
-      "untitledSegment": "Untitled segment",
-      "untitledNote": "Untitled note"
+      "untitledSegment": "Untitled segment"
     },
     "tabs": {
       "openTab": "Open tab {{name}}",

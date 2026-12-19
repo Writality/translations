@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "f62b187c009c-de",
-  "sourceRevision": "f62b187c009c8a6032d9ab69af826c75173c69d8",
+  "version": "1e578bd27e78-de",
+  "sourceRevision": "1e578bd27e788d857d484a9fce3950f2d7d5a2cf",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -1384,9 +1384,6 @@
     "dashboard": {
       "editProjectName": "Projektnamen bearbeiten",
       "projectSummary": "Projektzusammenfassung",
-      "tabs": {
-        "progress": "Fortschritt"
-      },
       "recentItemsUnavailable": "Die neuesten Einträge konnten nicht geladen werden.",
       "continueEditing": "Bearbeitung fortsetzen",
       "noSegmentsCreated": "Keine Segmente erstellt",
@@ -1445,7 +1442,6 @@
         "goalNeedsMomentum": "Fügen Sie Schreibaktivität hinzu, um das aktuelle Tempo zu berechnen.",
         "noDeadlineForecastVerdict": "Bei diesem Tempo wirst du etwa am {{date}} fertig sein.",
         "behindVerdict": "Bei diesem Tempo liegen noch {{count}} aktive Tage zurück.",
-        "momentumVerdict": "Momentum-Ansicht",
         "goalSummary": "{{remaining}} Wörter verbleiben. Strebe an jedem Tag, an dem du schreibst, {{perDay}} Wörter an.",
         "noDeadlineGoalSummary": "{{remaining}} Wörter verbleiben. Bei Ihrem derzeitigen Tempo sind es noch etwa {{days}} Tage Schreibzeit.",
         "noDeadlineNeedsActivitySummary": "{{remaining}} Wörter verbleiben. Füge eine Schreibaktivität hinzu, um dein voraussichtliches Fertigstellungsdatum abzuschätzen.",
@@ -1465,7 +1461,6 @@
         "currentPace": "Aktuelles Tempo",
         "neededPace": "Benötigtes Tempo",
         "composition": "Projektkomposition",
-        "storySegments": "Handlungsabschnitte",
         "readingTime": "Lesezeit"
       },
       "progress": {
@@ -1498,7 +1493,6 @@
         "bestDay": "Bester Tag (Wörter hinzugefügt)",
         "activityChart": "Wörter hinzugefügt und entfernt im Laufe der Zeit",
         "bySegment": "Aktivität nach Segment",
-        "segmentPeriod": "Segment activity period",
         "segmentUnavailable": "Segment activity could not be loaded.",
         "distribution": "Segmentverteilung",
         "otherSegments": "Andere Segmente",
@@ -1512,8 +1506,6 @@
     "overview": {
       "stories": "Geschichten",
       "libraryView": "Bibliotheksansicht",
-      "bookshelfView": "Bücherregalansicht",
-      "classicView": "Klassische Ansicht",
       "mountains": "Mountains",
       "templateStory": "Vorlagengeschichte",
       "toggleArchiveShelf": "Toggle archive",
@@ -2394,15 +2386,8 @@
         "failure": "Diagrammbild konnte nicht exportieren werden"
       },
       "preferences": {
-        "tooltip": "Diagramm Einstellungen",
         "close": "Diagrammeinstellungen schließen",
         "display": "Anzeige",
-        "arrows": "Pfeile",
-        "showConcepts": "Konzepte anzeigen",
-        "showSegments": "Segmente anzeigen",
-        "showRelationships": "Beziehungen anzeigen",
-        "showImages": "Bilder anzeigen (falls verfügbar)",
-        "showMentions": "Erwähnungen anzeigen",
         "animate": "Animieren",
         "nodeSize": "Knotengröße",
         "nodeBorderRadius": "Knotenrandradius",
@@ -2523,7 +2508,6 @@
       "turnOn": "Turn on",
       "turnOnModule": "Turn on {{module}} and add {{page}}",
       "modulesRow": "Modules",
-      "modulesTitle": "Project modules",
       "openModuleSettings": "Open module settings",
       "noMatches": "Nothing matches “{{query}}”.",
       "nothingToAdd": "Every page is in your navigation. Create a concept or segment to pin one here.",
@@ -2543,7 +2527,6 @@
       "goToFolder": "Gehe zum Ordner {{name}}",
       "untitledConcept": "Unbenanntes Konzept",
       "untitledSegment": "Unbenanntes Segment",
-      "untitledNote": "Unbenannte Notiz",
       "docsTab": "Dokumente",
       "sidebarSections": "Seitenleistenabschnitte",
       "searchDocs": "Dokumentation durchsuchen...",
@@ -3285,11 +3268,6 @@
         "done": "World page updated",
         "failed": "Your world page could not be updated. Try again in a moment."
       },
-      "tabs": {
-        "label": "Profile views",
-        "writing": "Writing",
-        "notes": "Notes"
-      },
       "metrics": {
         "totalWords": "Total words",
         "currentStreak": "Aktuelle Serie",
@@ -3298,13 +3276,7 @@
         "days_other": "{{count}} days"
       },
       "activity": {
-        "year": "Activity year",
-        "recent": "Recent writing days",
-        "empty": "No writing recorded in {{year}}.",
-        "wordsAdded_one": "{{formatted}} word added",
-        "wordsAdded_other": "{{formatted}} words added",
-        "wordsRemoved_one": "{{formatted}} removed",
-        "wordsRemoved_other": "{{formatted}} removed"
+        "year": "Activity year"
       },
       "projects": {
         "title": "Projects",

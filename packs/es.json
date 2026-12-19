@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "f62b187c009c-es",
-  "sourceRevision": "f62b187c009c8a6032d9ab69af826c75173c69d8",
+  "version": "1e578bd27e78-es",
+  "sourceRevision": "1e578bd27e788d857d484a9fce3950f2d7d5a2cf",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -1384,9 +1384,6 @@
     "dashboard": {
       "editProjectName": "Editar nombre del proyecto",
       "projectSummary": "Resumen del proyecto",
-      "tabs": {
-        "progress": "Progreso"
-      },
       "recentItemsUnavailable": "No se han podido cargar los elementos recientes.",
       "continueEditing": "Continuar editando",
       "noSegmentsCreated": "No hay segmentos creados",
@@ -1445,7 +1442,6 @@
         "goalNeedsMomentum": "Añade actividad de escritura para calcular tu ritmo actual.",
         "noDeadlineForecastVerdict": "A este ritmo, terminarás alrededor de {{date}}.",
         "behindVerdict": "A este ritmo, estás atrasado {{count}} días activos",
-        "momentumVerdict": "Vista del impulso",
         "goalSummary": "Quedan {{remaining}} palabras. Intenta escribir {{perDay}} palabras cada día que te dediques a escribir.",
         "noDeadlineGoalSummary": "Quedan {{remaining}} palabras. Unos {{days}} días de escritura al ritmo actual",
         "noDeadlineNeedsActivitySummary": "Quedan {{remaining}} palabras. Añade una actividad de redacción para calcular la fecha de finalización.",
@@ -1465,7 +1461,6 @@
         "currentPace": "Ritmo actual",
         "neededPace": "Ritmo necesario",
         "composition": "Composición del proyecto",
-        "storySegments": "Segmentos de historia",
         "readingTime": "Tiempo de lectura"
       },
       "progress": {
@@ -1498,7 +1493,6 @@
         "bestDay": "Mejor día (palabras añadidas)",
         "activityChart": "Palabras añadidas y eliminadas a lo largo del tiempo",
         "bySegment": "Actividad por segmento",
-        "segmentPeriod": "Periodo de actividad del segmento",
         "segmentUnavailable": "No se ha podido cargar la actividad del segmento.",
         "distribution": "Distribución de segmentos",
         "otherSegments": "Otros segmentos",
@@ -1512,8 +1506,6 @@
     "overview": {
       "stories": "Historias",
       "libraryView": "Vista de biblioteca",
-      "bookshelfView": "Vista del estante",
-      "classicView": "Vista clásica",
       "mountains": "Montañas",
       "templateStory": "Plantilla de historia",
       "toggleArchiveShelf": "Alternar archivo",
@@ -2394,15 +2386,8 @@
         "failure": "No se pudo exportar la imagen de la gráfica"
       },
       "preferences": {
-        "tooltip": "Preferencias de gráfico",
         "close": "Cerrar preferencias de gráfico",
         "display": "Mostrar",
-        "arrows": "Flechas",
-        "showConcepts": "Mostrar conceptos",
-        "showSegments": "Mostrar segmentos",
-        "showRelationships": "Mostrar relaciones",
-        "showImages": "Mostrar imágenes (cuando estén disponibles)",
-        "showMentions": "Mostrar menciones",
         "animate": "Animar",
         "nodeSize": "Tamaño del nodo",
         "nodeBorderRadius": "Radio del borde del nodo",
@@ -2523,7 +2508,6 @@
       "turnOn": "Activar",
       "turnOnModule": "Activar {{module}} y añadir {{page}}",
       "modulesRow": "Módulos",
-      "modulesTitle": "Módulos del proyecto",
       "openModuleSettings": "Abrir ajustes del módulo",
       "noMatches": "Nada coincide con “{{query}}”.",
       "nothingToAdd": "Todas las páginas están ya en tu navegación. Crea un concepto o segmento para fijar uno aquí.",
@@ -2543,7 +2527,6 @@
       "goToFolder": "Ir a la carpeta {{name}}",
       "untitledConcept": "Concepto sin título",
       "untitledSegment": "Segmento sin título",
-      "untitledNote": "Nota sin título",
       "docsTab": "Documentos",
       "sidebarSections": "Secciones de la barra lateral",
       "searchDocs": "Buscar documentos...",
@@ -3285,11 +3268,6 @@
         "done": "Página del mundo actualizada",
         "failed": "Tu página del mundo no ha podido ser actualizada. Inténtalo de nuevo en un momento."
       },
-      "tabs": {
-        "label": "Vistas del perfil",
-        "writing": "Escritura",
-        "notes": "Notas"
-      },
       "metrics": {
         "totalWords": "Palabras totales",
         "currentStreak": "Racha actual",
@@ -3298,13 +3276,7 @@
         "days_other": "{{count}} días"
       },
       "activity": {
-        "year": "Año de actividad",
-        "recent": "Días recientes de escritura",
-        "empty": "Ningún escrito registrado en {{year}}.",
-        "wordsAdded_one": "{{formatted}} palabra añadida",
-        "wordsAdded_other": "{{formatted}} palabras añadidas",
-        "wordsRemoved_one": "{{formatted}} eliminado",
-        "wordsRemoved_other": "{{formatted}} eliminado"
+        "year": "Año de actividad"
       },
       "projects": {
         "title": "Proyectos principales",
