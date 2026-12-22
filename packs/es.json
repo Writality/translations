@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "5d3a48970c33-es",
-  "sourceRevision": "5d3a48970c333aba982455d78e77ec6a184743f2",
+  "version": "3c676cf32dbb-es",
+  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2377,8 +2377,6 @@
         "description": "Crear conceptos con relaciones para ver el gráfico"
       },
       "goTo": "Ir a",
-      "clearSelection": "Anular selección",
-      "fitToView": "Ajustar para ver",
       "export": {
         "button": "Exportar gráfico",
         "exporting": "Exportando gráfico...",
@@ -2388,22 +2386,8 @@
       "preferences": {
         "close": "Cerrar preferencias de gráfico",
         "display": "Mostrar",
-        "animate": "Animar",
-        "nodeSize": "Tamaño del nodo",
-        "nodeBorderRadius": "Radio del borde del nodo",
-        "linkThickness": "Grosor del enlace",
-        "centerForce": "Centrar fuerza",
-        "repelForce": "Fuerza de repulsión",
-        "chargeDistance": "Distancia de carga",
-        "linkForce": "Vincular fuerza",
-        "linkDistance": "Vincular distancia",
         "groups": {
-          "title": "Grupos",
-          "delete": "Eliminar grupo",
-          "toggleDetails": "Alternar detalles del grupo",
-          "groupName": "Nombre del grupo",
-          "matchBy": "Igualado por",
-          "matchValue": "Seleccionar valor"
+          "title": "Grupos"
         },
         "filters": {
           "title": "Filtros",
@@ -2413,81 +2397,9 @@
           "anyType": "Cualquier tipo",
           "anyRelationshipType": "Cualquier tipo de relación",
           "anyTag": "Cualquier etiqueta",
-          "anyConcept": "Cualquier concepto",
-          "orphans": "Mostrar conceptos desconectados",
           "empty": "Ningún concepto coincide con los filtros actuales."
-        },
-        "resetDefaults": "Restablecer ajustes por defecto",
-        "sliderHelp": {
-          "nodeSize": {
-            "title": "Escalar tamaño del nodo",
-            "increase": "Aumentar: los nodos se hacen más grandes y prominentes.",
-            "decrease": "Disminuir: los nodos se vuelven más pequeños y menos dominantes."
-          },
-          "nodeBorderRadius": {
-            "title": "Redondea las esquinas de las formas del nodo.",
-            "increase": "Aumentar: las esquinas se vuelven más redondeadas (como círculos).",
-            "decrease": "Disminución: las esquinas se vuelven más marcadas (como cuadrados)."
-          },
-          "linkThickness": {
-            "title": "Establece el grosor de la línea para los enlaces de la relación.",
-            "increase": "Aumentar: los enlaces aparecen más gruesos.",
-            "decrease": "Disminuir: los enlaces aparecen más finos y sutiles."
-          },
-          "centerForce": {
-            "title": "Atraer nodos hacia el centro del gráfico.",
-            "increase": "Aumentar: el diseño permanece concentrado alrededor del centro.",
-            "decrease": "Disminuir: el diseño puede extenderse más lejos del centro."
-          },
-          "axisForceX": {
-            "title": "Tirón horizontal hacia la línea central.",
-            "increase": "Aumentar: los nodos se alinean más fuerte a lo largo del eje X.",
-            "decrease": "Disminuir: alineamiento horizontal más débil."
-          },
-          "axisForceY": {
-            "title": "Tirón vertical hacia la línea central.",
-            "increase": "Aumentar: los nodos se alinean más fuerte a lo largo del eje Y.",
-            "decrease": "Disminuir: alineamiento vertical más débil."
-          },
-          "radialForce": {
-            "title": "Atrae los nodos hacia/alrededor de un radio del centro.",
-            "increase": "Aumentar: organización más fuerte en forma de anillo.",
-            "decrease": "Disminuir: organización radial más débil."
-          },
-          "orphanOrbitOuterRadius": {
-            "title": "Distancia de nodos aislados del centro cuando la órbita está habilitada.",
-            "increase": "Aumentar: los nodos aislados orbitan más lejos.",
-            "decrease": "Disminuir los nodos aislados orbitan más cerca."
-          },
-          "orphanOrbitStrength": {
-            "title": "En qué medida los nodos aislados se mantienen en su trayectoria orbital.",
-            "increase": "Aumentar: los nodos aislados se permanecen en órbita con más firmeza.",
-            "decrease": "Disminuir: los nodos aislados se desvían más libremente."
-          },
-          "repelForce": {
-            "title": "Con cuánta fuerza los nodos se repelen entre sí.",
-            "increase": "Aumentar: más separación y espaciado.",
-            "decrease": "Disminuir: clúster más denso."
-          },
-          "chargeDistance": {
-            "title": "Distancia máxima donde la repulsión del nodo tiene efecto.",
-            "increase": "Aumentar: la repulsión afecta a los nodos más de lejos.",
-            "decrease": "Disminuir: la repulsión es más local/de corto alcance."
-          },
-          "linkForce": {
-            "title": "Cuán fuerte los enlaces unen a los nodos conectados.",
-            "increase": "Disminuir: los nodos conectados permanecen más cerca.",
-            "decrease": "Disminuir: los nodos conectados pueden separarse más."
-          },
-          "linkDistance": {
-            "title": "Longitud objetivo de los enlaces entre nodos conectados",
-            "increase": "Aumento: los nodos conectados se alejan.",
-            "decrease": "Disminuir: los nodos conectados se acercan."
-          }
         }
-      },
-      "mentionCount_one": "{{count}} mención",
-      "mentionCount_other": "{{count}} menciones"
+      }
     },
     "map": {
       "pinPreview": {

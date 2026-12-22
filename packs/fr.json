@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "5d3a48970c33-fr",
-  "sourceRevision": "5d3a48970c333aba982455d78e77ec6a184743f2",
+  "version": "3c676cf32dbb-fr",
+  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2377,8 +2377,6 @@
         "description": "Créer des concepts avec des relations pour voir le graphique"
       },
       "goTo": "Aller à",
-      "clearSelection": "Effacer la sélection",
-      "fitToView": "Ajuster à l'écran",
       "export": {
         "button": "Exporter graphe",
         "exporting": "Exportation du graphe...",
@@ -2388,22 +2386,8 @@
       "preferences": {
         "close": "Fermer les préférences du graphe",
         "display": "Afficher",
-        "animate": "Animer",
-        "nodeSize": "Taille du nœud",
-        "nodeBorderRadius": "Rayon du noeud",
-        "linkThickness": "Épaisseur du lien",
-        "centerForce": "Force de centralisation",
-        "repelForce": "Force de répulsion",
-        "chargeDistance": "Distance de chargement",
-        "linkForce": "Force de lien",
-        "linkDistance": "Distance de lien",
         "groups": {
-          "title": "Groupes",
-          "delete": "Supprimer le groupe",
-          "toggleDetails": "Activer/désactiver les détails du groupe",
-          "groupName": "Nom du groupe",
-          "matchBy": "Correspond à",
-          "matchValue": "Sélectionner une valeur"
+          "title": "Groupes"
         },
         "filters": {
           "title": "Filtres",
@@ -2413,81 +2397,9 @@
           "anyType": "Tout type",
           "anyRelationshipType": "Tout type de relation",
           "anyTag": "Tout tag",
-          "anyConcept": "Tout concept",
-          "orphans": "Afficher les concepts non connectés",
           "empty": "Aucun concept ne correspond aux filtres actuels."
-        },
-        "resetDefaults": "Réinitialiser les valeurs par défaut",
-        "sliderHelp": {
-          "nodeSize": {
-            "title": "Échelle de la taille du nœud.",
-            "increase": "Augmentation : les nœuds deviennent plus grands et plus importants.",
-            "decrease": "Diminution : les nœuds deviennent plus petits et moins dominants."
-          },
-          "nodeBorderRadius": {
-            "title": "Arrondit les coins des formes de noeuds.",
-            "increase": "Augmentation : les coins deviennent arrondis (vers les cercles).",
-            "decrease": "Diminuer : les coins deviennent plus pointus (vers les carrés)."
-          },
-          "linkThickness": {
-            "title": "Définit l'épaisseur des lignes pour les liens de relation.",
-            "increase": "Augmenter : les liens apparaissent plus gras.",
-            "decrease": "Diminuer : les liens apparaissent plus fins."
-          },
-          "centerForce": {
-            "title": "Tirez des nœuds vers le centre du graphique.",
-            "increase": "Augmenter : la disposition reste plus serrée autour du centre.",
-            "decrease": "Diminuer : la disposition peut se propager plus loin du centre."
-          },
-          "axisForceX": {
-            "title": "Tirer horizontalement vers la ligne centrale.",
-            "increase": "Augmenter : les nœuds s'alignent plus fortement le long de l'axe X.",
-            "decrease": "Diminuer : alignement horizontal plus faible."
-          },
-          "axisForceY": {
-            "title": "Tirer verticalement vers la ligne centrale.",
-            "increase": "Augmenter : les nœuds s'alignent plus fortement le long de l'axe Y.",
-            "decrease": "Diminuer : alignement horizontal plus faible."
-          },
-          "radialForce": {
-            "title": "Attire les nœuds vers un rayon autour du centre.",
-            "increase": "Augmenter : organisation en anneau plus marquée.",
-            "decrease": "Diminuer : organisation radiale plus faible."
-          },
-          "orphanOrbitOuterRadius": {
-            "title": "Distance des nœuds isolés du centre lorsque l'orbite est activée.",
-            "increase": "Augmenter : les nœuds isolés orbitent plus loin.",
-            "decrease": "Diminuer : les nœuds isolés orbitent plus près."
-          },
-          "orphanOrbitStrength": {
-            "title": "À quel point les nœuds isolés restent sur leur trajectoire orbitale.",
-            "increase": "Augmenter : les nœuds isolés se tiennent plus fermement en orbite.",
-            "decrease": "Diminuer : les nœuds isolés dérivent plus librement."
-          },
-          "repelForce": {
-            "title": "À quel point les nœuds se repoussent mutuellement.",
-            "increase": "Augmenter : plus de séparation et d'espacement.",
-            "decrease": "Diminuer : regroupement plus dense."
-          },
-          "chargeDistance": {
-            "title": "Distance maximale où la répulsion des nœuds a des effets.",
-            "increase": "Augmenter : la répulsion affecte les nœuds de plus loin.",
-            "decrease": "Diminuer : la répulsion est plus locale/à courte portée."
-          },
-          "linkForce": {
-            "title": "À quel point les liens attirent les nœuds connectés entre eux.",
-            "increase": "Augmenter : les nœuds connectés restent plus serrés.",
-            "decrease": "Diminuer : les nœuds connectés peuvent dériver plus loin."
-          },
-          "linkDistance": {
-            "title": "Longueur cible des liens entre les nœuds connectés.",
-            "increase": "Augmenter : les nœuds connectés sont plus éloignés.",
-            "decrease": "Diminuer : les nœuds connectés se rapprochent."
-          }
         }
-      },
-      "mentionCount_one": "{{count}} mention",
-      "mentionCount_other": "{{count}} mentions"
+      }
     },
     "map": {
       "pinPreview": {

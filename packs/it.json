@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "5d3a48970c33-it",
-  "sourceRevision": "5d3a48970c333aba982455d78e77ec6a184743f2",
+  "version": "3c676cf32dbb-it",
+  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -1257,8 +1257,6 @@
         "description": "Create concepts with relationships to see the graph"
       },
       "goTo": "Go to",
-      "clearSelection": "Clear Selection",
-      "fitToView": "Fit to view",
       "export": {
         "button": "Export graph",
         "exporting": "Exporting graph...",
@@ -1268,22 +1266,8 @@
       "preferences": {
         "close": "Close graph preferences",
         "display": "Display",
-        "animate": "Animate",
-        "nodeSize": "Node size",
-        "nodeBorderRadius": "Node border radius",
-        "linkThickness": "Link thickness",
-        "centerForce": "Centring force",
-        "repelForce": "Repel force",
-        "chargeDistance": "Charge distance",
-        "linkForce": "Link force",
-        "linkDistance": "Link distance",
         "groups": {
-          "title": "Groups",
-          "delete": "Delete group",
-          "toggleDetails": "Toggle group details",
-          "groupName": "Group name",
-          "matchBy": "Match by",
-          "matchValue": "Select value"
+          "title": "Groups"
         },
         "filters": {
           "title": "Filters",
@@ -1293,77 +1277,7 @@
           "anyType": "Any type",
           "anyRelationshipType": "Any relationship type",
           "anyTag": "Any tag",
-          "anyConcept": "Any concept",
-          "orphans": "Show unconnected concepts",
           "empty": "No concepts match the current filters."
-        },
-        "resetDefaults": "Reset defaults",
-        "sliderHelp": {
-          "nodeSize": {
-            "title": "Scales node size.",
-            "increase": "Increase: nodes become larger and more prominent.",
-            "decrease": "Decrease: nodes become smaller and less dominant."
-          },
-          "nodeBorderRadius": {
-            "title": "Rounds the corners of node shapes.",
-            "increase": "Increase: corners become rounder (toward circles).",
-            "decrease": "Decrease: corners become sharper (toward squares)."
-          },
-          "linkThickness": {
-            "title": "Sets line thickness for relationship links.",
-            "increase": "Increase: links appear bolder.",
-            "decrease": "Decrease: links appear thinner and subtler."
-          },
-          "centerForce": {
-            "title": "Pulls nodes toward the graph centre.",
-            "increase": "Increase: layout stays tighter around the centre.",
-            "decrease": "Decrease: layout can spread farther from the centre."
-          },
-          "axisForceX": {
-            "title": "Horizontal pull toward the centre line.",
-            "increase": "Increase: nodes align more strongly along the X axis.",
-            "decrease": "Decrease: weaker horizontal alignment."
-          },
-          "axisForceY": {
-            "title": "Vertical pull toward the centre line.",
-            "increase": "Increase: nodes align more strongly along the Y axis.",
-            "decrease": "Decrease: weaker vertical alignment."
-          },
-          "radialForce": {
-            "title": "Pulls nodes toward/around a radius from centre.",
-            "increase": "Increase: stronger ring-like organisation.",
-            "decrease": "Decrease: weaker radial organisation."
-          },
-          "orphanOrbitOuterRadius": {
-            "title": "Distance of isolated nodes from the centre when orbit is enabled.",
-            "increase": "Increase: isolated nodes orbit farther out.",
-            "decrease": "Decrease: isolated nodes orbit closer in."
-          },
-          "orphanOrbitStrength": {
-            "title": "How strongly isolated nodes stay on their orbit path.",
-            "increase": "Increase: isolated nodes stick to orbit more firmly.",
-            "decrease": "Decrease: isolated nodes drift more freely."
-          },
-          "repelForce": {
-            "title": "How strongly nodes push each other apart.",
-            "increase": "Increase: more separation and spacing.",
-            "decrease": "Decrease: denser clustering."
-          },
-          "chargeDistance": {
-            "title": "Maximum distance where node repulsion has effect.",
-            "increase": "Increase: repulsion affects nodes from farther away.",
-            "decrease": "Decrease: repulsion is more local/short-range."
-          },
-          "linkForce": {
-            "title": "How strongly links pull connected nodes together.",
-            "increase": "Increase: connected nodes stay tighter.",
-            "decrease": "Decrease: connected nodes can drift farther apart."
-          },
-          "linkDistance": {
-            "title": "Target length of links between connected nodes.",
-            "increase": "Increase: connected nodes sit farther apart.",
-            "decrease": "Decrease: connected nodes sit closer together."
-          }
         }
       }
     },

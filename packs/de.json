@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "5d3a48970c33-de",
-  "sourceRevision": "5d3a48970c333aba982455d78e77ec6a184743f2",
+  "version": "3c676cf32dbb-de",
+  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2377,8 +2377,6 @@
         "description": "Erstellen Sie Konzepte mit Verknüpfungen, um das Diagramm anzuzeigen."
       },
       "goTo": "Gehe zu",
-      "clearSelection": "Auswahl aufheben",
-      "fitToView": "An Ansicht anpassen",
       "export": {
         "button": "Diagramm exportieren",
         "exporting": "Exportiere Diagramm...",
@@ -2388,22 +2386,8 @@
       "preferences": {
         "close": "Diagrammeinstellungen schließen",
         "display": "Anzeige",
-        "animate": "Animieren",
-        "nodeSize": "Knotengröße",
-        "nodeBorderRadius": "Knotenrandradius",
-        "linkThickness": "Verbindungsstärke",
-        "centerForce": "Zentrierkraft",
-        "repelForce": "Abwehrkraft",
-        "chargeDistance": "Ladeentfernung",
-        "linkForce": "Verknüpfungskraft",
-        "linkDistance": "Verknüpfungsdistanz",
         "groups": {
-          "title": "Gruppen",
-          "delete": "Gruppe löschen",
-          "toggleDetails": "Gruppendetails umschalten",
-          "groupName": "Gruppenname",
-          "matchBy": "Suche nach",
-          "matchValue": "Wert auswählen"
+          "title": "Gruppen"
         },
         "filters": {
           "title": "Filter",
@@ -2413,81 +2397,9 @@
           "anyType": "Beliebiger Typ",
           "anyRelationshipType": "Beliebiger Beziehungstyp",
           "anyTag": "Beliebiges Schlagwort",
-          "anyConcept": "Beliebiges Konzept",
-          "orphans": "Nicht verknüpfte Konzepte anzeigen",
           "empty": "Keine Kontexte entsprechen den aktuellen Filtern."
-        },
-        "resetDefaults": "Auf Standard zurücksetzen",
-        "sliderHelp": {
-          "nodeSize": {
-            "title": "Skaliert die Knotengröße.",
-            "increase": "Zunehmen: Knoten werden größer und prominenter.",
-            "decrease": "Reduzieren: Knoten werden kleiner und weniger dominant."
-          },
-          "nodeBorderRadius": {
-            "title": "Rundet die Ecken der Knotenformen.",
-            "increase": "Zunehmen: Ecken werden runder (gegen Kreise).",
-            "decrease": "Reduzieren: Ecken werden schärfer (gegen Quadrate)."
-          },
-          "linkThickness": {
-            "title": "Legt die Linienstärke für Beziehungsverbindungen fest.",
-            "increase": "Zunehmen: Verbindungen erscheinen fetter.",
-            "decrease": "Verringern: Verbindungen erscheinen dünner und subtiler."
-          },
-          "centerForce": {
-            "title": "Zieht Knoten in Richtung des Diagrammzentrums.",
-            "increase": "Vergrößern: Das Layout bleibt in der Mitte kompakter.",
-            "decrease": "Verringern: Das Layout kann sich weiter vom Mittelpunkt ausbreiten."
-          },
-          "axisForceX": {
-            "title": "Horizontaler Zug in Richtung Mittellinie.",
-            "increase": "Vergrößern: Die Knoten werden stärker entlang der X-Achse ausgerichtet.",
-            "decrease": "Verringern: schwächere horizontale Ausrichtung."
-          },
-          "axisForceY": {
-            "title": "Vertikales Ziehen in Richtung der Mittellinie.",
-            "increase": "Vergrößern: Die Knoten richten sich stärker entlang der Y-Achse aus.",
-            "decrease": "Verringern: schwächere vertikale Ausrichtung."
-          },
-          "radialForce": {
-            "title": "Zieht Knoten in Richtung eines Radius vom Mittelpunkt aus bzw. um diesen herum.",
-            "increase": "Vergrößern: stärkere ringförmige Organisation.",
-            "decrease": "Verringern: schwächere radiale Organisation."
-          },
-          "orphanOrbitOuterRadius": {
-            "title": "Abstand isolierter Knoten vom Zentrum, wenn Schwenken aktiviert ist.",
-            "increase": "Vergrößern: Isolierte Knoten bewegen sich in weiterem Abstand.",
-            "decrease": "Verringern: Isolierte Knoten bewegen sich näher heran."
-          },
-          "orphanOrbitStrength": {
-            "title": "Wie stark isolierte Knoten auf ihrer Umlaufbahn bleiben.",
-            "increase": "Vergrößern: Isolierte Knoten halten sich fester in ihrer Umlaufbahn.",
-            "decrease": "Verringern: Isolierte Knoten bewegen sich freier."
-          },
-          "repelForce": {
-            "title": "Wie stark die Knoten sich gegenseitig auseinanderdrücken.",
-            "increase": "Vergrößern: mehr Abstand und Zwischenräume.",
-            "decrease": "Verringern: dichtere Clusterbildung."
-          },
-          "chargeDistance": {
-            "title": "Maximale Entfernung, in der die Knotenabstoßung wirksam ist.",
-            "increase": "Vergrößern: Die Abstoßung wirkt sich auf Knoten aus größerer Entfernung aus.",
-            "decrease": "Verringern: Die Abstoßung wirkt eher lokal bzw. auf kurze Distanz."
-          },
-          "linkForce": {
-            "title": "Wie stark ziehen Verbindungen die miteinander verbundenen Knoten zueinander?",
-            "increase": "Vergrößern: Die verbundenen Knoten bleiben enger beieinander.",
-            "decrease": "Verringern: Verbundene Knoten können sich weiter voneinander entfernen."
-          },
-          "linkDistance": {
-            "title": "Ziellänge der Verbindungen zwischen verbundenen Knoten.",
-            "increase": "Vergrößern: Die verbundenen Knoten liegen weiter auseinander.",
-            "decrease": "Verringern: Die verbundenen Knoten liegen näher beieinander."
-          }
         }
-      },
-      "mentionCount_one": "{{count}} Erwähnung",
-      "mentionCount_other": "{{count}} Erwähnungen"
+      }
     },
     "map": {
       "pinPreview": {

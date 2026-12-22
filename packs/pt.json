@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "5d3a48970c33-pt",
-  "sourceRevision": "5d3a48970c333aba982455d78e77ec6a184743f2",
+  "version": "3c676cf32dbb-pt",
+  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2377,8 +2377,6 @@
         "description": "Crie conceitos com relacionamentos para ver o gráfico"
       },
       "goTo": "Ir para",
-      "clearSelection": "Limpar seleção",
-      "fitToView": "Ajustar à área de visualização",
       "export": {
         "button": "Exportar gráfico",
         "exporting": "Exportando gráfico...",
@@ -2388,22 +2386,8 @@
       "preferences": {
         "close": "Fechar preferências do gráfico",
         "display": "Exibir",
-        "animate": "Animar",
-        "nodeSize": "Tamanho do nó",
-        "nodeBorderRadius": "Raio da borda do nó",
-        "linkThickness": "Espessura do link",
-        "centerForce": "Centralizando força",
-        "repelForce": "Repelir força",
-        "chargeDistance": "Distância da carga",
-        "linkForce": "Força do link",
-        "linkDistance": "Distância do link",
         "groups": {
-          "title": "Grupos",
-          "delete": "Excluir grupo",
-          "toggleDetails": "Alternar detalhes do grupo",
-          "groupName": "Nome do grupo",
-          "matchBy": "Correspondência por",
-          "matchValue": "Selecionar valor"
+          "title": "Grupos"
         },
         "filters": {
           "title": "Filtros",
@@ -2413,81 +2397,9 @@
           "anyType": "Qualquer tipo",
           "anyRelationshipType": "Qualquer tipo de relacionamento",
           "anyTag": "Qualquer marcador",
-          "anyConcept": "Qualquer conceito",
-          "orphans": "Exibir conceitos não conectados",
           "empty": "Nenhum conceito corresponde aos filtros atuais."
-        },
-        "resetDefaults": "Redefinir para o padrão",
-        "sliderHelp": {
-          "nodeSize": {
-            "title": "Altera o tamanho do nó.",
-            "increase": "Aumentar: nós maiores e mais proeminentes.",
-            "decrease": "Diminuir: nós menores e menos dominantes."
-          },
-          "nodeBorderRadius": {
-            "title": "Arredonda os cantos das formas dos nós.",
-            "increase": "Aumentar: cantos mais arredondados (como círculos).",
-            "decrease": "Diminuir: cantos mais afiados (como quadrados)."
-          },
-          "linkThickness": {
-            "title": "Define a espessura da linha para links de relacionamento.",
-            "increase": "Aumentar: links aparecem mais fortes",
-            "decrease": "Diminuir: links aparecem mais fracos e sutis."
-          },
-          "centerForce": {
-            "title": "Puxa nós em direção ao centro do gráfico.",
-            "increase": "Aumentar: layout mais concentrado no centro.",
-            "decrease": "Diminuir: layout mais longe do centro."
-          },
-          "axisForceX": {
-            "title": "Atração horizontal em direção ao centro.",
-            "increase": "Aumentar: nós mais fortemente alinhados ao longo do eixo X.",
-            "decrease": "Diminuir: alinhamento horizontal mais fraco."
-          },
-          "axisForceY": {
-            "title": "Atração vertical em direção ao centro.",
-            "increase": "Aumentar: nós mais fortemente alinhados ao longo do eixo Y.",
-            "decrease": "Diminuir: alinhamento vertical mais fraco."
-          },
-          "radialForce": {
-            "title": "Atrai nós em ao redor de um raio a partir do centro.",
-            "increase": "Aumentar: organização lembra mais fortemente um anel.",
-            "decrease": "Diminuir: organização radial mais fraca."
-          },
-          "orphanOrbitOuterRadius": {
-            "title": "Distância de nós isolados do centro quando a órbita está ativada.",
-            "increase": "Aumentar: nós isolados orbitam mais distantes.",
-            "decrease": "Diminuir: nós isolados orbitam mais próximos."
-          },
-          "orphanOrbitStrength": {
-            "title": "Adesão à órbita de nós isolados.",
-            "increase": "Aumentar: nós isolados aderem mais firmemente à órbita.",
-            "decrease": "Diminuir: nós isolados se comportam mais livremente."
-          },
-          "repelForce": {
-            "title": "Intensidade com que os nós se repelem.",
-            "increase": "Aumentar: maior separação e espaçamento.",
-            "decrease": "Diminuir: agrupamento mais denso."
-          },
-          "chargeDistance": {
-            "title": "Distância máxima onde a repulsão dos nós tem efeito.",
-            "increase": "Aumentar: repulsão afeta nós mais distantes.",
-            "decrease": "Diminuir: repulsão possui alcance mais curto."
-          },
-          "linkForce": {
-            "title": "Força de atração dos links.",
-            "increase": "Aumentar: nós conectados permancem mais próximos.",
-            "decrease": "Diminuir: nós conectados podem se afastar mais."
-          },
-          "linkDistance": {
-            "title": "Comprimento ideal dos vínculos entre nós conectados.",
-            "increase": "Aumentar: nós conectados ficam mais afastados.",
-            "decrease": "Diminuir: nós conectados ficam mais próximos."
-          }
         }
-      },
-      "mentionCount_one": "{{count}} mention",
-      "mentionCount_other": "{{count}} mentions"
+      }
     },
     "map": {
       "pinPreview": {
