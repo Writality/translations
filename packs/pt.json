@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "3c676cf32dbb-pt",
-  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
+  "version": "d04125aced28-pt",
+  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2815,10 +2815,6 @@
         "restoring": "Restoring…",
         "restoreFailed": "This backup couldn’t be restored. Try an earlier backup, or save crash details."
       },
-      "errors": {
-        "restoreFailed": "Falha ao restaurar da pasta escolhida. Por favor verifique se ela contém uma estrutura válida.",
-        "folderDialogFailed": "Could not open the folder picker. Try again, or restart Writality if it keeps failing."
-      },
       "welcome": {
         "title": "Bem-vindo ao {{appName}}",
         "tagline": "Made by me, for you. Yes, 🫵 you",
@@ -2826,7 +2822,6 @@
         "step1": "Nomeie seu diretório de trabalho",
         "step2": "Escolha onde armazená-lo",
         "step3": "Comece a criar projetos!",
-        "restore": "Restaurar de uma pasta existente",
         "bundledThemes": "Bundled themes"
       },
       "details": {
@@ -3338,7 +3333,6 @@
         "openInFiles": "Could not open the workspace folder.",
         "move": "Falha ao mover espaço de trabalho",
         "syncStillSaving": "Sync is still saving this computer’s changes. Try again in a moment.",
-        "changeDir": "Falha ao alterar a localização do espaço de trabalho: {{message}}",
         "sameFolder": "The workspace is already in that folder.",
         "restart": "Could not restart. Close and reopen the app to finish."
       },

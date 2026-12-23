@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "3c676cf32dbb-es",
-  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
+  "version": "d04125aced28-es",
+  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2815,10 +2815,6 @@
         "restoring": "Restaurando…",
         "restoreFailed": "Esta copia de seguridad no se ha podido restaurar. Prueba una copia anterior o guarda los detalles del cierre inesperado."
       },
-      "errors": {
-        "restoreFailed": "Error al restaurar desde la carpeta seleccionada. Por favor, asegúrese de que contiene una estructura de proyecto válida.",
-        "folderDialogFailed": "No se ha podido abrir el selector de carpetas. Inténtalo de nuevo o reinicia Writality si sigue fallando."
-      },
       "welcome": {
         "title": "Bienvenido/a a {{appName}}",
         "tagline": "Hecho por mí para ti. Sí, 🫵 tú",
@@ -2826,7 +2822,6 @@
         "step1": "Nombra el directorio de tu espacio de trabajo",
         "step2": "Elige dónde guardarlo",
         "step3": "¡Empieza a crear proyectos!",
-        "restore": "Restaurar desde una carpeta existente",
         "bundledThemes": "Temas incluidos"
       },
       "details": {
@@ -3338,7 +3333,6 @@
         "openInFiles": "No se pudo abrir la carpeta del espacio de trabajo",
         "move": "Fallo al mover el área de trabajo",
         "syncStillSaving": "Sync is still saving this computer’s changes. Try again in a moment.",
-        "changeDir": "Fallo al cambiar la ubicación del área de trabajo: {{message}}",
         "sameFolder": "El espacio de trabajo ya está en esa carpeta.",
         "restart": "No se ha podido reiniciar. Cierra y vuelve a abrir la aplicación para finalizar."
       },

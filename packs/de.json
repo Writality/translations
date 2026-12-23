@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "3c676cf32dbb-de",
-  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
+  "version": "d04125aced28-de",
+  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2815,10 +2815,6 @@
         "restoring": "Wiederherstellen…",
         "restoreFailed": "Dieses Backup konnte nicht wiederhergestellt werden. Versuchen Sie es mit einem früheren Backup oder speichern Sie die Absturzdetails."
       },
-      "errors": {
-        "restoreFailed": "Wiederherstellung aus dem gewählten Ordner fehlgeschlagen. Bitte stellen Sie sicher, dass dieser eine gültige Projektstruktur enthält.",
-        "folderDialogFailed": "Could not open the folder picker. Try again, or restart Writality if it keeps failing."
-      },
       "welcome": {
         "title": "Willkommen bei {{appName}}",
         "tagline": "Von mir für dich gemacht. Ja, 🫵 dich",
@@ -2826,7 +2822,6 @@
         "step1": "Benennen Sie ihr Arbeitsverzeichnis",
         "step2": "Speicherort auswählen",
         "step3": "Beginnen Sie mit dem Erstellen von Projekten!",
-        "restore": "Wiederherstellen aus vorhandenem Ordner",
         "bundledThemes": "Gebündelte Themen"
       },
       "details": {
@@ -3338,7 +3333,6 @@
         "openInFiles": "Der Arbeitsbereichsordner konnte nicht geöffnet werden",
         "move": "Das Verschieben des Arbeitsbereichs ist fehlgeschlagen",
         "syncStillSaving": "Sync is still saving this computer’s changes. Try again in a moment.",
-        "changeDir": "Der Arbeitsbereich konnte nicht geändert werden: {{message}}",
         "sameFolder": "The workspace is already in that folder.",
         "restart": "Could not restart. Close and reopen the app to finish."
       },

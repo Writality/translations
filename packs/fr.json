@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "3c676cf32dbb-fr",
-  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
+  "version": "d04125aced28-fr",
+  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2815,10 +2815,6 @@
         "restoring": "Restoring…",
         "restoreFailed": "This backup couldn’t be restored. Try an earlier backup, or save crash details."
       },
-      "errors": {
-        "restoreFailed": "Échec de la restauration depuis le dossier sélectionné. Vérifie qu'il contient une structure de projet valide.",
-        "folderDialogFailed": "Could not open the folder picker. Try again, or restart Writality if it keeps failing."
-      },
       "welcome": {
         "title": "Bienvenue sur {{appName}}",
         "tagline": "Made by me, for you. Yes, 🫵 you",
@@ -2826,7 +2822,6 @@
         "step1": "Nomme le répertoire de ta zone de travail",
         "step2": "Choisis où le stocker",
         "step3": "Commence à créer des projets !",
-        "restore": "Restaurer à partir du dossier existant",
         "bundledThemes": "Bundled themes"
       },
       "details": {
@@ -3338,7 +3333,6 @@
         "openInFiles": "Impossible d'ouvrir le dossier de la zone de travail",
         "move": "Impossible de déplacer la zone de travail",
         "syncStillSaving": "Sync is still saving this computer’s changes. Try again in a moment.",
-        "changeDir": "Impossible de changer l'emplacement de la zone de travail : {{message}}",
         "sameFolder": "The workspace is already in that folder.",
         "restart": "Could not restart. Close and reopen the app to finish."
       },

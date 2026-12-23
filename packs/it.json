@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "3c676cf32dbb-it",
-  "sourceRevision": "3c676cf32dbbea1a8e537c51be1018577fe60962",
+  "version": "d04125aced28-it",
+  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -1444,16 +1444,12 @@
         "diagnosticsSaved": "Saved diagnostics to {{path}}",
         "diagnosticsFailed": "Could not save diagnostics. Please try again."
       },
-      "errors": {
-        "restoreFailed": "Failed to restore from the selected folder. Please make sure it contains a valid project structure."
-      },
       "welcome": {
         "title": "Welcome to {{appName}}",
         "checklistTitle": "Let's set up your writing workspace:",
         "step1": "Name your workspace directory",
         "step2": "Choose where to store it",
-        "step3": "Start creating projects!",
-        "restore": "Restore from existing folder"
+        "step3": "Start creating projects!"
       },
       "details": {
         "title": "Set up your workspace",
@@ -1751,8 +1747,7 @@
       "errors": {
         "openPicker": "Could not open folder picker",
         "openInFiles": "Could not open workspace folder",
-        "move": "Failed to move workspace",
-        "changeDir": "Failed to change workspace location: {{message}}"
+        "move": "Failed to move workspace"
       }
     },
     "deleted": {
