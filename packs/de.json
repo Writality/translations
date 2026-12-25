@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "d04125aced28-de",
-  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
+  "version": "ac899ff52af4-de",
+  "sourceRevision": "ac899ff52af4e259dc8209f958fc1689caa7314b",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2518,8 +2518,7 @@
         },
         "displayStyle": "Darstellungsstil",
         "excludeAllFromWordCount": "Alles von der Wortzählung ausschließen",
-        "hoverPreview": "Vorschau bei Mauszeigerkontakt",
-        "fadedDotBackground": "Hintergrund mit verblassten Punkten"
+        "hoverPreview": "Vorschau bei Mauszeigerkontakt"
       },
       "items": {
         "duplicateError": "Dieses Element konnte nicht dupliziert werden. Bitte versuche es erneut.",

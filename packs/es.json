@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "d04125aced28-es",
-  "sourceRevision": "d04125aced280b6e19096a307aad0c3a7b2208b0",
+  "version": "ac899ff52af4-es",
+  "sourceRevision": "ac899ff52af4e259dc8209f958fc1689caa7314b",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2518,8 +2518,7 @@
         },
         "displayStyle": "Estilo de visualización",
         "excludeAllFromWordCount": "Excluir todo del recuento de palabras",
-        "hoverPreview": "Vista previa al pasar el cursor",
-        "fadedDotBackground": "Activar fondo de puntos atenuados"
+        "hoverPreview": "Vista previa al pasar el cursor"
       },
       "items": {
         "duplicateError": "No se ha podido duplicar este elemento. Por favor inténtalo de nuevo.",
