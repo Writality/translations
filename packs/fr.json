@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "bbf2256d0008-fr",
-  "sourceRevision": "bbf2256d00087028f82e0008fd34dc60b3d127e4",
+  "version": "309cc101e189-fr",
+  "sourceRevision": "309cc101e18905146cb44fe0a7528aa29365547f",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -540,7 +540,6 @@
         "concept": "concept",
         "connections": "Connections",
         "content": "Contenu",
-        "countActiveDaysAheadAtThis": "{{count}} jours actifs en retard à ce rythme.",
         "countFilesStillParsing": "{{count}} fichiers en cours d'analyse",
         "countItemsPermanentlyDeleted": "{{count}} élément définitivement supprimé",
         "countItemsRestored": "{{count}} élément restauré",
@@ -558,7 +557,6 @@
         "day": "Jour",
         "daysPerYear": "Jours par an",
         "deadline": "Date limite",
-        "deadlineHasPassed": "La date limite est dépassée.",
         "deleteBackup": "Supprimer la sauvegarde",
         "deleteBlock": "Supprimer le bloc",
         "deleteCount": "Supprimer {{name}}",
@@ -693,7 +691,6 @@
       "createSegmentFailed": "Could not create the segment.",
       "addDate": "Ajouter une date",
       "debugConsole": "Console de débogage",
-      "storyGraph": "Graph de l'histoire",
       "readableBackups": "Sauvegardes lisibles",
       "workspaceName": "Nom de la zone de travail",
       "fontSize": "Taille de police",
@@ -1380,13 +1377,7 @@
     },
     "dashboard": {
       "editProjectName": "Edit project name",
-      "projectSummary": "Project summary",
-      "recentItemsUnavailable": "Recent items could not be loaded.",
       "continueEditing": "Continuer à éditer",
-      "noSegmentsCreated": "Aucun segment créé",
-      "noConceptsCreated": "Aucun concept créé",
-      "writingInsights": "Analyse d'écriture",
-      "minShort": "min",
       "wordCountCalendar": {
         "loading": "Chargement du calendrier...",
         "addedWords": "{{count}} mots ajoutés",
@@ -1411,7 +1402,6 @@
         "title": "Objectif du projet",
         "description": "Définis un objectif de mots et une échéance pour suivre le rythme quotidien nécessaire.",
         "wordGoal": "Objectif de mots",
-        "remainingWords": "Mots restants",
         "complete": "Objectif atteint !",
         "analyticsStartDate": "Analytics start date",
         "analyticsStartDatePlaceholder": "All activity",
@@ -1427,42 +1417,16 @@
         },
         "windowChart": "Net words since the start of today",
         "writtenToday": "Net words today",
-        "writtenTodayTotal": "Net words today · {{words}}",
-        "windowTarget": "Aim for {{words}} more words in the next {{count}} days.",
-        "windowProjection": "At your current pace, you could add {{words}} words in the next {{count}} days.",
-        "windowSchedule_one": "{{words}} words per active writing day · {{count}} scheduled day",
-        "windowSchedule_other": "{{words}} words per active writing day · {{count}} scheduled days",
         "writtenSoFar": "Écrit jusqu'à présent",
-        "onTimePace": "Rythme dans les temps",
         "currentPace": "Ton rythme actuel",
         "keepGoing": "Si tu continues",
-        "goalNeedsMomentum": "Ajouter une activité d'écriture pour calculer ton rythme actuel.",
         "noDeadlineForecastVerdict": "À ce rythme, tu finiras autour de {{date}}.",
-        "behindVerdict": "{{count}} jours actifs en retard à ce rythme.",
-        "goalSummary": "Il reste {{remaining}} mots. Vise {{perDay}} mots par jour d'écriture actif.",
-        "noDeadlineGoalSummary": "Il reste {{remaining}} mots. Environ {{days}} jours d'écriture à ton rythme actuel.",
-        "noDeadlineNeedsActivitySummary": "Il reste {{remaining}} mots. Ajoute de l'activité d'écriture pour estimer ta date de fin.",
-        "noGoalSummary": "Tu écris en moyenne {{average}} mots les jours où tu es actif.",
-        "perDay": "/jour",
-        "thisWeek": "Cette semaine",
-        "daysWritingLabel": "Jours d'écriture",
         "adjustGoal": "Ajuster l'objectif",
-        "noGoal": "Pas d'objectif — juste écrire",
         "setGoal": "Définir un objectif"
       },
       "statsUnavailable": "Project statistics are unavailable. Reopen the dashboard to try again.",
-      "summary": {
-        "percentComplete": "{{percent}}% complete",
-        "wordsLeft": "{{words}} words left",
-        "momentum": "Momentum",
-        "currentPace": "Current pace",
-        "neededPace": "Needed pace",
-        "composition": "Project composition",
-        "readingTime": "Reading time"
-      },
       "progress": {
         "period": "Activity period",
-        "shortPeriod": "Period",
         "periods": {
           "week": "Last 7 days",
           "month": "Last 30 days",
@@ -1474,29 +1438,11 @@
           "month": "30d",
           "year": "1y"
         },
-        "shortMetrics": {
-          "wordsAdded": "Added",
-          "wordsRemoved": "Removed",
-          "netWords": "Net"
-        },
         "wordsAdded": "Words added",
         "wordsRemoved": "Words removed",
-        "netWords": "Net words",
-        "dailyAverage": "Net words / day",
-        "wordsPerActiveDay": "Words / active day",
-        "activeDays": "Active days",
-        "segmentsTouched": "Segments touched",
-        "conceptsCreated": "New concepts",
-        "bestDay": "Best day (words added)",
         "activityChart": "Words added and removed over time",
-        "bySegment": "Activity by segment",
         "segmentUnavailable": "Segment activity could not be loaded.",
-        "distribution": "Segment distribution",
-        "otherSegments": "Other segments",
         "unavailableSegment": "Deleted segment #{{id}}",
-        "noSegmentActivity": "No recorded segment activity in this period.",
-        "noDistribution": "No words recorded for this measure.",
-        "monthlyTotals": "Monthly totals",
         "unavailable": "Writing activity could not be loaded."
       }
     },
@@ -3196,10 +3142,6 @@
           "label": "Manuscrit",
           "description": "Composition de manuscrit, onglet barre latérale et lecteur de manuscrit.",
           "disabledDescription": "Désactiver cette option masque les Manuscrits dans la barre latérale et les fonctionnalités associées. Les manuscrits existants ne seront pas supprimés et réapparaîtront si tu réactives le module."
-        },
-        "storygraph": {
-          "description": "Graphique de relation sur le Tableau de bord.",
-          "disabledDescription": "Désactiver cette option masque le Graphe narratif sur le Tableau de bord. Les concepts et relations existants ne sont pas supprimés et réapparaîtront si tu réactives le module."
         },
         "kanban": {
           "description": "Tableau de tâches basé sur des tags et notes propres au Kanban.",

@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "bbf2256d0008-it",
-  "sourceRevision": "bbf2256d00087028f82e0008fd34dc60b3d127e4",
+  "version": "309cc101e189-it",
+  "sourceRevision": "309cc101e18905146cb44fe0a7528aa29365547f",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -345,7 +345,6 @@
         "day": "Giorno",
         "daysPerYear": "Giorni per anno",
         "deadline": "Scadenza",
-        "deadlineHasPassed": "La scadenza è passata.",
         "deleteBackup": "Cancella il backup",
         "deleteBlock": "Elimina Blocco",
         "deleteExternalLink": "Elimina Link Esterno",
@@ -420,7 +419,6 @@
         "version": "Versione",
         "years": "Anni",
         "yourName": "Il tuo nome",
-        "countActiveDaysAheadAtThis": "{{count}} giorni attivi a questo ritmo.",
         "countFilesStillParsing": "{{count}} file ancora da analizzare",
         "countItemsPermanentlyDeleted": "{{count}} elementi eliminati definitivamente",
         "countItemsRestored": "{{count}} elementi ripristinati",
@@ -459,7 +457,6 @@
       "createSegment": "Creare segmento",
       "addDate": "Aggiungi data",
       "debugConsole": "Console di Debug",
-      "storyGraph": "Grafico della Storia",
       "readableBackups": "Backup Leggibili",
       "workspaceName": "Nome del workspace",
       "fontSize": "Dimensioni carattere",
@@ -784,10 +781,6 @@
     },
     "dashboard": {
       "continueEditing": "Continue editing",
-      "noSegmentsCreated": "No segments created",
-      "noConceptsCreated": "No concepts created",
-      "writingInsights": "Writing Insights",
-      "minShort": "min",
       "wordCountCalendar": {
         "loading": "Loading calendar...",
         "addedWords": "{{count}} words added",
@@ -805,26 +798,14 @@
         "title": "Project goal",
         "description": "Set a word target and deadline to track required daily pace.",
         "wordGoal": "Word goal",
-        "remainingWords": "Remaining words",
         "complete": "Goal reached."
       },
       "smartGraph": {
         "writtenSoFar": "Written so far",
-        "onTimePace": "On-time pace",
         "currentPace": "Your current pace",
         "keepGoing": "If you keep going",
-        "goalNeedsMomentum": "Add writing activity to calculate your current pace.",
         "noDeadlineForecastVerdict": "At this pace, you’ll finish around {{date}}.",
-        "behindVerdict": "{{count}} active days behind at this pace.",
-        "goalSummary": "{{remaining}} words left. Aim for {{perDay}} words on each active writing day.",
-        "noDeadlineGoalSummary": "{{remaining}} words left. About {{days}} writing days at your current pace.",
-        "noDeadlineNeedsActivitySummary": "{{remaining}} words left. Add writing activity to estimate your finish date.",
-        "noGoalSummary": "You are averaging {{average}} words on days with writing activity.",
-        "perDay": "/day",
-        "thisWeek": "This week",
-        "daysWritingLabel": "Days writing",
         "adjustGoal": "Adjust goal",
-        "noGoal": "No goal — just writing",
         "setGoal": "Set a goal"
       }
     },
@@ -1669,10 +1650,6 @@
           "label": "Manuscript",
           "description": "Manuscript composition and paginated preview.",
           "disabledDescription": "Turning this off hides manuscript composition and preview controls. Existing manuscripts will not be deleted and will reappear if you turn the module back on."
-        },
-        "storygraph": {
-          "description": "Relationship graph on Dashboard.",
-          "disabledDescription": "Turning this off hides Story Graph on Dashboard. Existing concepts and relationships are not deleted and will reappear if you turn the module back on."
         },
         "kanban": {
           "description": "Task board powered by Kanban-scoped tags and notes.",

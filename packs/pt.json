@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "bbf2256d0008-pt",
-  "sourceRevision": "bbf2256d00087028f82e0008fd34dc60b3d127e4",
+  "version": "309cc101e189-pt",
+  "sourceRevision": "309cc101e18905146cb44fe0a7528aa29365547f",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -540,7 +540,6 @@
         "concept": "conceito",
         "connections": "Connections",
         "content": "Conteúdo",
-        "countActiveDaysAheadAtThis": "{{count}} dias ativos à frente neste ritmo.",
         "countFilesStillParsing": "{{count}} arquivos ainda em análise",
         "countItemsPermanentlyDeleted": "{{count}} itens permanentemente excluídos",
         "countItemsRestored": "{{count}} itens restaurados",
@@ -558,7 +557,6 @@
         "day": "Dia",
         "daysPerYear": "Dias por ano",
         "deadline": "Data limite",
-        "deadlineHasPassed": "O prazo venceu.",
         "deleteBackup": "Excluir backup",
         "deleteBlock": "Excluir bloco",
         "deleteCount": "Excluir {{name}}",
@@ -693,7 +691,6 @@
       "createSegmentFailed": "Could not create the segment.",
       "addDate": "Adicionar data",
       "debugConsole": "Console de depuração",
-      "storyGraph": "Gráfico da história",
       "readableBackups": "Backups legíveis",
       "workspaceName": "Nome do espaço de trabalho",
       "fontSize": "Tamanho da fonte",
@@ -1380,13 +1377,7 @@
     },
     "dashboard": {
       "editProjectName": "Edit project name",
-      "projectSummary": "Project summary",
-      "recentItemsUnavailable": "Recent items could not be loaded.",
       "continueEditing": "Continuar editando",
-      "noSegmentsCreated": "Nenhum segmento criado",
-      "noConceptsCreated": "Nenhum conceito criado",
-      "writingInsights": "Insights de escrita",
-      "minShort": "min",
       "wordCountCalendar": {
         "loading": "Carregando calendário...",
         "addedWords": "{{count}} palavras adicionadas",
@@ -1411,7 +1402,6 @@
         "title": "Meta do projeto",
         "description": "Defina uma meta de palavras e prazo para acompanhar o ritmo diário necessário.",
         "wordGoal": "Meta de palavras",
-        "remainingWords": "Palavras restantes",
         "complete": "Meta atingida.",
         "analyticsStartDate": "Analytics start date",
         "analyticsStartDatePlaceholder": "All activity",
@@ -1427,42 +1417,16 @@
         },
         "windowChart": "Net words since the start of today",
         "writtenToday": "Net words today",
-        "writtenTodayTotal": "Net words today · {{words}}",
-        "windowTarget": "Aim for {{words}} more words in the next {{count}} days.",
-        "windowProjection": "At your current pace, you could add {{words}} words in the next {{count}} days.",
-        "windowSchedule_one": "{{words}} words per active writing day · {{count}} scheduled day",
-        "windowSchedule_other": "{{words}} words per active writing day · {{count}} scheduled days",
         "writtenSoFar": "Escrito até agora",
-        "onTimePace": "Ritmo em dia",
         "currentPace": "Seu ritmo atual",
         "keepGoing": "Se você continuar",
-        "goalNeedsMomentum": "Adicione atividade de escrita para calcular o seu ritmo atual.",
         "noDeadlineForecastVerdict": "Neste ritmo, você terminará perto de {{date}}.",
-        "behindVerdict": "{{count}} dias ativos à frente neste ritmo.",
-        "goalSummary": "{{remaining}} palavras restantes. Estabeleça {{perDay}} palavras por dia como meta em cada dia ativo de escrita.",
-        "noDeadlineGoalSummary": "{{remaining}} palavras restantes. Cerca de {{days}} dias de escrita no seu ritmo atual.",
-        "noDeadlineNeedsActivitySummary": "Faltam {{remaining}} palavras. Faça uma atividade de escrita para estimar sua data final.",
-        "noGoalSummary": "Você tem escrito {{average}} palavras em média, nos dias com atividade de escrita.",
-        "perDay": "/dia",
-        "thisWeek": "Esta semana",
-        "daysWritingLabel": "Dias escrevendo",
         "adjustGoal": "Ajustar meta",
-        "noGoal": "Sem meta — apenas escrevendo",
         "setGoal": "Definir uma meta"
       },
       "statsUnavailable": "Project statistics are unavailable. Reopen the dashboard to try again.",
-      "summary": {
-        "percentComplete": "{{percent}}% complete",
-        "wordsLeft": "{{words}} words left",
-        "momentum": "Momentum",
-        "currentPace": "Current pace",
-        "neededPace": "Needed pace",
-        "composition": "Project composition",
-        "readingTime": "Reading time"
-      },
       "progress": {
         "period": "Activity period",
-        "shortPeriod": "Period",
         "periods": {
           "week": "Last 7 days",
           "month": "Last 30 days",
@@ -1474,29 +1438,11 @@
           "month": "30d",
           "year": "1y"
         },
-        "shortMetrics": {
-          "wordsAdded": "Added",
-          "wordsRemoved": "Removed",
-          "netWords": "Net"
-        },
         "wordsAdded": "Words added",
         "wordsRemoved": "Words removed",
-        "netWords": "Net words",
-        "dailyAverage": "Net words / day",
-        "wordsPerActiveDay": "Words / active day",
-        "activeDays": "Active days",
-        "segmentsTouched": "Segments touched",
-        "conceptsCreated": "New concepts",
-        "bestDay": "Best day (words added)",
         "activityChart": "Words added and removed over time",
-        "bySegment": "Activity by segment",
         "segmentUnavailable": "Segment activity could not be loaded.",
-        "distribution": "Segment distribution",
-        "otherSegments": "Other segments",
         "unavailableSegment": "Deleted segment #{{id}}",
-        "noSegmentActivity": "No recorded segment activity in this period.",
-        "noDistribution": "No words recorded for this measure.",
-        "monthlyTotals": "Monthly totals",
         "unavailable": "Writing activity could not be loaded."
       }
     },
@@ -3196,10 +3142,6 @@
           "label": "Manuscrito",
           "description": "Composição de manuscritos, aba da barra lateral e leitor de manuscritos.",
           "disabledDescription": "Oculta os manuscritos na barra lateral e funções associadas. Seus textos não serão apagados e reaparecerão ao reativar."
-        },
-        "storygraph": {
-          "description": "Gráfico de relacionamento no painel.",
-          "disabledDescription": "Oculta o gráfico da história no painel. Seus conceitos e relações não serão apagados e reaparecerão ao reativar."
         },
         "kanban": {
           "description": "Quadro de tarefas (kanban via marcadores e notas).",
