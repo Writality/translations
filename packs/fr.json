@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "ac899ff52af4-fr",
-  "sourceRevision": "ac899ff52af4e259dc8209f958fc1689caa7314b",
+  "version": "bbf2256d0008-fr",
+  "sourceRevision": "bbf2256d00087028f82e0008fd34dc60b3d127e4",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -747,9 +747,6 @@
         "resetSidebarToDefaultSize": "Réinitialiser la barre latérale à sa taille par défaut"
       },
       "image": {
-        "small200": "Petit (200px)",
-        "medium400": "Moyen (400px)",
-        "large100": "Grand (100%)",
         "flipHorizontal": "Retourner à l'horizontale",
         "flipVertical": "Retourner à la verticale",
         "resetImage": "Réinitialiser l'image",
@@ -1630,11 +1627,7 @@
         "unsavedDescription": "Cette image n'est pas enregistrée dans {{appName}}. Enregistre-la pour l'ajouter à ta galerie d'images avec une miniature."
       },
       "menu": {
-        "exportAsWord": "Exporter en Word (.docx)",
-        "exportAsPdf": "Exporter en PDF (.pdf)",
         "includeCoverInPdf": "Inclure la couverture",
-        "exportAsHtml": "Exporter en HTML (.html)",
-        "exportAsMarkdown": "Exporter en Markdown (.md)",
         "importFromWord": "Importer depuis Word (.docx)",
         "importFromMarkdown": "Importer depuis Markdown (.md)",
         "bulkImport": "Importation groupée",
@@ -2108,14 +2101,6 @@
         "mono": "Mono"
       },
       "toasts": {
-        "exportWordSuccess": "Document exporté vers Word avec succès",
-        "exportWordFailed": "Impossible d'exporter vers Word",
-        "exportPdfSuccess": "Document exporté vers PDF avec succès",
-        "exportPdfFailed": "Impossible d'exporter vers PDF",
-        "exportHtmlSuccess": "Document exporté en HTML avec succès",
-        "exportHtmlFailed": "Impossible d'exporter vers HTML",
-        "exportMarkdownSuccess": "Document exporté vers Markdown avec succès",
-        "exportMarkdownFailed": "Impossible d'exporter vers Markdown",
         "importWordSuccess": "Document Word importé avec succès",
         "importWordFailed": "Impossible d'importer le document Word",
         "importWordFileTooLarge": "Le fichier est trop volumineux. La taille maximale est de 10 Mo.",
@@ -2840,48 +2825,6 @@
         "folderHint": "Nous recommandons un dossier synchronisé sur le cloud (Dropbox, Google Drive, iCloud)",
         "willCreateAt": "Zone de travail sera créé à:",
         "createWorkspace": "Créer une zone de travail"
-      }
-    },
-    "tutorial": {
-      "demo": {
-        "play": "Play demonstration",
-        "pause": "Pause demonstration",
-        "replay": "Replay",
-        "unavailable": "The demonstration could not play."
-      },
-      "pages": {
-        "0": {
-          "title": "Quick setup",
-          "description": "Create a project and choose an image"
-        },
-        "1": {
-          "title": "Segments and Folders",
-          "description": "Create a folder, a segment, and a concept type"
-        },
-        "2": {
-          "title": "Introduce your Characters and voices",
-          "description": "Let's explore mentions, dialog and voices"
-        },
-        "3": {
-          "title": "Define relationships",
-          "description": "Connect your concepts together through the relationship"
-        },
-        "4": {
-          "title": "Concepts are flexible",
-          "description": "Let's explore a different kind of concept. Call it an event"
-        },
-        "5": {
-          "title": "Organise your narrative",
-          "description": "See how you can structure your narrative. You're free to make your own structure"
-        },
-        "6": {
-          "title": "Assemble your manuscript",
-          "description": "Now it's all coming together. Create your manuscript"
-        },
-        "7": {
-          "title": "Bring it all together",
-          "description": "Adjust your manuscript’s appearance, preview the result, and export a PDF."
-        }
       }
     },
     "noProject": {

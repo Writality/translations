@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "ac899ff52af4-de",
-  "sourceRevision": "ac899ff52af4e259dc8209f958fc1689caa7314b",
+  "version": "bbf2256d0008-de",
+  "sourceRevision": "bbf2256d00087028f82e0008fd34dc60b3d127e4",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -747,9 +747,6 @@
         "resetSidebarToDefaultSize": "Sidebar auf Standardgröße zurücksetzen"
       },
       "image": {
-        "small200": "Klein (200px)",
-        "medium400": "Mittel (400px)",
-        "large100": "Groß (100%)",
         "flipHorizontal": "Horizontal spiegeln",
         "flipVertical": "Vertikal kippen",
         "resetImage": "Bild zurücksetzen",
@@ -1630,11 +1627,7 @@
         "unsavedDescription": "Dieses Bild ist nicht in {{appName}} gespeichert. Speichern Sie es, um es mit einer Miniaturansicht zu Ihrer Bildergalerie hinzuzufügen."
       },
       "menu": {
-        "exportAsWord": "Als Word (.docx) exportieren",
-        "exportAsPdf": "Als PDF (.pdf) exportieren",
         "includeCoverInPdf": "Titelbild hinzufügen",
-        "exportAsHtml": "Als HTML (.html) exportieren",
-        "exportAsMarkdown": "Als Markdown (.md) exportieren",
         "importFromWord": "Aus Word (.docx) importieren",
         "importFromMarkdown": "Aus Markdown (.md) importieren",
         "bulkImport": "Massenimport",
@@ -2108,14 +2101,6 @@
         "mono": "Mono"
       },
       "toasts": {
-        "exportWordSuccess": "Das Dokument wurde erfolgreich nach Word exportiert",
-        "exportWordFailed": "Der Export nach Word ist fehlgeschlagen",
-        "exportPdfSuccess": "Das Dokument wurde erfolgreich als PDF exportiert",
-        "exportPdfFailed": "Der Export als PDF ist fehlgeschlagen",
-        "exportHtmlSuccess": "Das Dokument wurde erfolgreich als HTML exportiert",
-        "exportHtmlFailed": "Der Export in HTML ist fehlgeschlagen",
-        "exportMarkdownSuccess": "Das Dokument wurde erfolgreich als Markdown-Datei exportiert",
-        "exportMarkdownFailed": "Der Export nach Markdown ist fehlgeschlagen",
         "importWordSuccess": "Word-Dokument erfolgreich importiert",
         "importWordFailed": "Importieren des Word-Dokuments fehlgeschlagen",
         "importWordFileTooLarge": "Datei ist zu groß. Maximale Größe ist 10MB.",
@@ -2840,48 +2825,6 @@
         "folderHint": "Wir empfehlen einen Cloud-synchronisierten Ordner (Dropbox, Google Drive, iCloud)",
         "willCreateAt": "Arbeitsbereich wird erstellt in:",
         "createWorkspace": "Arbeitsbereich erstellen"
-      }
-    },
-    "tutorial": {
-      "demo": {
-        "play": "Demo abspielen",
-        "pause": "Demo anhalten",
-        "replay": "Wiederholen",
-        "unavailable": "Die Demo konnte nicht abgespielt werden."
-      },
-      "pages": {
-        "0": {
-          "title": "Schnelleinrichtung",
-          "description": "Erstelle ein Projekt und wähle ein Bild aus"
-        },
-        "1": {
-          "title": "Segmente und Ordner",
-          "description": "Erstelle einen Ordner, ein Segment und einen Konzepttyp"
-        },
-        "2": {
-          "title": "Stelle deine Charaktere und Stimmen vor",
-          "description": "Lass uns Erwähnungen, Dialog und Stimmen erkunden"
-        },
-        "3": {
-          "title": "Definiere Beziehung",
-          "description": "Verbinde deine Konzepte durch die Beziehung"
-        },
-        "4": {
-          "title": "Konzepte sind flexibel",
-          "description": "Lass uns ein anderes Konzept erforschen. Nenne es ein Event"
-        },
-        "5": {
-          "title": "Organisiere deine Erzählung",
-          "description": "Schau dir an, wie du deine Erzählung aufbauen kannst. Es steht dir frei, deine eigene Struktur zu wählen."
-        },
-        "6": {
-          "title": "Manuskript zusammenstellen",
-          "description": "Jetzt fügt sich alles zusammen. Erstellen dein Manuskript"
-        },
-        "7": {
-          "title": "Alles unter einen Hut bringen",
-          "description": "Passen dein Erscheinungsbild des Manuskripts an, sehe dir das Ergebnis in der Vorschau an und exportieren eine PDF-Datei."
-        }
       }
     },
     "noProject": {

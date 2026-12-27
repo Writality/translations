@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "ac899ff52af4-it",
-  "sourceRevision": "ac899ff52af4e259dc8209f958fc1689caa7314b",
+  "version": "bbf2256d0008-it",
+  "sourceRevision": "bbf2256d00087028f82e0008fd34dc60b3d127e4",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -496,9 +496,6 @@
         "resetSidebarToDefaultSize": "Ripristina la dimensione predefinita della barra laterale"
       },
       "image": {
-        "small200": "Piccola (200px)",
-        "medium400": "Media (400px)",
-        "large100": "Grande (100%)",
         "flipHorizontal": "Capovolgi orizzontalmente",
         "flipVertical": "Capovolgi verticalmente",
         "resetImage": "Ripristina immagine",
@@ -869,11 +866,7 @@
         "unsavedDescription": "This image is not saved within {{appName}}. Save it to add it to your image gallery with a thumbnail."
       },
       "menu": {
-        "exportAsWord": "Export as Word (.docx)",
-        "exportAsPdf": "Export as PDF (.pdf)",
         "includeCoverInPdf": "Include cover",
-        "exportAsHtml": "Export as HTML (.html)",
-        "exportAsMarkdown": "Export as Markdown (.md)",
         "importFromWord": "Import from Word (.docx)",
         "importFromMarkdown": "Import from Markdown (.md)",
         "bulkImport": "Bulk import",
@@ -1061,14 +1054,6 @@
         "mono": "Mono"
       },
       "toasts": {
-        "exportWordSuccess": "Document exported to Word successfully",
-        "exportWordFailed": "Failed to export to Word",
-        "exportPdfSuccess": "Document exported to PDF successfully",
-        "exportPdfFailed": "Failed to export to PDF",
-        "exportHtmlSuccess": "Document exported to HTML successfully",
-        "exportHtmlFailed": "Failed to export to HTML",
-        "exportMarkdownSuccess": "Document exported to Markdown successfully",
-        "exportMarkdownFailed": "Failed to export to Markdown",
         "importWordSuccess": "Word document imported successfully",
         "importWordFailed": "Failed to import Word document",
         "importWordFileTooLarge": "File is too large. Maximum size is 10MB.",
