@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "36852ff4fc74-pt",
-  "sourceRevision": "36852ff4fc74a9ab800b4cada0cd02f71c34e73b",
+  "version": "a48f5fcdb8ec-pt",
+  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2363,7 +2363,6 @@
       "page": "Página",
       "newPage": "Nova página",
       "toggleSidebar": "Alternar barra lateral",
-      "toggleRightSidebar": "Toggle right sidebar",
       "goBack": "Voltar",
       "goForward": "Avançar",
       "breadcrumb": "Trilha de navegação",

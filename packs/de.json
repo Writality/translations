@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "36852ff4fc74-de",
-  "sourceRevision": "36852ff4fc74a9ab800b4cada0cd02f71c34e73b",
+  "version": "a48f5fcdb8ec-de",
+  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -2363,7 +2363,6 @@
       "page": "Seite",
       "newPage": "Neue Seite",
       "toggleSidebar": "Seitenleiste umschalten",
-      "toggleRightSidebar": "Toggle right sidebar",
       "goBack": "Zurück",
       "goForward": "Vorwärts",
       "breadcrumb": "Brotkrümel",
