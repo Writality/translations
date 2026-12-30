@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "28cec808f218-es",
-  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
+  "version": "54efeafeb177-es",
+  "sourceRevision": "54efeafeb17766140a9e0b21a55b88df72dbc97c",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -124,7 +124,6 @@
         "leapYearOnly": "Solo año bisiesto",
         "loading": "Cargando días...",
         "noCustomDays": "Sin días personalizados",
-        "noCustomDaysDescription": "Añadir un día personalizado para empezar.",
         "noSpecialDays": "Sin días especiales",
         "onlyInLeapYears": "Solo en años bisiestos",
         "recurrenceAnnual": "Anualmente",
@@ -308,20 +307,6 @@
         "savedDetail_one": "{{devices}} aún no ha cargado los últimos cambios.",
         "savedDetail_other": "{{devices}} aún no han cargado los últimos cambios.",
         "offTitle": "Sincronización desactivada",
-        "rightNow": "Ahora mismo",
-        "path": {
-          "label": "Donde están tus cambios",
-          "waiting": "Cambios en espera",
-          "saving": "Guardando…",
-          "saved": "Guardado el {{date}}",
-          "nothingNew": "Nada nuevo que guardar",
-          "syncs": "Sincronización entre equipos",
-          "syncFolder": "Carpeta de sincronización",
-          "readsFolder": "Tus otros equipos leen esta carpeta",
-          "offline": "Desconectado: envía datos cuando te vuelvas a conectar",
-          "notYet": "Aún no ha cargado los últimos cambios",
-          "hasLatest": "Tiene tus últimos cambios"
-        },
         "publishing": "Guardando los cambios de este equipo en la carpeta de sincronización",
         "adopting": "Cargando cambios desde otro equipo",
         "changedWhileLoading": "Se guardó un cambio aquí durante la carga, así que no se reemplazó nada. La sincronización volverá a comprobarlo en breve.",
@@ -348,10 +333,6 @@
           "load": "Cargar cambios",
           "choose": "Elige una versión"
         },
-        "thisComputer": "Este equipo",
-        "alsoOpen": "También abierto",
-        "hasYourChanges": "Tiene tus cambios del {{date}}",
-        "deviceRetired": "Inactivo",
         "syncNow": "Sincronizar ahora",
         "syncNowFailed": "No se ha podido sincronizar. Tu trabajo en este equipo no se ha modificado.",
         "syncedNow": "Sincronización finalizada.",
@@ -603,7 +584,6 @@
         "nextPage": "Siguiente página",
         "noEstimate": "Sin estimaciones",
         "noImagesFound": "No se encontraron imágenes",
-        "noSearchMatches": "No hay {{item}} que coincida con tu búsqueda.",
         "noSegmentsYet": "Aún no hay segmentos",
         "noType": "Sin tipo",
         "notAvailable": "n/a",
@@ -634,7 +614,6 @@
         "scope": "Alcance",
         "searchSegments": "Buscar segmentos...",
         "seasons": "Temporadas",
-        "selectProjectToManage": "Seleccione o cree un proyecto para administrar {{item}}.",
         "short": "Corto",
         "showFolder": "Mostrar carpeta",
         "showLabels": "Mostrar etiquetas",
@@ -669,7 +648,6 @@
       },
       "actions": "Acciones",
       "type": "Tipo",
-      "empty": "Vacío",
       "date": "Fecha",
       "image": "Imagen",
       "note": "Nota",
@@ -1114,11 +1092,7 @@
         "lineCount_one": "{{count}} línea",
         "lineCount_other": "{{count}} líneas",
         "selectPartner": "Conversaciones con…",
-        "loadMore": "Cargar más",
-        "noConversation": "No se ha detectado una conversación para {{name}}.",
-        "conversationHelp": "Cómo se detectan las conversaciones",
-        "noConversationHelp": "Asignar diálogo a este concepto y a otro interlocutor/a para ver aquí las conversaciones.",
-        "disabled": "Activa Inteligencia de Diálogo en el menú de Servicios del pie de página para ver las conversaciones."
+        "loadMore": "Cargar más"
       },
       "imageSelector": {
         "imageAriaLabel": "Imagen del concepto",
@@ -1230,7 +1204,6 @@
         "speakers": "Interlocutores",
         "filterBySpeaker_one": "{{speaker}}, {{count}} intervención. Mostrar solo este interlocutor",
         "filterBySpeaker_other": "{{speaker}}, {{count}} intervenciones. Mostrar solo este interlocutor",
-        "empty": "No hay diálogo en este segmento.",
         "readError": "No se ha podido leer el diálogo de este segmento. Tu texto no ha cambiado."
       },
       "deletedNotice": {
@@ -1452,7 +1425,6 @@
       "mountains": "Montañas",
       "templateStory": "Plantilla de historia",
       "toggleArchiveShelf": "Alternar archivo",
-      "noArchivedProjects": "Sin proyectos archivados",
       "moveEarlier": "Mover antes",
       "moveLater": "Mover después",
       "reorder": "Reordenar",
@@ -1914,7 +1886,6 @@
         "onMentionedConcepts": "Sobre conceptos mencionados aquí",
         "otherNotes": "Otras notas",
         "globalNotes": "Notas globales",
-        "globalEmpty": "Todavía no hay notas globales",
         "search": {
           "label": "Buscar notas",
           "clear": "Borrar búsqueda",
@@ -1945,7 +1916,6 @@
           "active": "Activo",
           "completed": "Completado",
           "reset": "Restablecer filtros",
-          "empty": "No hay notas que coincidan con los filtros activos",
           "removeFilter": "Eliminar filtro {{name}}"
         },
         "deleteTitle": "Borrar nota",
@@ -2158,8 +2128,7 @@
         "tags": "Etiquetas",
         "updated": "Actualizado",
         "moveAria": "Mover {{title}} a otra columna",
-        "noCards": "Aún no hay tarjetas en este tablero.",
-        "noColumns": "Este tablero aún no tiene columnas."
+        "noCards": "Aún no hay tarjetas en este tablero."
       }
     },
     "manuscript": {
@@ -2230,7 +2199,6 @@
         "marker": "Marcador de notas"
       },
       "spriteList": {
-        "empty": "Aún no hay entidades colocadas.",
         "spriteMeta": "x {{x}}, y {{y}} · {{scale}}%"
       },
       "spriteTray": {
@@ -2304,9 +2272,6 @@
       "mapCreate": {
         "mapName": "Nombre del mapa"
       },
-      "empty": {
-        "description": "Crear conceptos con relaciones para ver el gráfico"
-      },
       "goTo": "Ir a",
       "export": {
         "button": "Exportar gráfico",
@@ -2357,9 +2322,6 @@
       "reorderInstructions": "Pulsa Espacio para agarrar una página, usa las flechas del teclado para moverla, presiona Espacio para soltarla.",
       "changePageIcon": "Cambiar icono",
       "hidePage": "Eliminar {{page}}",
-      "hidePageTitle": "¿Ocultar página?",
-      "hidePageDescription": "¿Ocultar {{page}} de la navegación principal? Puedes añadirlo en cualquier momento con el botón +.",
-      "hidePageConfirm": "Ocultar página",
       "page": "Página",
       "newPage": "Nueva página",
       "toggleSidebar": "Alternar barra lateral",
@@ -2482,11 +2444,7 @@
       "files": {
         "createFolder": "Crear carpeta",
         "toggleSection": "Alternar sección de segmentos",
-        "emptyDescription": "Los segmentos contienen el contenido real de la historia. Piensa en ellos como escenas, secciones o capítulos. Puedes combinar segmentos para crear estructuras más amplias y darles forma hasta obtener un manuscrito completo.",
-        "emptyExample1": "Segmento 1: El inicio",
-        "emptyExample2": "Escenas de presentación de personajes",
-        "emptyExample3": "Intercambios de diálogo importantes",
-        "emptyExample4": "Pasajes descriptivos y construcción del mundo"
+        "emptyDescription": "Los segmentos contienen el contenido real de la historia. Piensa en ellos como escenas, secciones o capítulos. Puedes combinar segmentos para crear estructuras más amplias y darles forma hasta obtener un manuscrito completo."
       },
       "deleted": {
         "deleteAll": "Borrar todo",
@@ -2496,11 +2454,7 @@
       },
       "concepts": {
         "toggleSection": "Alternar sección de conceptos",
-        "emptyDescription": "Los conceptos son los pilares fundamentales del mundo de tu historia: personajes, lugares, objetos e ideas que hacen que tu narrativa sea rica y detallada.",
-        "emptyExample1": "Personajes principales y sus historias",
-        "emptyExample2": "Lugares y escenarios importantes",
-        "emptyExample3": "Tecnología u objetos mágicos",
-        "emptyExample4": "Elementos de construcción del mundo y trasfondo"
+        "emptyDescription": "Los conceptos son los pilares fundamentales del mundo de tu historia: personajes, lugares, objetos e ideas que hacen que tu narrativa sea rica y detallada."
       },
       "manuscripts": {
         "createManuscript": "Crear manuscrito",
@@ -2529,7 +2483,6 @@
           "removeEntryConfirm": "Borrar entrada"
         }
       },
-      "examples": "Ejemplos:",
       "toggleSection": "Alternar sección {{section}}",
       "reorderSection": "Reordenar la sección {{section}}",
       "customisation": {
@@ -2844,7 +2797,6 @@
         "emailPlaceholder": "you@example.com",
         "send": "Envíame un código",
         "code": "Código de seis dígitos de tu correo electrónico",
-        "codePlaceholder": "000000",
         "verify": "Conectar",
         "tryEmail": "Usar un correo electrónico diferente",
         "resend": "Send a new code",
@@ -3106,13 +3058,11 @@
     },
     "modules": {
       "available": "Módulos disponibles",
-      "toggleAria": "Alterna el módulo {{module}}",
       "appIntegrations": {
         "title": "Integración con aplicaciones",
         "discordRichPresence": {
           "title": "Presencia Enriquecida de Discord",
           "description": "Muestra \"escribiendo con Writality\" como tu actividad de Discord. Es opcional y Writality funciona independientemente de que Discord esté cerrado o no disponible.",
-          "toggleAria": "Alternar Presencia Enriquecida de Discord",
           "projectName": "Nombre del proyecto",
           "projectNameDescription": "El título del proyecto que tienes abierto.",
           "pageName": "Nombre de la página actual",
@@ -3286,7 +3236,6 @@
       },
       "createNewTag": "Crear nueva etiqueta",
       "addTag": "Añadir una etiqueta",
-      "enterTagName": "Introduce el nombre de la etiqueta...",
       "selectScopes": "Seleccionar campos...",
       "editTag": "Editar Etiqueta",
       "createTag": "Crear etiqueta",
@@ -3297,12 +3246,6 @@
     },
     "blocks": {
       "failedToLoad": "Fallo al cargar bloques",
-      "empty": "Aún no hay bloques en este proyecto.",
-      "emptyHint": "Los bloques son piezas reutilizables de escritura que puedes insertar rápidamente mientras escribes un borrador para ser consistente y ahorrar tiempo.",
-      "emptyCreateHelp": "Los bloques se pueden crear en el editor seleccionando texto y haciendo clic en crear",
-      "emptyExample1": "Una apertura de capítulo que reutilizas en varias escenas",
-      "emptyExample2": "Una plantilla de descripción de personaje para los nuevos miembros del reparto",
-      "emptyExample3": "Un formato de nota estándar para detalles de construcción de mundo",
       "filterPlaceholder": "Filtrar bloques...",
       "renameTitle": "Renombrar bloque",
       "table": {
@@ -3327,9 +3270,6 @@
       "segmentDescription": "Parte de una estructura de documentos más grande. Mejor para capítulos, escenas, secciones o contenido secuencial.",
       "conceptDescription": "Una idea o referencia independiente. Lo mejor para notas, tradiciones, definiciones, personajes y conocimientos relacionados.",
       "removeFile": "Remover este archivo",
-      "importAs": "Importar como…",
-      "segments": "Segmentos",
-      "concepts": "conceptos",
       "segmentSplitTitle": "Dividir por encabezados",
       "segmentSplitHint": "Crear un nuevo elemento cada vez que aparezca un encabezado seleccionado.",
       "segmentSplitActiveHint": "Dividiendo en: {{levels}}",
@@ -3339,7 +3279,6 @@
       "upNext": "A continuación:",
       "batchHandled": "Todo en este lote ha sido tratado.",
       "imported": "{{name}} importado.",
-      "importedSplit": "{{name}} importado como {{count}} {{target}}.",
       "status": {
         "parsing": "Analizando",
         "ready": "Listo",
@@ -3415,12 +3354,9 @@
       },
       "backups": {
         "filesTitle": "Archivos de respaldo",
-        "syncFolderTitle": "Carpeta de sincronización",
         "searchPlaceholder": "Buscar copias de seguridad...",
         "createBackup": "Crear copia de seguridad",
         "manualBackup": "Copia de seguridad manual",
-        "restoreAndRestartConfirm": "¿Restaurar esta copia de seguridad? Reemplaza los datos actuales. Si los datos actuales todavía pueden leerse, {{appName}} guarda una copia primero. {{appName}} después, se reinicia.",
-        "deleteDescription": "Esto eliminará permanentemente la copia de seguridad seleccionada.",
         "totalSize": "Tamaño total",
         "restoreBackup": "Restaurar copia de seguridad",
         "restoring": "Restaurando…",
@@ -3437,7 +3373,6 @@
         "folder": {
           "none": "Solo en este equipo",
           "loadFailed": "No se han podido cargar los ajustes de la carpeta.",
-          "noneDescription": "Elige una carpeta en tu nube. La sincronización conectará tus otros equipos a través de ella y las copias de respaldo allí guardadas estarán a salvo de fallos en este equipo.",
           "usedByEveryWorkspace": "Utilizado por cada espacio de trabajo en este equipo"
         },
         "copyFolder": {
@@ -3455,10 +3390,6 @@
           "copyNowFailed": "No se han podido copiar las copias de seguridad a esa carpeta."
         },
         "sync": {
-          "title": "Sincronizar este espacio de trabajo",
-          "offDescription": "Mantiene este espacio de trabajo igual en todos tus equipos. La sincronización se realiza usando una carpeta en la nube, como iCloud Drive o Dropbox, y al activarla tendrás que escoger una.",
-          "offInFolderDescription": "Mantiene este espacio de trabajo igual en todos tus equipos, usando la carpeta de arriba. Actívala en cada equipo que quieras sincronizar.",
-          "onInFolderDescription": "Esta es tu carpeta de sincronización. Todos tus equipos sincronizados la usan.",
           "workspaceInCloud": "{{provider}} está sincronizando los archivos en uso de este espacio de trabajo, lo que puede dañar tu proyecto mientras está abierto. Mueve el espacio de trabajo a una carpeta local de este equipo para que {{appName}} lo sincronice a través de {{provider}}.",
           "moveAndSync": "Mover y configurar sincronización…",
           "move": {
@@ -3476,7 +3407,6 @@
             "movedWithoutSync": "Se ha movido el espacio de trabajo, pero la sincronización no ha podido usar la carpeta {{folder}}. Después del reinicio, activa la sincronización y elige una carpeta.",
             "restart": "Reiniciar"
           },
-          "folderOverlapsWorkspace": "La carpeta de sincronización y este espacio de trabajo se solapan. Elige una carpeta que no esté dentro del espacio de trabajo ni lo contenga y activa la sincronización.",
           "failed": "No se ha podido cambiar la sincronización.",
           "load": "Cargar cambios de {{device}}",
           "savedAt": "Guardado en la carpeta de sincronización el {{date}}",
@@ -3485,30 +3415,20 @@
           "devicesHaveLatest_other": "{{devices}} tienen tu versión más reciente",
           "devicesBehind_one": "{{devices}} aún no ha cargado tu versión más reciente",
           "devicesBehind_other": "{{devices}} aún no han cargado tu versión más reciente",
-          "chooseWorkspace": "Esta carpeta de sincronización tiene más de un espacio de trabajo. Elige el que quieres usar en este equipo.",
-          "useWorkspace": "Usar este espacio de trabajo",
-          "useWorkspaceNamed": "Usar el espacio de trabajo con {{projects}}",
-          "workspaceSavedBy": "Guardado por {{device}}, el {{date}}",
-          "workspaceEmpty": "Sin proyectos",
-          "workspaceUnlisted": "Aún no hay proyectos en la lista",
-          "chooseWorkspaceFailed": "No se ha podido elegir ese espacio de trabajo.",
           "copy": {
             "description": "Este equipo sincronizó por última vez este espacio de trabajo desde otra carpeta:",
             "originalRemains": "Esa carpeta aún contiene un espacio de trabajo, así que este puede ser una copia. La sincronización esperará hasta que indiques qué es.",
             "originalGone": "Esa carpeta ya no lo contiene, así que puede que se haya movido. La sincronización esperará hasta que indiques qué es.",
             "moved": {
-              "title": "Mismo espacio de trabajo, movido aquí",
               "detail": "La sincronización continúa desde esta carpeta. Si se vuelve a abrir la otra carpeta, {{appName}} preguntará allí.",
               "action": "Se movió aquí"
             },
             "separate": {
-              "title": "Un espacio de trabajo separado",
               "detail": "Esta carpeta se sincroniza como un espacio de trabajo nuevo y la otra carpeta sigue sincronizándose como antes.",
               "action": "Mantener por separado"
             },
             "failed": "No se ha podido cambiar la sincronización. No se cambió nada."
           },
-          "devicesTitle": "Otros equipos en esta carpeta de sincronización",
           "deviceRetired": "Inactivo",
           "deviceAlsoOpen": "También abierto",
           "deviceLastSeen": "Visto por última vez el {{date}}",
@@ -3541,7 +3461,6 @@
         "actionFailed": "No se han podido cambiar las copias de seguridad legibles"
       },
       "readable": {
-        "enable": "Habilitar copias de seguridad legibles",
         "description": "Las copias de seguridad legibles escriben Segmentos, Conceptos y Notas como archivos Markdown o Word en una carpeta que elijas, para que tu trabajo siga siendo accesible fuera de {{appName}}.",
         "disabled": "Activar copias de seguridad legibles para configurar carpetas, formatos y sincronización manual.",
         "implications": "Respaldado {{seconds}} segundos después de dejar de escribir. Estos archivos no se pueden restaurar en {{appName}}.",
@@ -3593,19 +3512,11 @@
       "enableSpellcheckToChange": "Activar la corrección ortográfica para cambiar las preferencias de idioma.",
       "toastLanguageFallback": "No se pudo aplicar {{requested}}. Usando {{effective}} en su lugar.",
       "activeLanguageMismatch": "El idioma del corrector ortográfico no coincide: idioma {{requested}} solicitado, pero el idioma del sistema es {{active}}.",
-      "toggle": "Alternar corrector ortográfico",
-      "clearDialogDescription": "Esto eliminará todos {{count}} {{wordLabel}} de tu diccionario personalizado. Esta acción no se puede deshacer.",
-      "clearDialogTitle": "¿Borrar diccionario personalizado?",
-      "clearDictionary": "Limpiar diccionario",
-      "empty": "Su diccionario personalizado está vacío.",
-      "emptyHint": "Añada las palabras de arriba o haga clic en \"Añadir al Diccionario\" cuando se compruebe la ortografía.",
-      "enterWord": "Escriba una palabra para añadir...",
       "searchWords": "Buscar palabras...",
       "failedToUpdateSpellcheck": "Fallo al actualizar la corrección ortográfica.",
       "macNote": "Nota: Para macOS, la comprobación ortográfica está controlada por la configuración de idioma del sistema, que puede no coincidir con el idioma seleccionado. Cambie el idioma de su sistema y reinicie la aplicación para aplicar.",
       "word": "palabra",
-      "yourDictionary": "Tu diccionario",
-      "removeWord": "Eliminar palabra"
+      "yourDictionary": "Tu diccionario"
     },
     "changelog": {
       "empty": "No hay entradas de registro de cambios que se incluyan con esta versión.",
@@ -3643,9 +3554,6 @@
     },
     "externalLinks": {
       "failedToLoad": "Fallo al cargar enlaces externos",
-      "empty": "Aún no hay enlaces externos en este proyecto.",
-      "emptyHint": "Los enlaces externos mantienen cerca las fuentes, artículos, vídeos, entrevistas y material de referencia.",
-      "emptyCreateHelp": "Selecciona texto en el editor, seleccione Crear, luego Crear Enlace Externo para añadir tu primera fuente.",
       "filterPlaceholder": "Filtrar enlaces externos...",
       "editAria": "Editar enlace externo {{title}}",
       "deleteAria": "Eliminar enlace externo {{title}}",

@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "28cec808f218-fr",
-  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
+  "version": "54efeafeb177-fr",
+  "sourceRevision": "54efeafeb17766140a9e0b21a55b88df72dbc97c",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -124,7 +124,6 @@
         "leapYearOnly": "Année bissextile uniquement",
         "loading": "Chargement des jours...",
         "noCustomDays": "Aucun jour personnalisé",
-        "noCustomDaysDescription": "Ajoutez un jour personnalisé pour commencer.",
         "noSpecialDays": "Pas de jours spéciaux",
         "onlyInLeapYears": "Seulement dans les années bissextiles",
         "recurrenceAnnual": "Annuel",
@@ -308,20 +307,6 @@
         "savedDetail_one": "{{devices}} hasn’t loaded the latest changes yet.",
         "savedDetail_other": "{{devices}} haven’t loaded the latest changes yet.",
         "offTitle": "Sync is off",
-        "rightNow": "Right now",
-        "path": {
-          "label": "Where your changes are",
-          "waiting": "Changes waiting",
-          "saving": "Saving…",
-          "saved": "Saved {{date}}",
-          "nothingNew": "Nothing new to save",
-          "syncs": "Syncs between computers",
-          "syncFolder": "Sync folder",
-          "readsFolder": "Your other computers read this folder",
-          "offline": "Offline: sends once you reconnect",
-          "notYet": "Hasn’t loaded your latest changes",
-          "hasLatest": "Has your latest changes"
-        },
         "publishing": "Saving this computer’s changes to the sync folder",
         "adopting": "Loading changes from another computer",
         "changedWhileLoading": "A change was saved here while loading, so nothing was replaced. Sync will check again shortly.",
@@ -348,10 +333,6 @@
           "load": "Load changes",
           "choose": "Choose a version"
         },
-        "thisComputer": "This computer",
-        "alsoOpen": "Also open",
-        "hasYourChanges": "Has your changes from {{date}}",
-        "deviceRetired": "Inactive",
         "syncNow": "Sync now",
         "syncNowFailed": "Could not sync. Your work on this computer is unchanged.",
         "syncedNow": "Sync finished.",
@@ -603,7 +584,6 @@
         "nextPage": "Next page",
         "noEstimate": "Pas d'estimation",
         "noImagesFound": "Aucune image trouvée",
-        "noSearchMatches": "Aucun {{item}} ne correspond à ta recherche.",
         "noSegmentsYet": "Aucun segment pour l'instant",
         "noType": "Aucun type",
         "notAvailable": "n/a",
@@ -634,7 +614,6 @@
         "scope": "Portée",
         "searchSegments": "Rechercher des segments...",
         "seasons": "Saisons",
-        "selectProjectToManage": "Sélectionne ou crée un projet pour gérer {{item}}.",
         "short": "Court",
         "showFolder": "Show folder",
         "showLabels": "Afficher les libellés",
@@ -669,7 +648,6 @@
       },
       "actions": "Actions",
       "type": "Type",
-      "empty": "Vide",
       "date": "Date",
       "image": "Image",
       "note": "Note",
@@ -1114,11 +1092,7 @@
         "lineCount_one": "{{count}} line",
         "lineCount_other": "{{count}} lines",
         "selectPartner": "Conversations avec…",
-        "loadMore": "Charger plus",
-        "noConversation": "Aucune conversation détectée pour {{name}}.",
-        "conversationHelp": "Comment les conversations sont détectées",
-        "noConversationHelp": "Assigner le dialogue à ce concept et à un autre locuteur dans un segment pour voir leurs conversations ici.",
-        "disabled": "Activer Dialogue Intelligence dans le menu Services dans le pied de page pour voir les conversations."
+        "loadMore": "Charger plus"
       },
       "imageSelector": {
         "imageAriaLabel": "Image du concept",
@@ -1230,7 +1204,6 @@
         "speakers": "Speakers",
         "filterBySpeaker_one": "{{speaker}}, {{count}} turn. Show only this speaker",
         "filterBySpeaker_other": "{{speaker}}, {{count}} turns. Show only this speaker",
-        "empty": "Aucun dialogue dans ce segment.",
         "readError": "Impossible de lire le dialogue de ce segment. Ton texte est inchangé."
       },
       "deletedNotice": {
@@ -1452,7 +1425,6 @@
       "mountains": "Mountains",
       "templateStory": "Modèle d'histoire",
       "toggleArchiveShelf": "Toggle archive",
-      "noArchivedProjects": "Aucun projet archivé",
       "moveEarlier": "Déplacer plus tôt",
       "moveLater": "Déplacer plus tard",
       "reorder": "Reorder",
@@ -1914,7 +1886,6 @@
         "onMentionedConcepts": "On concepts mentioned here",
         "otherNotes": "Other notes",
         "globalNotes": "Note box",
-        "globalEmpty": "Note box is empty. These notes are shared between all your projects and optionally accessible online.",
         "search": {
           "label": "Search notes",
           "clear": "Clear search",
@@ -1945,7 +1916,6 @@
           "active": "Active",
           "completed": "Completed",
           "reset": "Reset filters",
-          "empty": "No notes match the active filters",
           "removeFilter": "Remove {{name}} filter"
         },
         "deleteTitle": "Supprimer la note",
@@ -2158,8 +2128,7 @@
         "tags": "Tags",
         "updated": "Updated",
         "moveAria": "Move {{title}} to another column",
-        "noCards": "No cards on this board yet.",
-        "noColumns": "This board has no columns yet."
+        "noCards": "No cards on this board yet."
       }
     },
     "manuscript": {
@@ -2230,7 +2199,6 @@
         "marker": "Marqueur de note"
       },
       "spriteList": {
-        "empty": "Aucun objet n'a encore été placé.",
         "spriteMeta": "x {{x}}, et {{y}} · {{scale}}%"
       },
       "spriteTray": {
@@ -2304,9 +2272,6 @@
       "mapCreate": {
         "mapName": "Nom de la carte"
       },
-      "empty": {
-        "description": "Créer des concepts avec des relations pour voir le graphique"
-      },
       "goTo": "Aller à",
       "export": {
         "button": "Exporter graphe",
@@ -2357,9 +2322,6 @@
       "reorderInstructions": "Appuie sur Espace pour saisir une page, utilise les flèches pour la déplacer, puis appuie de nouveau sur Espace pour la déposer.",
       "changePageIcon": "Changer d'icône",
       "hidePage": "Supprimer {{page}}",
-      "hidePageTitle": "Masquer la page ?",
-      "hidePageDescription": "Cacher {{page}} de la navigation principale ? Tu peux le rajouter à tout moment avec le bouton +.",
-      "hidePageConfirm": "Masquer la page",
       "page": "Page",
       "newPage": "Nouvelle page",
       "toggleSidebar": "Activer/désactiver la barre latérale",
@@ -2482,11 +2444,7 @@
       "files": {
         "createFolder": "Créer un dossier",
         "toggleSection": "Activer/désactiver la section Segments",
-        "emptyDescription": "Les segments contiennent le contenu narratif à proprement parler. Vois-les comme des scènes, des sections ou des chapitres. Tu peux combiner des segments en structures plus larges et les organiser en un manuscrit complet.",
-        "emptyExample1": "Segment 1 : Le début",
-        "emptyExample2": "Scènes d'introduction de personnage",
-        "emptyExample3": "Échanges de dialogue importants",
-        "emptyExample4": "Passages descriptifs et world-building"
+        "emptyDescription": "Les segments contiennent le contenu narratif à proprement parler. Vois-les comme des scènes, des sections ou des chapitres. Tu peux combiner des segments en structures plus larges et les organiser en un manuscrit complet."
       },
       "deleted": {
         "deleteAll": "Tout supprimer",
@@ -2496,11 +2454,7 @@
       },
       "concepts": {
         "toggleSection": "Activer/désactiver la section Concepts",
-        "emptyDescription": "Les concepts sont les éléments constitutifs de l'univers de ton histoire : personnages, lieux, objets et idées qui enrichissent et détaillent ton récit.",
-        "emptyExample1": "Les personnages principaux et leurs histoires",
-        "emptyExample2": "Localisations et paramètres importants",
-        "emptyExample3": "Objets magiques ou technologie",
-        "emptyExample4": "Éléments de world-building et lore"
+        "emptyDescription": "Les concepts sont les éléments constitutifs de l'univers de ton histoire : personnages, lieux, objets et idées qui enrichissent et détaillent ton récit."
       },
       "manuscripts": {
         "createManuscript": "Créer un manuscrit",
@@ -2529,7 +2483,6 @@
           "removeEntryConfirm": "Supprimer l'entrée"
         }
       },
-      "examples": "Exemples :",
       "toggleSection": "Activer/désactiver la section {{section}}",
       "reorderSection": "Reorder {{section}} section",
       "customisation": {
@@ -2844,7 +2797,6 @@
         "emailPlaceholder": "you@example.com",
         "send": "Email me a code",
         "code": "Six-digit code from your email",
-        "codePlaceholder": "000000",
         "verify": "Connect",
         "tryEmail": "Use a different email",
         "resend": "Send a new code",
@@ -3106,13 +3058,11 @@
     },
     "modules": {
       "available": "Modules disponibles",
-      "toggleAria": "Activer le module {{module}}",
       "appIntegrations": {
         "title": "Intégration des applis",
         "discordRichPresence": {
           "title": "Rich Presence Discord",
           "description": "Affiche \"Writing with Writality\" comme activité Discord. C'est optionnel, et Writality fonctionne normalement même si Discord est fermé ou indisponible.",
-          "toggleAria": "Activer/désactiver Discord Rich Presence",
           "projectName": "Nom du projet",
           "projectNameDescription": "Le titre du projet que tu as ouvert.",
           "pageName": "Nom de la page actuelle",
@@ -3286,7 +3236,6 @@
       },
       "createNewTag": "Créer un nouveau tag",
       "addTag": "Ajouter un tag",
-      "enterTagName": "Entrez le nom du tag...",
       "selectScopes": "Sélectionner des sections...",
       "editTag": "Modifier le tag",
       "createTag": "Créer un tag",
@@ -3297,12 +3246,6 @@
     },
     "blocks": {
       "failedToLoad": "Impossible de charger les blocs",
-      "empty": "Aucun bloc dans ce projet pour l'instant.",
-      "emptyHint": "Les blocs sont des morceaux d'écriture réutilisables que tu peux insérer rapidement tout en écrivant pour rester cohérent et gagner du temps.",
-      "emptyCreateHelp": "Les blocs peuvent être créés dans l'éditeur en sélectionnant du texte puis en cliquant sur créer",
-      "emptyExample1": "Un chapitre que vous réutilisez à travers les scènes",
-      "emptyExample2": "Un template de description de personnage pour les nouveaux personnages",
-      "emptyExample3": "Un format de note standard pour les détails de world-building",
       "filterPlaceholder": "Filtrer les blocs...",
       "renameTitle": "Renommer le bloc",
       "table": {
@@ -3327,9 +3270,6 @@
       "segmentDescription": "Partie d'une structure de document plus grande. Idéal pour les chapitres, les scènes, les sections ou le contenu séquentiel.",
       "conceptDescription": "Une idée ou une référence autonome. Idéal pour les notes, les lores, les définitions, les caractères et les connaissances connectées.",
       "removeFile": "Supprimer ce fichier",
-      "importAs": "Importer en tant que",
-      "segments": "segments",
-      "concepts": "concepts",
       "segmentSplitTitle": "Diviser par titres",
       "segmentSplitHint": "Créer un nouvel élément chaque fois qu'un en-tête sélectionné apparaît.",
       "segmentSplitActiveHint": "Séparation sur: {{levels}}",
@@ -3339,7 +3279,6 @@
       "upNext": "À suivre :",
       "batchHandled": "Tout ce qui se trouve dans ce lot a été géré.",
       "imported": "Importé {{name}}.",
-      "importedSplit": "Importé {{name}} en {{count}} {{target}}.",
       "status": {
         "parsing": "Analyse",
         "ready": "Prêt",
@@ -3415,12 +3354,9 @@
       },
       "backups": {
         "filesTitle": "Backup files",
-        "syncFolderTitle": "Sync folder",
         "searchPlaceholder": "Rechercher des sauvegardes...",
         "createBackup": "Créer une sauvegarde",
         "manualBackup": "Sauvegarde manuelle",
-        "restoreAndRestartConfirm": "Restore this backup? It replaces your current data. If {{appName}} can still read your current data, it saves a copy first. Then it restarts.",
-        "deleteDescription": "Cela supprimera définitivement la sauvegarde sélectionnée.",
         "totalSize": "Taille totale",
         "restoreBackup": "Restaurer une sauvegarde",
         "restoring": "Restoring…",
@@ -3437,7 +3373,6 @@
         "folder": {
           "none": "Only on this computer",
           "loadFailed": "Could not load the folder settings.",
-          "noneDescription": "Choose a folder in your cloud storage. Sync reaches your other computers through it, and backup copies kept there survive this computer.",
           "usedByEveryWorkspace": "Used by every workspace on this computer"
         },
         "copyFolder": {
@@ -3455,10 +3390,6 @@
           "copyNowFailed": "Could not copy backups to this folder."
         },
         "sync": {
-          "title": "Sync this workspace",
-          "offDescription": "Keeps this workspace the same on all your computers. Sync goes through a cloud folder, like iCloud Drive or Dropbox, and turning it on asks you to choose one.",
-          "offInFolderDescription": "Keeps this workspace the same on all your computers, using the folder above. Turn it on on every computer you want to sync.",
-          "onInFolderDescription": "This is your sync folder. All your synced computers use it.",
           "workspaceInCloud": "{{provider}} is syncing this workspace’s live files, and that can damage your project while it’s open. Move the workspace to a folder on this computer and {{appName}} will sync through {{provider}} instead.",
           "moveAndSync": "Move and set up sync…",
           "move": {
@@ -3476,7 +3407,6 @@
             "movedWithoutSync": "The workspace was moved, but sync couldn’t use {{folder}}. After the restart, turn on sync and choose a folder.",
             "restart": "Restart"
           },
-          "folderOverlapsWorkspace": "The sync folder and this workspace overlap. Choose a folder that isn’t inside the workspace and doesn’t contain it, then turn on sync.",
           "failed": "Could not change sync.",
           "load": "Load changes from {{device}}",
           "savedAt": "Saved to the sync folder {{date}}",
@@ -3485,30 +3415,20 @@
           "devicesHaveLatest_other": "{{devices}} have your latest",
           "devicesBehind_one": "{{devices}} hasn’t loaded your latest",
           "devicesBehind_other": "{{devices}} haven’t loaded your latest",
-          "chooseWorkspace": "This sync folder has more than one workspace. Choose the one to use on this computer.",
-          "useWorkspace": "Use this workspace",
-          "useWorkspaceNamed": "Use the workspace with {{projects}}",
-          "workspaceSavedBy": "Saved by {{device}}, {{date}}",
-          "workspaceEmpty": "No projects",
-          "workspaceUnlisted": "Projects not listed yet",
-          "chooseWorkspaceFailed": "Could not choose that workspace.",
           "copy": {
             "description": "This computer last synced this workspace from another folder:",
             "originalRemains": "That folder still holds a workspace, so this may be a copy. Sync waits until you say which it is.",
             "originalGone": "That folder no longer holds it, so it may have moved. Sync waits until you say which it is.",
             "moved": {
-              "title": "Same workspace, moved here",
               "detail": "Sync carries on from this folder. If the other folder opens again, {{appName}} asks there.",
               "action": "Moved here"
             },
             "separate": {
-              "title": "A separate workspace",
               "detail": "This folder syncs as a new workspace, and the other folder keeps syncing as before.",
               "action": "Keep separate"
             },
             "failed": "Could not change sync. Nothing was changed."
           },
-          "devicesTitle": "Other computers in this sync folder",
           "deviceRetired": "Inactive",
           "deviceAlsoOpen": "Also open",
           "deviceLastSeen": "Last seen {{date}}",
@@ -3541,7 +3461,6 @@
         "actionFailed": "Could not change readable backups"
       },
       "readable": {
-        "enable": "Activer les sauvegardes lisibles",
         "description": "Les sauvegardes lisibles enregistrent les Segments, Concepts et Notes en fichiers Markdown ou Word dans un dossier de ton choix, pour que ton travail reste accessible en dehors de {{appName}}.",
         "disabled": "Active les sauvegardes lisibles pour configurer le dossier, les formats et la synchronisation manuelle.",
         "implications": "Sauvegardé {{seconds}} secondes après avoir cessé de taper. Ces fichiers ne peuvent pas être restaurés dans {{appName}}.",
@@ -3593,19 +3512,11 @@
       "enableSpellcheckToChange": "Activer la vérification orthographique pour modifier les préférences de langue.",
       "toastLanguageFallback": "Impossible d'appliquer {{requested}}. Utilisation de {{effective}} à la place.",
       "activeLanguageMismatch": "Incompatibilité de la langue de vérification orthographique : la langue demandée {{requested}}, mais votre langue système est {{active}}.",
-      "toggle": "Activer/désactiver la vérification orthographique",
-      "clearDialogDescription": "Cela supprimera les {{count}} {{wordLabel}} de ton dictionnaire personnalisé. Cette action est irréversible.",
-      "clearDialogTitle": "Vider le dictionnaire personnalisé ?",
-      "clearDictionary": "Vider le dictionnaire",
-      "empty": "Ton dictionnaire personnalisé est vide.",
-      "emptyHint": "Ajoute des mots ci-dessus ou clique sur \"Ajouter au dictionnaire\" lors de la vérification orthographique.",
-      "enterWord": "Entrer un mot à ajouter...",
       "searchWords": "Rechercher des mots...",
       "failedToUpdateSpellcheck": "Impossible de mettre à jour la vérification orthographique.",
       "macNote": "Note : Pour macOS, la vérification orthographique est contrôlée par les paramètres de langue de votre système, ce qui peut ne pas correspondre à la langue que vous tu as sélectionnée. Change la langue de votre système et redémarrez l'application pour l'appliquer.",
       "word": "mot",
-      "yourDictionary": "Ton dictionnaire",
-      "removeWord": "Supprimer un mot"
+      "yourDictionary": "Ton dictionnaire"
     },
     "changelog": {
       "empty": "Aucune entrée de changelog n'est fournie avec cette version.",
@@ -3643,9 +3554,6 @@
     },
     "externalLinks": {
       "failedToLoad": "Impossible de charger les liens externes",
-      "empty": "Aucun lien externe dans ce projet pour l'instant.",
-      "emptyHint": "Les liens externes maintiennent les sources, les articles, les vidéos, les entrevues et les documents de référence près de l'écriture.",
-      "emptyCreateHelp": "Sélectionne le texte dans l'éditeur, choisisse Créer, puis Créer un lien externe pour ajouter ta première source.",
       "filterPlaceholder": "Filtrer les liens externes...",
       "editAria": "Éditer le lien externe {{title}}",
       "deleteAria": "Supprimer le lien externe {{title}}",

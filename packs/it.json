@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "28cec808f218-it",
-  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
+  "version": "54efeafeb177-it",
+  "sourceRevision": "54efeafeb17766140a9e0b21a55b88df72dbc97c",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -54,7 +54,6 @@
         "leapYearOnly": "Leap year only",
         "loading": "Loading days...",
         "noCustomDays": "No custom days",
-        "noCustomDaysDescription": "Add a custom day to get started.",
         "noSpecialDays": "No special days",
         "onlyInLeapYears": "Only in leap years",
         "recurrenceAnnual": "Annual",
@@ -433,13 +432,10 @@
         "addSegment": "Aggiungi segmento",
         "notAvailable": "n/d",
         "backgroundImage": "Background image",
-        "headerImage": "Header image",
-        "selectProjectToManage": "Selezionare o creare un progetto per gestire {{item}}.",
-        "noSearchMatches": "Nessun {{item}} corrisponde alla tua ricerca."
+        "headerImage": "Header image"
       },
       "actions": "Azioni",
       "type": "Tipo",
-      "empty": "Vuoto",
       "date": "Data",
       "image": "Immagine",
       "note": "Nota",
@@ -812,7 +808,6 @@
     "overview": {
       "stories": "Stories",
       "templateStory": "Template Story",
-      "noArchivedProjects": "No projects archived",
       "moveEarlier": "Move earlier",
       "moveLater": "Move later",
       "bookWidth": "Width",
@@ -1145,7 +1140,6 @@
         "marker": "Note marker"
       },
       "spriteList": {
-        "empty": "No sprites placed yet.",
         "spriteMeta": "x {{x}}, y {{y}} · {{scale}}%"
       },
       "spriteTray": {
@@ -1219,9 +1213,6 @@
       "mapCreate": {
         "mapName": "Map Name"
       },
-      "empty": {
-        "description": "Create concepts with relationships to see the graph"
-      },
       "goTo": "Go to",
       "export": {
         "button": "Export graph",
@@ -1254,9 +1245,6 @@
       "reorderInstructions": "Press Space to pick up a page, use the arrow keys to move it, then press Space to drop it.",
       "changePageIcon": "Change icon",
       "hidePage": "Remove {{page}}",
-      "hidePageTitle": "Hide page?",
-      "hidePageDescription": "Hide {{page}} from the main navigation? You can add it back at any time with the + button.",
-      "hidePageConfirm": "Hide page",
       "page": "Page",
       "newPage": "New page",
       "toggleSidebar": "Toggle sidebar",
@@ -1332,11 +1320,7 @@
       "files": {
         "createFolder": "Create folder",
         "toggleSection": "Toggle Segments section",
-        "emptyDescription": "Segments contain the actual story content. Think of them as scenes, sections, or chapters. You can combine segments into larger structures and shape them into a complete manuscript.",
-        "emptyExample1": "Segment 1: The Beginning",
-        "emptyExample2": "Character introduction scenes",
-        "emptyExample3": "Important dialogue exchanges",
-        "emptyExample4": "Descriptive passages and world-building"
+        "emptyDescription": "Segments contain the actual story content. Think of them as scenes, sections, or chapters. You can combine segments into larger structures and shape them into a complete manuscript."
       },
       "deleted": {
         "deleteAll": "Delete all",
@@ -1344,11 +1328,7 @@
       },
       "concepts": {
         "toggleSection": "Toggle Concepts section",
-        "emptyDescription": "Concepts are the building blocks of your story world: characters, locations, items, and ideas that make your narrative rich and detailed.",
-        "emptyExample1": "Main characters and their backstories",
-        "emptyExample2": "Important locations and settings",
-        "emptyExample3": "Magical items or technology",
-        "emptyExample4": "World-building elements and lore"
+        "emptyDescription": "Concepts are the building blocks of your story world: characters, locations, items, and ideas that make your narrative rich and detailed."
       },
       "manuscripts": {
         "createManuscript": "Create manuscript",
@@ -1375,7 +1355,6 @@
           "removeEntryConfirm": "Remove entry"
         }
       },
-      "examples": "Examples:",
       "toggleSection": "Toggle {{section}} section"
     },
     "notes": {
@@ -1615,13 +1594,11 @@
     },
     "modules": {
       "available": "Available Modules",
-      "toggleAria": "Toggle {{module}} module",
       "appIntegrations": {
         "title": "App Integrations",
         "discordRichPresence": {
           "title": "Discord Rich Presence",
           "description": "Show Writing with Writality as your Discord activity.",
-          "toggleAria": "Toggle Discord Rich Presence",
           "projectName": "Project name",
           "projectNameDescription": "The title of the project you have open.",
           "pageName": "Current page name",
@@ -1739,7 +1716,6 @@
       },
       "createNewTag": "Create New Tag",
       "addTag": "Add a tag",
-      "enterTagName": "Enter tag name...",
       "selectScopes": "Select scopes...",
       "editTag": "Edit Tag",
       "createTag": "Create Tag",
@@ -1750,12 +1726,6 @@
     },
     "blocks": {
       "failedToLoad": "Failed to load blocks",
-      "empty": "No blocks in this project yet.",
-      "emptyHint": "Blocks are reusable pieces of writing you can quickly insert whilst drafting to stay consistent and save time.",
-      "emptyCreateHelp": "Blocks can be created in the editor by selecting text and then clicking create",
-      "emptyExample1": "A chapter opening you reuse across scenes",
-      "emptyExample2": "A character description template for new cast members",
-      "emptyExample3": "A standard note format for world-building details",
       "filterPlaceholder": "Filter blocks...",
       "renameTitle": "Rename Block",
       "table": {
@@ -1780,9 +1750,6 @@
       "segmentDescription": "Part of a larger document structure. Best for chapters, scenes, sections, or sequential content.",
       "conceptDescription": "A standalone idea or reference. Best for notes, lore, definitions, characters, and connected knowledge.",
       "removeFile": "Remove this file",
-      "importAs": "Import as",
-      "segments": "segments",
-      "concepts": "concepts",
       "segmentSplitTitle": "Split by headings",
       "segmentSplitHint": "Create a new item each time a selected heading appears.",
       "segmentSplitActiveHint": "Splitting on: {{levels}}",
@@ -1792,7 +1759,6 @@
       "upNext": "Up next:",
       "batchHandled": "Everything in this batch has been handled.",
       "imported": "Imported {{name}}.",
-      "importedSplit": "Imported {{name}} as {{count}} {{target}}.",
       "status": {
         "parsing": "Parsing",
         "ready": "Ready",
@@ -1836,7 +1802,6 @@
         "searchPlaceholder": "Search backups...",
         "createBackup": "Create Backup",
         "manualBackup": "Manual backup",
-        "deleteDescription": "This will permanently remove the selected backup.",
         "totalSize": "Total Size",
         "restoreBackup": "Restore backup",
         "empty": "No backups yet. Create your first backup to protect your data.",
@@ -1856,7 +1821,6 @@
         "runComplete": "Readable backup completed"
       },
       "readable": {
-        "enable": "Enable readable backups",
         "description": "Readable backups write Segments, Concepts, and Notes as Markdown or Word files in a folder you choose, so your work remains accessible outside {{appName}}.",
         "disabled": "Turn on readable backups to configure folder, formats, and manual sync."
       },
@@ -1905,19 +1869,11 @@
       "enableSpellcheckToChange": "Enable spellcheck to change language preferences.",
       "toastLanguageFallback": "Could not apply {{requested}}. Using {{effective}} instead.",
       "activeLanguageMismatch": "Spellcheck language mismatch: requested language {{requested}}, but your system language is {{active}}.",
-      "toggle": "Toggle spellcheck",
-      "clearDialogDescription": "This will remove all {{count}} {{wordLabel}} from your custom dictionary. This action cannot be undone.",
-      "clearDialogTitle": "Clear Custom Dictionary?",
-      "clearDictionary": "Clear Dictionary",
-      "empty": "Your custom dictionary is empty.",
-      "emptyHint": "Add words above or click \"Add to Dictionary\" when spell-checking.",
-      "enterWord": "Enter a word to add...",
       "searchWords": "Search words...",
       "failedToUpdateSpellcheck": "Failed to update spellcheck.",
       "macNote": "Note: For macOS, spell check is controlled by your system language settings, which may not match the language you selected. Change your system language and restart the app to apply.",
       "word": "word",
-      "yourDictionary": "Your Dictionary",
-      "removeWord": "Remove word"
+      "yourDictionary": "Your Dictionary"
     },
     "changelog": {
       "empty": "No changelog entries are bundled with this build."
@@ -1949,9 +1905,6 @@
     },
     "externalLinks": {
       "failedToLoad": "Failed to load external links",
-      "empty": "No external links in this project yet.",
-      "emptyHint": "External links keep sources, articles, videos, interviews, and reference material close to your writing.",
-      "emptyCreateHelp": "Select text in the editor, choose Create, then Create External Link to add your first source.",
       "filterPlaceholder": "Filter external links...",
       "editAria": "Edit external link {{title}}",
       "deleteAria": "Delete external link {{title}}",

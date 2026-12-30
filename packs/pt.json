@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "28cec808f218-pt",
-  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
+  "version": "54efeafeb177-pt",
+  "sourceRevision": "54efeafeb17766140a9e0b21a55b88df72dbc97c",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -124,7 +124,6 @@
         "leapYearOnly": "Somente ano bissexto",
         "loading": "Carregando dias...",
         "noCustomDays": "Nenhum dia personalizado",
-        "noCustomDaysDescription": "Adicione um dia personalizado para começar.",
         "noSpecialDays": "Nenhum dia especial",
         "onlyInLeapYears": "Apenas nos anos bissextos",
         "recurrenceAnnual": "Anual",
@@ -308,20 +307,6 @@
         "savedDetail_one": "{{devices}} hasn’t loaded the latest changes yet.",
         "savedDetail_other": "{{devices}} haven’t loaded the latest changes yet.",
         "offTitle": "Sync is off",
-        "rightNow": "Right now",
-        "path": {
-          "label": "Where your changes are",
-          "waiting": "Changes waiting",
-          "saving": "Saving…",
-          "saved": "Saved {{date}}",
-          "nothingNew": "Nothing new to save",
-          "syncs": "Syncs between computers",
-          "syncFolder": "Sync folder",
-          "readsFolder": "Your other computers read this folder",
-          "offline": "Offline: sends once you reconnect",
-          "notYet": "Hasn’t loaded your latest changes",
-          "hasLatest": "Has your latest changes"
-        },
         "publishing": "Saving this computer’s changes to the sync folder",
         "adopting": "Loading changes from another computer",
         "changedWhileLoading": "A change was saved here while loading, so nothing was replaced. Sync will check again shortly.",
@@ -348,10 +333,6 @@
           "load": "Load changes",
           "choose": "Choose a version"
         },
-        "thisComputer": "This computer",
-        "alsoOpen": "Also open",
-        "hasYourChanges": "Has your changes from {{date}}",
-        "deviceRetired": "Inactive",
         "syncNow": "Sync now",
         "syncNowFailed": "Could not sync. Your work on this computer is unchanged.",
         "syncedNow": "Sync finished.",
@@ -603,7 +584,6 @@
         "nextPage": "Next page",
         "noEstimate": "Nenhuma estimativa",
         "noImagesFound": "Nenhuma imagem encontrada",
-        "noSearchMatches": "Nenhum {{item}} corresponde à sua pesquisa.",
         "noSegmentsYet": "Nenhum segmento ainda",
         "noType": "Nenhum tipo",
         "notAvailable": "n/a",
@@ -634,7 +614,6 @@
         "scope": "Escopo",
         "searchSegments": "Pesquisar segmentos...",
         "seasons": "Estações",
-        "selectProjectToManage": "Selecione ou crie um projeto para gerenciar {{item}}.",
         "short": "Curto",
         "showFolder": "Show folder",
         "showLabels": "Exibir rótulos",
@@ -669,7 +648,6 @@
       },
       "actions": "Ações",
       "type": "Tipo",
-      "empty": "Vazio",
       "date": "Data",
       "image": "Imagem",
       "note": "Nota",
@@ -1114,11 +1092,7 @@
         "lineCount_one": "{{count}} line",
         "lineCount_other": "{{count}} lines",
         "selectPartner": "Conversations with…",
-        "loadMore": "Load more",
-        "noConversation": "No conversation detected for {{name}}.",
-        "conversationHelp": "How conversations are detected",
-        "noConversationHelp": "Assign dialogue to this concept and another speaker in a segment to see their conversations here.",
-        "disabled": "Enable Dialogue Intelligence in the Services menu in the footer to see conversations."
+        "loadMore": "Load more"
       },
       "imageSelector": {
         "imageAriaLabel": "Imagem do conceito",
@@ -1230,7 +1204,6 @@
         "speakers": "Speakers",
         "filterBySpeaker_one": "{{speaker}}, {{count}} turn. Show only this speaker",
         "filterBySpeaker_other": "{{speaker}}, {{count}} turns. Show only this speaker",
-        "empty": "No dialogue in this segment.",
         "readError": "Could not read this segment’s dialogue. Your text is unchanged."
       },
       "deletedNotice": {
@@ -1452,7 +1425,6 @@
       "mountains": "Mountains",
       "templateStory": "História modelo",
       "toggleArchiveShelf": "Toggle archive",
-      "noArchivedProjects": "No projects archived",
       "moveEarlier": "Move earlier",
       "moveLater": "Move later",
       "reorder": "Reorder",
@@ -1914,7 +1886,6 @@
         "onMentionedConcepts": "On concepts mentioned here",
         "otherNotes": "Other notes",
         "globalNotes": "Note box",
-        "globalEmpty": "Note box is empty. These notes are shared between all your projects and optionally accessible online.",
         "search": {
           "label": "Search notes",
           "clear": "Clear search",
@@ -1945,7 +1916,6 @@
           "active": "Active",
           "completed": "Completed",
           "reset": "Reset filters",
-          "empty": "No notes match the active filters",
           "removeFilter": "Remove {{name}} filter"
         },
         "deleteTitle": "Excluir nota",
@@ -2158,8 +2128,7 @@
         "tags": "Tags",
         "updated": "Updated",
         "moveAria": "Move {{title}} to another column",
-        "noCards": "No cards on this board yet.",
-        "noColumns": "This board has no columns yet."
+        "noCards": "No cards on this board yet."
       }
     },
     "manuscript": {
@@ -2230,7 +2199,6 @@
         "marker": "Marcador de nota"
       },
       "spriteList": {
-        "empty": "Nenhum sprite colocado ainda.",
         "spriteMeta": "x {{x}}, y {{y}} · {{scale}}%"
       },
       "spriteTray": {
@@ -2304,9 +2272,6 @@
       "mapCreate": {
         "mapName": "Nome do mapa"
       },
-      "empty": {
-        "description": "Crie conceitos com relacionamentos para ver o gráfico"
-      },
       "goTo": "Ir para",
       "export": {
         "button": "Exportar gráfico",
@@ -2357,9 +2322,6 @@
       "reorderInstructions": "Press Space to pick up a page, use the arrow keys to move it, then press Space to drop it.",
       "changePageIcon": "Change icon",
       "hidePage": "Remove {{page}}",
-      "hidePageTitle": "Hide page?",
-      "hidePageDescription": "Hide {{page}} from the main navigation? You can add it back at any time with the + button.",
-      "hidePageConfirm": "Hide page",
       "page": "Página",
       "newPage": "Nova página",
       "toggleSidebar": "Alternar barra lateral",
@@ -2482,11 +2444,7 @@
       "files": {
         "createFolder": "Criar pasta",
         "toggleSection": "Alternar seção de segmentos",
-        "emptyDescription": "Segmentos contêm o conteúdo real da história. Pense neles como cenas, seções ou capítulos. Você pode combiná-los em estruturas maiores e moldá-los em um manuscrito completo.",
-        "emptyExample1": "Segmento 1: O Início",
-        "emptyExample2": "Cenas de introdução do personagem",
-        "emptyExample3": "Trocas de diálogo importantes",
-        "emptyExample4": "Passagens descritivas e construção de mundos"
+        "emptyDescription": "Segmentos contêm o conteúdo real da história. Pense neles como cenas, seções ou capítulos. Você pode combiná-los em estruturas maiores e moldá-los em um manuscrito completo."
       },
       "deleted": {
         "deleteAll": "Excluir tudo",
@@ -2496,11 +2454,7 @@
       },
       "concepts": {
         "toggleSection": "Alternar seção de conceitos",
-        "emptyDescription": "Conceitos são a base do seu mundo: personagens, locais, itens e ideias que tornam sua narrativa rica e detalhada.",
-        "emptyExample1": "Personagens principais e suas histórias",
-        "emptyExample2": "Locais e cenários importantes",
-        "emptyExample3": "Itens mágicos ou tecnologia",
-        "emptyExample4": "Elementos de construção de mundo e lore"
+        "emptyDescription": "Conceitos são a base do seu mundo: personagens, locais, itens e ideias que tornam sua narrativa rica e detalhada."
       },
       "manuscripts": {
         "createManuscript": "Criar manuscrito",
@@ -2529,7 +2483,6 @@
           "removeEntryConfirm": "Remover entrada"
         }
       },
-      "examples": "Exemplos:",
       "toggleSection": "Alternar seção {{section}}",
       "reorderSection": "Reorder {{section}} section",
       "customisation": {
@@ -2844,7 +2797,6 @@
         "emailPlaceholder": "you@example.com",
         "send": "Email me a code",
         "code": "Six-digit code from your email",
-        "codePlaceholder": "000000",
         "verify": "Connect",
         "tryEmail": "Use a different email",
         "resend": "Send a new code",
@@ -3106,13 +3058,11 @@
     },
     "modules": {
       "available": "Módulos disponíveis",
-      "toggleAria": "Alternar módulo {{module}}",
       "appIntegrations": {
         "title": "App Integrations",
         "discordRichPresence": {
           "title": "Discord Rich Presence",
           "description": "Show Writing with Writality as your Discord activity.",
-          "toggleAria": "Toggle Discord Rich Presence",
           "projectName": "Project name",
           "projectNameDescription": "The title of the project you have open.",
           "pageName": "Current page name",
@@ -3286,7 +3236,6 @@
       },
       "createNewTag": "Criar novo marcador",
       "addTag": "Adicionar um marcador",
-      "enterTagName": "Insira o nome do marcador...",
       "selectScopes": "Selecionar escopos...",
       "editTag": "Editar marcador",
       "createTag": "Criar marcador",
@@ -3297,12 +3246,6 @@
     },
     "blocks": {
       "failedToLoad": "Falha ao carregar blocos",
-      "empty": "Ainda não há blocos neste projeto.",
-      "emptyHint": "Blocos são trechos reutilizáveis que você pode inserir durante a escrita para manter a consistência e poupar tempo.",
-      "emptyCreateHelp": "Blocos podem ser criados no editor selecionando texto e clicando em criar",
-      "emptyExample1": "A abertura de um capítulo que você utiliza em várias cenas",
-      "emptyExample2": "Um modelo de descrição de personagem para novos membros do elenco",
-      "emptyExample3": "Um formato de nota padrão para detalhes de construção de mundo",
       "filterPlaceholder": "Filtrar blocos...",
       "renameTitle": "Renomear bloco",
       "table": {
@@ -3327,9 +3270,6 @@
       "segmentDescription": "Parte de uma estrutura de documentos maior. Melhor para capítulos, cenas, seções ou conteúdo sequencial.",
       "conceptDescription": "Uma ideia ou referência independente. Ideal para notas, lore, definições, personagens e conhecimento conectado.",
       "removeFile": "Remover este arquivo",
-      "importAs": "Importar como",
-      "segments": "segmentos",
-      "concepts": "conceitos",
       "segmentSplitTitle": "Dividir por cabeçalhos",
       "segmentSplitHint": "Cria um novo item cada vez que um cabeçalho selecionado aparecer.",
       "segmentSplitActiveHint": "Dividindo em: {{levels}}",
@@ -3339,7 +3279,6 @@
       "upNext": "A seguir:",
       "batchHandled": "Tudo neste lote foi resolvido.",
       "imported": "Importado {{name}}.",
-      "importedSplit": "{{name}} importado como {{count}} {{target}}.",
       "status": {
         "parsing": "Processando",
         "ready": "Pronto",
@@ -3415,12 +3354,9 @@
       },
       "backups": {
         "filesTitle": "Backup files",
-        "syncFolderTitle": "Sync folder",
         "searchPlaceholder": "Pesquisar backups...",
         "createBackup": "Criar backup",
         "manualBackup": "Backup manual",
-        "restoreAndRestartConfirm": "Restore this backup? It replaces your current data. If {{appName}} can still read your current data, it saves a copy first. Then it restarts.",
-        "deleteDescription": "Isto irá remover permanentemente o backup selecionado.",
         "totalSize": "Tamanho total",
         "restoreBackup": "Restaurar backup",
         "restoring": "Restoring…",
@@ -3437,7 +3373,6 @@
         "folder": {
           "none": "Only on this computer",
           "loadFailed": "Could not load the folder settings.",
-          "noneDescription": "Choose a folder in your cloud storage. Sync reaches your other computers through it, and backup copies kept there survive this computer.",
           "usedByEveryWorkspace": "Used by every workspace on this computer"
         },
         "copyFolder": {
@@ -3455,10 +3390,6 @@
           "copyNowFailed": "Could not copy backups to this folder."
         },
         "sync": {
-          "title": "Sync this workspace",
-          "offDescription": "Keeps this workspace the same on all your computers. Sync goes through a cloud folder, like iCloud Drive or Dropbox, and turning it on asks you to choose one.",
-          "offInFolderDescription": "Keeps this workspace the same on all your computers, using the folder above. Turn it on on every computer you want to sync.",
-          "onInFolderDescription": "This is your sync folder. All your synced computers use it.",
           "workspaceInCloud": "{{provider}} is syncing this workspace’s live files, and that can damage your project while it’s open. Move the workspace to a folder on this computer and {{appName}} will sync through {{provider}} instead.",
           "moveAndSync": "Move and set up sync…",
           "move": {
@@ -3476,7 +3407,6 @@
             "movedWithoutSync": "The workspace was moved, but sync couldn’t use {{folder}}. After the restart, turn on sync and choose a folder.",
             "restart": "Restart"
           },
-          "folderOverlapsWorkspace": "The sync folder and this workspace overlap. Choose a folder that isn’t inside the workspace and doesn’t contain it, then turn on sync.",
           "failed": "Could not change sync.",
           "load": "Load changes from {{device}}",
           "savedAt": "Saved to the sync folder {{date}}",
@@ -3485,30 +3415,20 @@
           "devicesHaveLatest_other": "{{devices}} have your latest",
           "devicesBehind_one": "{{devices}} hasn’t loaded your latest",
           "devicesBehind_other": "{{devices}} haven’t loaded your latest",
-          "chooseWorkspace": "This sync folder has more than one workspace. Choose the one to use on this computer.",
-          "useWorkspace": "Use this workspace",
-          "useWorkspaceNamed": "Use the workspace with {{projects}}",
-          "workspaceSavedBy": "Saved by {{device}}, {{date}}",
-          "workspaceEmpty": "No projects",
-          "workspaceUnlisted": "Projects not listed yet",
-          "chooseWorkspaceFailed": "Could not choose that workspace.",
           "copy": {
             "description": "This computer last synced this workspace from another folder:",
             "originalRemains": "That folder still holds a workspace, so this may be a copy. Sync waits until you say which it is.",
             "originalGone": "That folder no longer holds it, so it may have moved. Sync waits until you say which it is.",
             "moved": {
-              "title": "Same workspace, moved here",
               "detail": "Sync carries on from this folder. If the other folder opens again, {{appName}} asks there.",
               "action": "Moved here"
             },
             "separate": {
-              "title": "A separate workspace",
               "detail": "This folder syncs as a new workspace, and the other folder keeps syncing as before.",
               "action": "Keep separate"
             },
             "failed": "Could not change sync. Nothing was changed."
           },
-          "devicesTitle": "Other computers in this sync folder",
           "deviceRetired": "Inactive",
           "deviceAlsoOpen": "Also open",
           "deviceLastSeen": "Last seen {{date}}",
@@ -3541,7 +3461,6 @@
         "actionFailed": "Could not change readable backups"
       },
       "readable": {
-        "enable": "Habilitar backups legíveis",
         "description": "Backups legíveis gravam segmentos, conceitos e notas como arquivos markdown ou Word em uma pasta que você escolher, mantendo seu trabalho acessível fora do {{appName}}.",
         "disabled": "Ative os backups legíveis para configurar pastas, formatos e sincronização manual.",
         "implications": "Foi feito um backup de {{seconds}} segundos após parar de digitar. Estes arquivos não podem ser restaurados em {{appName}}.",
@@ -3593,19 +3512,11 @@
       "enableSpellcheckToChange": "Habilite verificação ortográfica para mudar as preferências do idioma.",
       "toastLanguageFallback": "Não foi possível aplicar {{requested}}. Usando {{effective}} em vez disso.",
       "activeLanguageMismatch": "Idioma do corretor incorreto: solicitado {{requested}}, ativo no sistema {{active}}.",
-      "toggle": "Alternar verificação ortográfica",
-      "clearDialogDescription": "Isto irá remover todas as {{count}} {{wordLabel}} do seu dicionário personalizado. Esta ação não pode ser desfeita.",
-      "clearDialogTitle": "Limpar o dicionário personalizado?",
-      "clearDictionary": "Limpar dicionário",
-      "empty": "Seu dicionário personalizado está vazio.",
-      "emptyHint": "Adicione palavras acima ou clique em \"Adicionar ao dicionário\" quando estiver verificando ortografia.",
-      "enterWord": "Digite uma palavra para adicionar...",
       "searchWords": "Pesquisar palavras...",
       "failedToUpdateSpellcheck": "Falha ao atualizar a verificação ortográfica.",
       "macNote": "Nota: Para macOS, a verificação ortográfica é controlada pelas configurações de idioma do seu sistema, que podem não corresponder ao idioma selecionado. Altere o idioma do seu sistema e reinicie o aplicativo para aplicar.",
       "word": "palavra",
-      "yourDictionary": "Seu dicionário",
-      "removeWord": "Excluir palavra"
+      "yourDictionary": "Seu dicionário"
     },
     "changelog": {
       "empty": "Nenhum registro de alterações foi incluído nesta versão.",
@@ -3643,9 +3554,6 @@
     },
     "externalLinks": {
       "failedToLoad": "Falha ao carregar links externos",
-      "empty": "Ainda não há links externos neste projeto.",
-      "emptyHint": "Links externos mantêm fontes, artigos, vídeos, entrevistas e material de referência perto de sua escrita.",
-      "emptyCreateHelp": "Selecione o texto no editor, escolha Criar e, em seguida, Criar Link Externo para adicionar sua primeira fonte.",
       "filterPlaceholder": "Filtrar links externos...",
       "editAria": "Editar link externo {{title}}",
       "deleteAria": "Excluir link externo {{title}}",
