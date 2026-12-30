@@ -3,8 +3,8 @@
   "locale": "de",
   "name": "German",
   "nativeName": "Deutsch",
-  "version": "a48f5fcdb8ec-de",
-  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
+  "version": "28cec808f218-de",
+  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -3717,137 +3717,24 @@
       "textStats": "Textstatistik",
       "statsLoadFailed": "Textstatistiken konnten nicht geladen werden.",
       "showTextStats": "Textstatistiken anzeigen",
-      "vocabulary": "Vokabular",
-      "per100Words": "pro 100 Wörter",
-      "freshWordsPer100": "fresh words per 100",
-      "typicalFictionRange": "Typical fiction: 45–70",
-      "clearSearch": "Clear search",
-      "highlightingLabel": "Highlighting",
-      "highlightSentenceBucket": "{{label}} sentences",
-      "highlightDensity": "{{label}} paragraphs",
-      "highlightOpener": "{{label}} openers",
-      "highlightParagraph": "Paragraph #{{index}}",
-      "clearHighlight": "Clear",
-      "sentenceCount_one": "{{count}} sentence",
-      "sentenceCount_other": "{{count}} sentences",
-      "vocabularyHint": "Bei fiktionalen Texten wirkt ein Wert von etwa 45 bis 70 oft natürlich. Ein niedrigerer Wert kann auf Wiederholungen oder eine überladene Schreibweise hindeuten; ein höherer Wert kann auf eine schwerfällige Ausdrucksweise oder die übermäßige Verwendung von Synonymen hindeuten.",
-      "readabilitySummary": "Basierend auf den folgenden Punkten. Anspruchsvolle Texte können einfach längere Sätze oder Fachbegriffe enthalten.",
-      "fleschReference": "Flesch-Referenz",
-      "fleschReferenceGuide": "Flesch-Referenzhandbuch",
-      "fleschReferenceHelp": "Flesch ermittelt die Lesbarkeit anhand der Satzlänge und der Silbenzahl. Fachbegriffe können den Wert senken; vergleichen Sie ihn daher mit dem Laserniveau, für das Sie schreiben.",
-      "readingEase": "Einfachheitsbewertung",
-      "readingEaseHelp": "Ein Flesch-Lesbarkeitsindex von 0 bis 100. Ein höherer Wert bedeutet in der Regel, dass der Text schneller zu lesen ist; ein niedrigerer Wert bedeutet in der Regel, dass der Text komplexer ist.",
       "gradeLevel": "Klassenstufe",
-      "gradeLevelHelp": "Flesch-Kincaid ermittelt anhand der Satzlänge und der Silbenanzahl eine ungefähre Einstufung nach dem US-amerikanischen Schulnotensystem. Dabei geht es um die Textdichte und nicht darum, ob der Text für Ihre Zielgruppe geeignet ist.",
-      "noReadabilityIssues": "Es sind keine Aufgaben zum Leseverständnis vorhanden.",
       "readabilityIssues": {
         "adverbs": "Adverbien",
         "passiveVoice": "Passive Stimme",
-        "complexWording": "Komplexe Formulierungen",
         "hardSentences": "Lange Sätze",
-        "veryHardSentences": "Sehr lange Sätze",
         "wordRepetition": "Wiederholte Wörter",
-        "characterRepetition": "Wiederholte Klänge",
-        "badStyle": "Zeichensetzung und Umgangssprache",
-        "weakWords": "Vage Wörter",
-        "strongWords": "Lebhafte Wörter"
+        "weakWords": "Vage Wörter"
       },
       "readabilityIssueHelp": {
-        "adverbs": "Zeigt Adverbien und Wörter an, die auf -ly enden. Sie können Nuancen hinzufügen; wenn sich eine Zeile etwas schleppend anfühlt, prüfe, ob das Verb bereits aussagekräftig genug ist.",
         "passiveVoice": "Weist wahrscheinlich auf die Passivform hin, bei der eine Handlung an etwas vorgenommen wird. Dies kann nützlich sein, wenn der Handelnde keine Rolle spielt, und ist weniger eindeutig, wenn der Handelnde genannt werden sollte.",
-        "complexWording": "Enthält sehr lange Wörter und eine kurze Liste komplexer Begriffe. Dazu können auch Fachbegriffe aus Technik oder Wissenschaft gehören; prüfen Sie, ob Ihre Leser diese kennen.",
-        "hardSentences": "Zeigt Sätze mit 20 bis 24 Wörtern an. Lange Sätze können gut funktionieren; so lässt sich leichter erkennen, an welchen Stellen die Leser möglicherweise eine Atempause benötigen.",
-        "veryHardSentences": "Zeigt Sätze mit 25 Wörtern oder mehr an. Diese eignen sich für komplexe Handlungen, Reflexionen oder Monologe; sie stellen möglicherweise einfach höhere Anforderungen an den Leser.",
         "wordRepetition": "Zeigt Wörter an, die kurz nacheinander wiederholt werden. Wiederholungen können Rhythmus, Betonung oder ein Motiv erzeugen; so kannst du sie leichter erkennen.",
-        "characterRepetition": "Zeigt benachbarte Wörter an, deren Anfang oder Ende übereinstimmt. Diese Wiederholungen können für musikalische Abwechslung, Struktur oder Betonung sorgen; so lassen sich Wortgruppen leichter erkennen.",
-        "badStyle": "Es kommen wiederholt Interpunktionsfehler und umgangssprachliche Schreibweisen wie „gonna“, „kinda“ oder „tho“ vor. Einige davon kommen in Monologen oder Dialogen vor; dadurch lassen sie sich leicht überprüfen.",
-        "weakWords": "Enthält allgemeine oder unbestimmte Wörter wie „vielleicht“, „irgendwie“, „Ding“ oder „scheint“. Diese können den Ton abmildern oder Raum für Zweifel lassen.",
-        "strongWords": "Zeigt lebhafte, präzise oder energiegeladene Wörter an. Nutzen Sie diese Funktion, um zu erkennen, an welchen Stellen der Text besonders ausdrucksstark ist."
+        "weakWords": "Enthält allgemeine oder unbestimmte Wörter wie „vielleicht“, „irgendwie“, „Ding“ oder „scheint“. Diese können den Ton abmildern oder Raum für Zweifel lassen."
       },
-      "flow": "Fluss",
-      "flowHint": "Anhand der folgenden Tabelle können Sie sehen, wie sich die Satzlänge im Text verändert.",
       "sentenceRhythmChartLabel": "Satzrhythmus Diagramm",
-      "sentenceRhythmBarLabel": "Satz {{index}}: {{wordCount}} Wörter, {{label}}",
-      "sentenceLabel": "Satz {{index}}",
       "noSentences": "Noch keine Sätze vorhanden.",
-      "noParagraphs": "Noch keine Absätze vorhanden.",
-      "paragraphDensityDotLabel": "Absatz {{index}}: {{label}}, {{wordCount}} Wörter",
-      "paragraphDensityTooltip": "Absatz {{index}} · {{label}} · {{wordCount}} Wörter",
-      "englishAnalysisUnavailable": "Für die ausgewählte Schreibsprache stehen keine spezifischen Regeln für den Satzanfang und die Lesbarkeit im Englischen zur Verfügung.",
-      "englishReadabilityUnavailable": "Englischspezifische Flesch- und Stilprüfungen sind für die ausgewählte Schreibsprache nicht verfügbar. Wiederholungen und Satzlänge werden weiterhin geprüft.",
-      "sentenceLengthLabels": {
-        "veryLong": "Sehr lang"
-      },
-      "sentenceLengthShare": "{{label}} sentences: {{percentage}}%",
-      "densityLabels": {
-        "simple": "Einfach",
-        "moderate": "Mittelmäßig",
-        "complex": "Komplex",
-        "dense": "Dicht"
-      },
-      "densityHelp": {
-        "simple": "1–25 Wörter. Wählen Sie diese Option, um alle einfachen Absätze zu markieren.",
-        "moderate": "26–60 Wörter. Wählen Sie diese Option aus, um alle Absätze mittlerer Länge zu markieren.",
-        "complex": "61–100 Wörter. Wählen Sie diese Option aus, um alle komplexen Absätze zu markieren.",
-        "dense": "101+ Wörter. Wählen Sie diese Option aus, um alle textreichen Absätze zu markieren."
-      },
-      "openerLabels": {
-        "dialogue": "Dialog",
-        "pronoun": "Pronomen",
-        "article": "Artikel",
-        "conjunction": "Konjunktion",
-        "preposition": "Präposition",
-        "adverb": "Adverb",
-        "properNoun": "Eigenname",
-        "other": "Sonstige"
-      },
-      "openerShare": "{{label}} sentence openers: {{percentage}}%",
-      "openerHelp": {
-        "dialogue": "Beginnt mit einem zitierten Dialog, der in gerade oder geschwungene Anführungszeichen gesetzt ist.",
-        "pronoun": "Beginnt mit einem Pronomen wie „sie“, „sie“, „es“ oder „dies“.",
-        "article": "Beginnt mit einem Artikel: „a“, „an“ oder „the“.",
-        "conjunction": "Beginnt mit einem Bindewort wie „und“, „aber“ oder „weil“.",
-        "preposition": "Beginnt mit einem Relativwort wie „unter“, „nahe“ oder „mit“.",
-        "adverb": "Beginnt mit einem bekannten Adverb oder einem Wort, das auf -ly endet.",
-        "properNoun": "Beginnt mit einem wahrscheinlich spezifischen Namen. Die Großschreibung allein wird nicht als ausreichender Beweis angesehen.",
-        "other": "Entspricht keinem der oben genannten Eröffnungsmuster."
-      },
-      "strengthLabels": {
-        "strong": "Einfaches Lesen",
-        "good": "Meistens einfach",
-        "needsPolish": "Nimmt Fokus",
-        "drafty": "Anspruchsvolles Lesen"
-      },
-      "readabilityLabels": {
-        "veryEasy": "Ganz einfach",
-        "easy": "Einfach",
-        "fairlyEasy": "Ziemlich einfach",
-        "plainEnglish": "Einfaches Englisch",
-        "fairlyDifficult": "Ziemlich schwierig",
-        "difficult": "Schwierig",
-        "veryDifficult": "Sehr schwierig"
-      },
-      "averageWords": "Durchschnittlich {{count}} Wörter",
-      "paragraphDensity": "Absatzdichte",
-      "structure": "Struktur",
-      "sentenceOpener": "Einleitung",
       "searchPlaceholder": "Suchbegriff...",
       "searchAriaLabel": "Verwendung von Suchbegriffen",
-      "saveWordAriaLabel": "Suchbegriff speichern",
-      "queryCount": "„{{word}}“ kommt {{count}} Mal vor",
-      "searchHelper": "Suchen Sie nach einem Wort oder wählen Sie ein gängiges Wort aus, um die Häufigkeit seiner Verwendung anzuzeigen.",
-      "frequentWords": "Häufige Wörter",
-      "savedWords": "Gespeicherte Wörter",
-      "noSavedWords": "Es wurden noch keine Wörter gespeichert.",
-      "removeSavedWord": "Gespeichertes Wort {{word}} entfernen",
-      "help": {
-        "vocabulary": "Die Wortvielfalt gibt an, wie viele neue, nicht alltägliche Wörter pro 100 Wörter vorkommen. Sie beschreibt die Struktur des Textes; es handelt sich dabei nicht um eine Qualitätsbewertung.",
-        "readability": "Ein grober Anhaltspunkt dafür, wie viel Aufwand das Lesen des Textes erfordern könnte, basierend auf quantifizierbaren Merkmalen wie Satzlänge, Wiederholungen, Passivkonstruktionen, Adverbien, fachspezifisch anmutenden Wörtern, vagen Begriffen und informeller Schreibweise. Ein anspruchsvoller Text ist nicht unbedingt schlechter; Zielgruppe, Gattung und Zweck spielen eine Rolle.",
-        "flow": "Jeder vertikale Balken steht für einen Satz, dessen Farbe von der Länge abhängt. Wählen Sie unten eine Länge aus, um alle entsprechenden Sätze im Editor hervorzuheben.",
-        "structure": "Die Dichte wird anhand der Wortanzahl pro Absatz ermittelt. Aufmacher verwenden einfache Wortlisten-Heuristiken, um zu ermitteln, wie Sätze beginnen."
-      },
-      "updatingProjectWords": "Projektvokabular wird aktualisiert…",
-      "projectWordsError": "Das Projektvokabular konnte nicht aktualisiert werden. Bearbeiten Sie das Dokument oder öffnen Sie Text Insights erneut, um es erneut zu versuchen."
+      "frequentWords": "Häufige Wörter"
     }
   }
 }

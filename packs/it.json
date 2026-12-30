@@ -3,8 +3,8 @@
   "locale": "it",
   "name": "Italian",
   "nativeName": "Italiano",
-  "version": "a48f5fcdb8ec-it",
-  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
+  "version": "28cec808f218-it",
+  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
   "resources": {
     "chronology": {
       "quickAdd": {
@@ -1985,122 +1985,24 @@
       "paragraphs": "Paragraphs",
       "textStats": "Text Stats",
       "showTextStats": "Show text stats",
-      "vocabulary": "Vocabulary",
-      "per100Words": "per 100 words",
-      "vocabularyHint": "For fiction, roughly 45-70 often reads natural. Lower can mean repetition or glue-heavy prose; higher can mean dense wording or synonym-chasing.",
-      "readabilitySummary": "Based on the items below. Demanding text may simply have longer sentences or specialist words.",
-      "fleschReference": "Flesch reference",
-      "fleschReferenceGuide": "Flesch reference guide",
-      "fleschReferenceHelp": "Flesch estimates reading ease from sentence length and syllables. Specialist words can lower the score, so compare it with the reader you are writing for.",
-      "readingEase": "Ease score",
-      "readingEaseHelp": "A 0-100 Flesch Reading Ease score. Higher usually means quicker to read; lower usually means denser.",
       "gradeLevel": "Grade level",
-      "gradeLevelHelp": "Flesch-Kincaid gives a rough US school grade based on sentence length and syllables. It is about density, not whether the passage is right for your audience.",
-      "noReadabilityIssues": "No reading effort items to show.",
       "readabilityIssues": {
         "adverbs": "Adverbs",
         "passiveVoice": "Passive voice",
-        "complexWording": "Complex wording",
         "hardSentences": "Long sentences",
-        "veryHardSentences": "Very long sentences",
         "wordRepetition": "Repeated words",
-        "characterRepetition": "Repeated sounds",
-        "badStyle": "Punctuation and slang",
-        "weakWords": "Vague words",
-        "strongWords": "Vivid words"
+        "weakWords": "Vague words"
       },
       "readabilityIssueHelp": {
-        "adverbs": "Shows adverbs and words ending in -ly. They can add nuance; if a line feels slow, check whether the verb already says enough.",
         "passiveVoice": "Shows likely passive voice, where something has an action done to it. This can be useful when the actor does not matter, and less clear when the actor should be named.",
-        "complexWording": "Shows very long words and a small list of complex words. Technical or science terms may belong here; check whether your reader will know them.",
-        "hardSentences": "Shows sentences of 20-24 words. Long sentences can work well; this helps you find places where readers may need more breath.",
-        "veryHardSentences": "Shows sentences of 25 words or more. These can suit complex action, reflection, or voice; they may just ask more from the reader.",
         "wordRepetition": "Shows repeated words close together. Repetition can create rhythm, emphasis, or a motif; this helps you spot it.",
-        "characterRepetition": "Shows neighbouring words with matching starts or endings. These echoes can add music, texture, or emphasis; this helps you notice clusters.",
-        "badStyle": "Shows repeated punctuation and informal spellings such as gonna, kinda, or tho. Some belong in voice or dialogue; this makes them easy to check.",
-        "weakWords": "Shows broad or uncertain words such as maybe, somewhat, thing, or seems. They can soften voice or leave room for doubt.",
-        "strongWords": "Shows vivid, precise, or energetic words. Use it to see where the writing has extra charge."
+        "weakWords": "Shows broad or uncertain words such as maybe, somewhat, thing, or seems. They can soften voice or leave room for doubt."
       },
-      "flow": "Flow",
-      "flowHint": "Use the chart below to see how sentence length varies across the text.",
       "sentenceRhythmChartLabel": "Sentence rhythm chart",
-      "sentenceRhythmBarLabel": "Sentence {{index}}: {{wordCount}} words, {{label}}",
-      "sentenceLabel": "Sentence {{index}}",
       "noSentences": "No sentences yet.",
-      "noParagraphs": "No paragraphs yet.",
-      "paragraphDensityDotLabel": "Paragraph {{index}}: {{label}}, {{wordCount}} words",
-      "paragraphDensityTooltip": "Paragraph {{index}} · {{label}} · {{wordCount}} words",
-      "englishAnalysisUnavailable": "English-specific sentence opener and readability rules are unavailable for the selected writing language.",
-      "englishReadabilityUnavailable": "English-specific Flesch and style checks are unavailable for the selected writing language. Repetition and sentence length are still checked.",
-      "sentenceLengthLabels": {
-        "veryLong": "Very long"
-      },
-      "densityLabels": {
-        "simple": "Simple",
-        "moderate": "Moderate",
-        "complex": "Complex",
-        "dense": "Dense"
-      },
-      "densityHelp": {
-        "simple": "1–25 words. Select to highlight all simple paragraphs.",
-        "moderate": "26–60 words. Select to highlight all moderate paragraphs.",
-        "complex": "61–100 words. Select to highlight all complex paragraphs.",
-        "dense": "101+ words. Select to highlight all dense paragraphs."
-      },
-      "openerLabels": {
-        "dialogue": "Dialogue",
-        "pronoun": "Pronoun",
-        "article": "Article",
-        "conjunction": "Conjunction",
-        "preposition": "Preposition",
-        "adverb": "Adverb",
-        "properNoun": "Proper noun",
-        "other": "Other"
-      },
-      "openerHelp": {
-        "dialogue": "Starts with quoted dialogue using straight or curly quote marks.",
-        "pronoun": "Starts with a pronoun, such as she, they, it, or this.",
-        "article": "Starts with an article: a, an, or the.",
-        "conjunction": "Starts with a joining word, such as and, but, or because.",
-        "preposition": "Starts with a relationship word, such as under, near, or with.",
-        "adverb": "Starts with a known adverb or a word ending in -ly.",
-        "properNoun": "Starts with a likely specific name. Capitalisation alone is not treated as enough evidence.",
-        "other": "Does not match one of the opener patterns above."
-      },
-      "strengthLabels": {
-        "strong": "Easy read",
-        "good": "Mostly easy",
-        "needsPolish": "Takes focus",
-        "drafty": "Demanding read"
-      },
-      "readabilityLabels": {
-        "veryEasy": "Very easy",
-        "easy": "Easy",
-        "fairlyEasy": "Fairly easy",
-        "plainEnglish": "Plain English",
-        "fairlyDifficult": "Fairly difficult",
-        "difficult": "Difficult",
-        "veryDifficult": "Very difficult"
-      },
-      "averageWords": "Avg {{count}} words",
-      "paragraphDensity": "Paragraph Density",
-      "structure": "Structure",
-      "sentenceOpener": "Sentence Opener",
       "searchPlaceholder": "Search word...",
       "searchAriaLabel": "Search word usage",
-      "saveWordAriaLabel": "Save searched word",
-      "queryCount": "\"{{word}}\" appears {{count}} times",
-      "searchHelper": "Search or pick a common word to see its usage count.",
-      "frequentWords": "Frequent words",
-      "savedWords": "Saved words",
-      "noSavedWords": "No saved words yet.",
-      "removeSavedWord": "Remove saved word {{word}}",
-      "help": {
-        "vocabulary": "Word variety estimates how many fresh, non-common words appear per 100 words. It describes texture; it is not a quality score.",
-        "readability": "A rough guide to how much effort the text may take to read, based on countable patterns such as sentence length, repetition, passive voice, adverbs, specialist-looking words, vague words, and informal spellings. Demanding text is not necessarily worse; audience, genre, and purpose matter.",
-        "flow": "Each vertical bar is a sentence, coloured by length. Select a length below to highlight every matching sentence in the editor.",
-        "structure": "Density is based on words per paragraph. Openers use lightweight word-list heuristics for how sentences begin."
-      }
+      "frequentWords": "Frequent words"
     }
   }
 }

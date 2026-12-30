@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "French",
   "nativeName": "Français",
-  "version": "a48f5fcdb8ec-fr",
-  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
+  "version": "28cec808f218-fr",
+  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -3717,137 +3717,24 @@
       "textStats": "Stats du texte",
       "statsLoadFailed": "Could not load text statistics.",
       "showTextStats": "Afficher les stats de texte",
-      "vocabulary": "Vocabulaire",
-      "per100Words": "pour 100 mots",
-      "freshWordsPer100": "fresh words per 100",
-      "typicalFictionRange": "Typical fiction: 45–70",
-      "clearSearch": "Clear search",
-      "highlightingLabel": "Highlighting",
-      "highlightSentenceBucket": "{{label}} sentences",
-      "highlightDensity": "{{label}} paragraphs",
-      "highlightOpener": "{{label}} openers",
-      "highlightParagraph": "Paragraph #{{index}}",
-      "clearHighlight": "Clear",
-      "sentenceCount_one": "{{count}} sentence",
-      "sentenceCount_other": "{{count}} sentences",
-      "vocabularyHint": "Pour la fiction, 45-70 sonne souvent naturel. En dessous peut signifier des répétitions ou prose trop liée ; au-dessus : un style dense ou recherche de synonymes.",
-      "readabilitySummary": "Basé sur les éléments ci-dessous. Un texte exigeant peut simplement avoir des phrases plus longues ou du vocabulaire spécialisé.",
-      "fleschReference": "Référence Flesch",
-      "fleschReferenceGuide": "Guide de référence Flesch",
-      "fleschReferenceHelp": "Flesch estime la facilité de lecture selon la longueur des phrases et le nombre de syllabes. Le vocabulaire spécialisé peut faire baisser le score, donc compare-le au public visé.",
-      "readingEase": "Score de Facilité",
-      "readingEaseHelp": "Un score de facilité de lecture Flesch de 0 à 100. Plus il est élevé, plus la lecture est rapide ; plus il est bas, plus le texte est dense.",
       "gradeLevel": "Niveau scolaire",
-      "gradeLevelHelp": "Flesch-Kincaid estime le niveau scolaire US selon la longueur des phrases et le nombre de syllabes. C'est une mesure de densité, pas de pertinence pour ton public.",
-      "noReadabilityIssues": "Aucun élément d'effort de lecture à afficher.",
       "readabilityIssues": {
         "adverbs": "Adverbes",
         "passiveVoice": "Voix passive",
-        "complexWording": "Formulation complexe",
         "hardSentences": "Phrases longues",
-        "veryHardSentences": "Phrases très longues",
         "wordRepetition": "Mots répétés",
-        "characterRepetition": "Sons répétés",
-        "badStyle": "Ponctuation et argot",
-        "weakWords": "Mots vagues",
-        "strongWords": "Mots percutants"
+        "weakWords": "Mots vagues"
       },
       "readabilityIssueHelp": {
-        "adverbs": "Anglais : Affiche les adverbes et les mots en -ly. Ils peuvent apporter de la nuance ; si une phrase semble lente, vérifie si le verbe ne suffit pas déjà.",
         "passiveVoice": "Affiche les tournures probablement passives, où le sujet subit l'action plutôt que de l'accomplir. Utile quand l'auteur importe peu, moins clair sinon.",
-        "complexWording": "Affiche les mots très longs et une courte liste de mots complexes. Les termes techniques ou scientifiques peuvent en faire partie ; vérifie si ton lecteur les connaît.",
-        "hardSentences": "Affiche les phrases de 20 à 24 mots. Les phrases longues peuvent bien fonctionner ; ceci t'aide à repérer où le lecteur pourrait avoir besoin de souffler.",
-        "veryHardSentences": "Affiche les phrases de 25 mots ou plus. Elles peuvent convenir à l'action complexe, la réflexion ou une voix narrative marquée ; elles demandent un peu plus au lecteur.",
         "wordRepetition": "Affiche les mots répétés à proximité les uns des autres. La répétition peut créer du rythme, de l'emphase ou un motif ; ceci t'aide à la repérer.",
-        "characterRepetition": "Affiche les mots voisins qui commencent ou finissent de façon similaire. Ces échos peuvent apporter de la musicalité, de la texture ou de l'emphase ; ceci t'aide à repérer les regroupements.",
-        "badStyle": "Anglais : Affiche la ponctuation répétée et les orthographes familières comme gonna, kinda ou tho. Certaines ont leur place dans une voix narrative ou un dialogue.",
-        "weakWords": "Anglais : Affiche les mots vagues comme maybe, somewhat, thing ou seems. Ils peuvent adoucir le ton ou laisser place au doute.",
-        "strongWords": "Anglais : Affiche les mots percutants, précis ou énergiques. Utilise-le pour repérer où l'écriture gagne en intensité."
+        "weakWords": "Anglais : Affiche les mots vagues comme maybe, somewhat, thing ou seems. Ils peuvent adoucir le ton ou laisser place au doute."
       },
-      "flow": "Fluidité",
-      "flowHint": "Utilisez le graphique ci-dessous pour voir comment la longueur de la phrase varie d'un texte à l'autre.",
       "sentenceRhythmChartLabel": "Graphique rythmique des phrases",
-      "sentenceRhythmBarLabel": "Phrase {{index}}: {{wordCount}} mots, {{label}}",
-      "sentenceLabel": "Phrase {{index}}",
       "noSentences": "Pas encore de phrases.",
-      "noParagraphs": "Pas encore de paragraphes.",
-      "paragraphDensityDotLabel": "Paragraphe {{index}}: {{label}}, {{wordCount}} mots",
-      "paragraphDensityTooltip": "Paragraphe {{index}} · {{label}} · {{wordCount}} mots",
-      "englishAnalysisUnavailable": "Les règles de début de phrase et de lisibilité spécifiques à l'anglais ne sont pas disponibles pour la langue d'écriture sélectionnée.",
-      "englishReadabilityUnavailable": "Les vérifications Flesch et de style spécifiques à l'anglais ne sont pas disponibles pour la langue d'écriture sélectionnée. La répétition et la longueur des phrases restent vérifiées.",
-      "sentenceLengthLabels": {
-        "veryLong": "Très long"
-      },
-      "sentenceLengthShare": "{{label}} sentences: {{percentage}}%",
-      "densityLabels": {
-        "simple": "Simple",
-        "moderate": "Modéré",
-        "complex": "Complexe",
-        "dense": "Dense"
-      },
-      "densityHelp": {
-        "simple": "1-25 mots. Sélectionne pour surligner tous les paragraphes simples.",
-        "moderate": "26–60 mots. Sélectionne pour surligner tous les paragraphes modérés.",
-        "complex": "61-100 mots. Sélectionne pour surligner tous les paragraphes complexes.",
-        "dense": "101– mots. Sélectionne pour surligner tous les paragraphes denses."
-      },
-      "openerLabels": {
-        "dialogue": "Dialogue",
-        "pronoun": "Pronoms",
-        "article": "Article",
-        "conjunction": "Conjonction",
-        "preposition": "Préposition",
-        "adverb": "Adverbe",
-        "properNoun": "Noms propres",
-        "other": "Autres"
-      },
-      "openerShare": "{{label}} sentence openers: {{percentage}}%",
-      "openerHelp": {
-        "dialogue": "Commence par un dialogue entre guillemets, droits ou courbes.",
-        "pronoun": "Commence par un pronom, comme she, they, it ou this.",
-        "article": "Commence par un article : a, an ou the.",
-        "conjunction": "Commence par un mot d'association, comme and, but, ou because.",
-        "preposition": "Commence par un mot de relation, comme en under, near ou with.",
-        "adverb": "Commence par un adverbe connu ou un mot se terminant par -ly.",
-        "properNoun": "Commence probablement par un nom propre. La majuscule seule n'est pas considérée comme une preuve suffisante.",
-        "other": "Ne correspond à aucun des modèles de début de phrase ci-dessus."
-      },
-      "strengthLabels": {
-        "strong": "Facile à lire",
-        "good": "Plutôt facile",
-        "needsPolish": "Prend de la concentration",
-        "drafty": "Lecture exigeante"
-      },
-      "readabilityLabels": {
-        "veryEasy": "Très facile",
-        "easy": "Facile",
-        "fairlyEasy": "Plutôt facile",
-        "plainEnglish": "Français simple",
-        "fairlyDifficult": "Plutôt difficile",
-        "difficult": "Difficile",
-        "veryDifficult": "Très difficile"
-      },
-      "averageWords": "Moy. {{count}} mots",
-      "paragraphDensity": "Densité de paragraphe",
-      "structure": "Structure",
-      "sentenceOpener": "Ouverture de phrase",
       "searchPlaceholder": "Rechercher un mot...",
       "searchAriaLabel": "Search word usage",
-      "saveWordAriaLabel": "Enregistrer le mot recherché",
-      "queryCount": "\"{{word}}\" apparaît {{count}} fois",
-      "searchHelper": "Recherche ou choisis un mot courant pour voir son nombre d'occurrences.",
-      "frequentWords": "Mots fréquents",
-      "savedWords": "Mots enregistrés",
-      "noSavedWords": "Pas de mots enregistrés.",
-      "removeSavedWord": "Supprimer le mot enregistré {{word}}",
-      "help": {
-        "vocabulary": "La diversité lexicale estime le nombre de mots nouveaux et peu courants pour 100 mots. Elle décrit la texture du texte, ce n'est pas un score de qualité.",
-        "readability": "Une estimation approximative de l'effort de lecture que le texte peut demander, basée sur des éléments mesurables comme la longueur des phrases, la répétition, la voix passive, les adverbes, les mots vagues et les orthographes familières. Un texte exigeant n'est pas forcément moins bon : le public et le genre comptent.",
-        "flow": "Chaque barre verticale représente une phrase, colorée selon sa longueur. Sélectionne une longueur ci-dessous pour surligner toutes les phrases correspondantes dans l'éditeur.",
-        "structure": "La densité est calculée à partir du nombre de mots par paragraphe. Les débuts de phrase utilisent des heuristiques légères basées sur des listes de mots."
-      },
-      "updatingProjectWords": "Mise à jour du vocabulaire du projet…",
-      "projectWordsError": "Le vocabulaire du projet n'a pas pu être mis à jour. Modifie le document ou rouvre les indices de texte pour réessayer."
+      "frequentWords": "Mots fréquents"
     }
   }
 }

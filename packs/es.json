@@ -3,8 +3,8 @@
   "locale": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "a48f5fcdb8ec-es",
-  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
+  "version": "28cec808f218-es",
+  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -3717,137 +3717,24 @@
       "textStats": "Estadísticas de texto",
       "statsLoadFailed": "No se han podido cargar las estadísticas de texto.",
       "showTextStats": "Mostrar estadísticas de texto",
-      "vocabulary": "Vocabulario",
-      "per100Words": "cada 100 palabras",
-      "freshWordsPer100": "palabras nuevas por cada 100",
-      "typicalFictionRange": "Ficción habitual: 45-70",
-      "clearSearch": "Borrar búsqueda",
-      "highlightingLabel": "Resaltado",
-      "highlightSentenceBucket": "Oraciones: {{label}}",
-      "highlightDensity": "Párrafos: {{label}}",
-      "highlightOpener": "Comienzos con {{label}}",
-      "highlightParagraph": "Párrafo #{{index}}",
-      "clearHighlight": "Borrar",
-      "sentenceCount_one": "{{count}} oración",
-      "sentenceCount_other": "{{count}} oraciones",
-      "vocabularyHint": "Para la ficción, cerca de 45-70 generalmente se lee natural; por debajo puede significar repetición o prosa pesada; más alto puede significar terminología densa o abuso de sinónimos.",
-      "readabilitySummary": "Basado en los elementos de abajo. La exigencia de texto puede simplemente tener oraciones más largas o palabras especializadas.",
-      "fleschReference": "Referencia de Flesch",
-      "fleschReferenceGuide": "Guía de referencia de Flesch",
-      "fleschReferenceHelp": "Flesch calcula la facilidad de lectura a partir de la longitud de las frases y el número de sílabas. Los términos especializados pueden reducir la puntuación, así que compárala con el lector al que te diriges.",
-      "readingEase": "Puntuación de facilidad",
-      "readingEaseHelp": "Una puntuación de 0 a 100 en la escala de facilidad de lectura de Flesch. Una puntuación más alta suele indicar que el texto se lee más rápido; una puntuación más baja, que es más denso.",
       "gradeLevel": "Nivel de grado",
-      "gradeLevelHelp": "El índice de Flesch-Kincaid ofrece una estimación aproximada del nivel escolar estadounidense basándose en la longitud de las frases y el número de sílabas. Se trata de una medida de densidad, no de si el texto es adecuado para tu público.",
-      "noReadabilityIssues": "No hay elementos de esfuerzo de lectura para mostrar.",
       "readabilityIssues": {
         "adverbs": "Adverbios",
         "passiveVoice": "Voz pasiva",
-        "complexWording": "Redacción compleja",
         "hardSentences": "Oraciones largas",
-        "veryHardSentences": "Oraciones muy largas",
         "wordRepetition": "Palabras repetidas",
-        "characterRepetition": "Sonidos repetidos",
-        "badStyle": "Puntuación y jerga",
-        "weakWords": "Palabras imprecisas",
-        "strongWords": "Palabras vívidas"
+        "weakWords": "Palabras imprecisas"
       },
       "readabilityIssueHelp": {
-        "adverbs": "Muestra los adverbios y las palabras que terminan en -ly. Pueden aportar matices; si una frase resulta lenta, comprueba si el verbo ya dice lo suficiente.",
         "passiveVoice": "Indica una voz pasiva probable en la que se realiza una acción sobre algo. Esto puede resultar útil cuando el agente no es relevante, y resulta menos claro cuando conviene nombrar al agente.",
-        "complexWording": "Muestra palabras muy largas y una pequeña lista de palabras complejas. Los términos técnicos o científicos pueden pertenecer aquí; comprueba si tu lector los conocerá.",
-        "hardSentences": "Muestra frases de 20 a 24 palabras. Las oraciones largas pueden funcionar bien; esto te ayuda a encontrar lugares donde los lectores pueden necesitar un respiro.",
-        "veryHardSentences": "Muestra oraciones de 25 palabras o más, que pueden adaptarse a una acción compleja, reflexión o voz; pueden pedir más al lector.",
         "wordRepetition": "Muestra palabras repetidas cercanas. La repetición puede crear ritmo, énfasis o un motivo; esto te ayuda a detectarlo.",
-        "characterRepetition": "Muestra palabras vecinas con inicios o finales coincidentes. Estos ecos pueden añadir música, textura o enfatizar; esto le ayuda a notar grupos.",
-        "badStyle": "Muestra puntuación repetida y ortografías informales como gonna, kinda o tho. Algunos pertenecen a la voz o apuesta; esto hace que sean fáciles de comprobar.",
-        "weakWords": "Muestra palabras amplias o inciertas como tal vez, algo, cosa o parece. Pueden suavizar la voz o dejar espacio para la duda.",
-        "strongWords": "Muestra palabras vívidas, precisas o energéticas. Úsalas para ver donde la escritura tiene una carga extra."
+        "weakWords": "Muestra palabras amplias o inciertas como tal vez, algo, cosa o parece. Pueden suavizar la voz o dejar espacio para la duda."
       },
-      "flow": "Fluidez",
-      "flowHint": "Utilice el gráfico de abajo para ver cómo la longitud de la frase varía según el texto.",
       "sentenceRhythmChartLabel": "Tabla de ritmo de oración",
-      "sentenceRhythmBarLabel": "Oración {{index}}: {{wordCount}} palabras, {{label}}",
-      "sentenceLabel": "Oración {{index}}",
       "noSentences": "Todavía no hay oraciones.",
-      "noParagraphs": "Todavía no hay párrafos.",
-      "paragraphDensityDotLabel": "Párrafo {{index}}: {{label}}, {{wordCount}} palabras",
-      "paragraphDensityTooltip": "Párrafo {{index}} · {{label}} · {{wordCount}} palabras",
-      "englishAnalysisUnavailable": "Las reglas de legibilidad y apertura de sentencias específicas del inglés no están disponibles para el idioma de escritura seleccionado.",
-      "englishReadabilityUnavailable": "Las comprobaciones de Flesch y de estilo específicas para el inglés no están disponibles para el idioma de redacción seleccionado. No obstante, se siguen comprobando las repeticiones y la longitud de las frases.",
-      "sentenceLengthLabels": {
-        "veryLong": "Muy larga"
-      },
-      "sentenceLengthShare": "Oraciones {{label}}: {{percentage}}%",
-      "densityLabels": {
-        "simple": "Simple",
-        "moderate": "Moderada",
-        "complex": "Compleja",
-        "dense": "Densa"
-      },
-      "densityHelp": {
-        "simple": "1–25 palabras. Seleccione para resaltar todos los párrafos simples.",
-        "moderate": "26–60 palabras. Seleccione para resaltar todos los párrafos moderados.",
-        "complex": "61–100 palabras. Seleccione para resaltar todos los párrafos complejos.",
-        "dense": "Más de 101 palabras. Seleccione para resaltar todos los párrafos densos."
-      },
-      "openerLabels": {
-        "dialogue": "Diálogo",
-        "pronoun": "Pronombre",
-        "article": "Artículo",
-        "conjunction": "Conjunción",
-        "preposition": "Preposición",
-        "adverb": "Adverbio",
-        "properNoun": "Nombre propio",
-        "other": "Otro"
-      },
-      "openerShare": "Inicios de oración {{label}}: {{percentage}}%",
-      "openerHelp": {
-        "dialogue": "Comienza con el diálogo citado usando comillas rectas o de curva.",
-        "pronoun": "Comienza con un pronombre, como ella, ella, él, o esto.",
-        "article": "Comienza por un artículo: a, an, o el.",
-        "conjunction": "Comienza con una palabra de unión, como y, pero o por qué.",
-        "preposition": "Comienza con una palabra de relación, como debajo, cerca, o con.",
-        "adverb": "Comienza con un adverbio conocido o una palabra que termina en -ly.",
-        "properNoun": "Comienza con un probable nombre específico. La capitalización por sí sola no es tratada como evidencia suficiente.",
-        "other": "No coincide con uno de los patrones de apertura anteriores."
-      },
-      "strengthLabels": {
-        "strong": "Lectura fácil",
-        "good": "Mayormente fácil",
-        "needsPolish": "Necesita focalizarse",
-        "drafty": "Lectura exigente"
-      },
-      "readabilityLabels": {
-        "veryEasy": "Muy fácil",
-        "easy": "Fácil",
-        "fairlyEasy": "Relativamente fácil",
-        "plainEnglish": "Inglés simple",
-        "fairlyDifficult": "Relativamente difícil",
-        "difficult": "Difícil",
-        "veryDifficult": "Muy difícil"
-      },
-      "averageWords": "Promedio {{count}} palabras",
-      "paragraphDensity": "Densidad de párrafo",
-      "structure": "Estructura",
-      "sentenceOpener": "Apertura de oración",
       "searchPlaceholder": "Buscar palabra...",
       "searchAriaLabel": "Buscar uso de palabras",
-      "saveWordAriaLabel": "Guardar palabra buscada",
-      "queryCount": "\"{{word}}\" aparece {{count}} veces",
-      "searchHelper": "Busca o elige una palabra común para ver su número de uso.",
-      "frequentWords": "Palabras frecuentes",
-      "savedWords": "Palabras vívidas",
-      "noSavedWords": "Todavía no hay palabras guardadas.",
-      "removeSavedWord": "Eliminar la palabra guardada {{word}}",
-      "help": {
-        "vocabulary": "La variedad de palabras calcula cuántas palabras nuevas poco comunes aparecen por cada 100 palabras. Describe la textura; no es una puntuación de calidad.",
-        "readability": "Una guía aproximada del esfuerzo que puede suponer la lectura del texto, basada en patrones cuantificables como la longitud de las frases, las repeticiones, la voz pasiva, los adverbios, los términos que parecen especializados, las palabras ambiguas y las grafías informales. Un texto exigente no es necesariamente peor; el público, el género y la finalidad son factores importantes.",
-        "flow": "Cada barra vertical es una oración, coloreada por la longitud. Seleccione una longitud debajo para resaltar cada frase coincidente en el editor.",
-        "structure": "La densidad se calcula en función del número de palabras por párrafo. Las aperturas utilizan heurísticas sencillas basadas en listas de palabras para determinar cómo comienzan las frases."
-      },
-      "updatingProjectWords": "Actualizando vocabulario del proyecto…",
-      "projectWordsError": "No se ha podido actualizar el vocabulario del proyecto. Edita el documento o vuelve a abrir Text Insights para reintentarlo."
+      "frequentWords": "Palabras frecuentes"
     }
   }
 }

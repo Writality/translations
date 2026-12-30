@@ -3,8 +3,8 @@
   "locale": "pt",
   "name": "Portuguese",
   "nativeName": "Português",
-  "version": "a48f5fcdb8ec-pt",
-  "sourceRevision": "a48f5fcdb8ec23e0db5baa2442dd6f9b46c9dba1",
+  "version": "28cec808f218-pt",
+  "sourceRevision": "28cec808f21803fabf1b70ee1e0ff245f77a36d0",
   "resources": {
     "chronology": {
       "eventPreview": {
@@ -3717,137 +3717,24 @@
       "textStats": "Estatísticas do texto",
       "statsLoadFailed": "Could not load text statistics.",
       "showTextStats": "Exibir estatísticas do texto",
-      "vocabulary": "Vocabulário",
-      "per100Words": "por 100 palavras",
-      "freshWordsPer100": "fresh words per 100",
-      "typicalFictionRange": "Typical fiction: 45–70",
-      "clearSearch": "Clear search",
-      "highlightingLabel": "Highlighting",
-      "highlightSentenceBucket": "{{label}} sentences",
-      "highlightDensity": "{{label}} paragraphs",
-      "highlightOpener": "{{label}} openers",
-      "highlightParagraph": "Paragraph #{{index}}",
-      "clearHighlight": "Clear",
-      "sentenceCount_one": "{{count}} sentence",
-      "sentenceCount_other": "{{count}} sentences",
-      "vocabularyHint": "Na ficção, entre 45-70 flui melhor. Menos indica repetição ou excesso de conectivos; mais indica texto denso ou caça a sinônimos.",
-      "readabilitySummary": "Com base nos itens abaixo. Textos exigentes podem ter frases longas ou termos técnicos.",
-      "fleschReference": "Referência Flesch",
-      "fleschReferenceGuide": "Guia de referência Flesch",
-      "fleschReferenceHelp": "O Flesch avalia a leitura pelas sílabas e tamanho das frases. Termos técnicos baixam a nota, então compare com o seu público-alvo.",
-      "readingEase": "Pontuação de facilidade",
-      "readingEaseHelp": "Pontuação Flesch de 0 a 100. Notas maiores indicam leitura rápida; menores indicam texto denso.",
       "gradeLevel": "Nível de escolaridade",
-      "gradeLevelHelp": "O Flesch-Kincaid estima a série escolar americana por sílabas e frases. Avalia a densidade, não se o texto é adequado ao seu público.",
-      "noReadabilityIssues": "Nenhum item do esforço de leitura para mostrar.",
       "readabilityIssues": {
         "adverbs": "Advérbios",
         "passiveVoice": "Voz passiva",
-        "complexWording": "Palavras complexas",
         "hardSentences": "Frases longas",
-        "veryHardSentences": "Frases muito longas",
         "wordRepetition": "Palavras repetidas",
-        "characterRepetition": "Sons repetidos",
-        "badStyle": "Pontuação e gíria",
-        "weakWords": "Palavras vagas",
-        "strongWords": "Palavras vívidas"
+        "weakWords": "Palavras vagas"
       },
       "readabilityIssueHelp": {
-        "adverbs": "Mostra advérbios terminados em -mente. Dão nuance; se o ritmo estiver lento, veja se o verbo já basta.",
         "passiveVoice": "Mostra a voz passiva, em que o sujeito sofre a ação. Útil quando quem age não importa; menos claro se o autor da ação deve ser nomeado.",
-        "complexWording": "Mostra palavras longas ou complexas. Termos técnicos ou científicos podem se incluir aqui; avalie se o seu leitor os conhece.",
-        "hardSentences": "Mostra frases com 20-24 palavras. Frases longas podem funcionar bem; isso ajuda a achar onde o leitor precisa de fôlego.",
-        "veryHardSentences": "Mostra frases com 25 palavras ou mais. Adequadas para ações complexas, reflexões ou voz; elas exigem mais do leitor.",
         "wordRepetition": "Mostra palavras repetidas próximas. A repetição cria ritmo, ênfase ou motivo; isso ajuda você a encontrá-las.",
-        "characterRepetition": "Mostra palavras próximas com sons ou finais parecidos. Esses ecos trazem música e textura; ajuda a notar blocos.",
-        "badStyle": "Mostra pontuação repetida e grafias informais (como 'pra' ou 'tá'). Comuns em diálogos e voz; ajuda a revisá-los.",
-        "weakWords": "Mostra palavras vagas ou incertas (talvez, algo, parece). Elas podem suavizar a voz narrativa ou deixar margem para dúvida.",
-        "strongWords": "Mostra palavras vívidas, precisas ou enérgicas. Use para ver onde o texto tem mais força."
+        "weakWords": "Mostra palavras vagas ou incertas (talvez, algo, parece). Elas podem suavizar a voz narrativa ou deixar margem para dúvida."
       },
-      "flow": "Fluxo",
-      "flowHint": "Use o gráfico abaixo para ver como o comprimento da frase varia no texto.",
       "sentenceRhythmChartLabel": "Gráfico de ritmo da frase",
-      "sentenceRhythmBarLabel": "Frase {{index}}: {{wordCount}} palavras, {{label}}",
-      "sentenceLabel": "Frase {{index}}",
       "noSentences": "Ainda não há frases.",
-      "noParagraphs": "Ainda não há parágrafos.",
-      "paragraphDensityDotLabel": "Parágrafo {{index}}: {{label}}, {{wordCount}} palavras",
-      "paragraphDensityTooltip": "Parágrafo {{index}} · {{label}} · {{wordCount}} palavras",
-      "englishAnalysisUnavailable": "As regras de legibilidade e de início de frase específicas do inglês não estão disponíveis para o idioma selecionado.",
-      "englishReadabilityUnavailable": "Análises de estilo e Flesch do inglês estão indisponíveis para este idioma. Repetição e tamanho de frase continuam ativos.",
-      "sentenceLengthLabels": {
-        "veryLong": "Muito longo"
-      },
-      "sentenceLengthShare": "{{label}} sentences: {{percentage}}%",
-      "densityLabels": {
-        "simple": "Simples",
-        "moderate": "Moderado",
-        "complex": "Complexo",
-        "dense": "Denso"
-      },
-      "densityHelp": {
-        "simple": "1–25 palavras. Selecione para destacar todos os parágrafos simples.",
-        "moderate": "26–60 palavras. Selecione para destacar todos os parágrafos moderados.",
-        "complex": "61-100 palavras. Selecione para destacar todos os parágrafos complexos.",
-        "dense": "101+ palavras. Selecione para destacar todos os parágrafos densos."
-      },
-      "openerLabels": {
-        "dialogue": "Diálogo",
-        "pronoun": "Pronome",
-        "article": "Artigo",
-        "conjunction": "Conjunção",
-        "preposition": "Preposição",
-        "adverb": "Advérbio",
-        "properNoun": "Substantivos próprios",
-        "other": "Outros"
-      },
-      "openerShare": "{{label}} sentence openers: {{percentage}}%",
-      "openerHelp": {
-        "dialogue": "Começa com diálogo entre aspas retas ou curvas.",
-        "pronoun": "Começa com pronome, tais como ela, eles, ele ou este.",
-        "article": "Começa com um artigo: um, uma, o, a.",
-        "conjunction": "Começa com uma palavra de junção, como e, mas, ou porquê.",
-        "preposition": "Começa com uma palavra de relacionamento, como abaixo, perto ou com.",
-        "adverb": "Começa com um advérbio conhecido ou uma palavra terminada em -mente.",
-        "properNoun": "Começa com provável nome próprio. Apenas o uso de maiúsculas não é evidência suficiente.",
-        "other": "Não corresponde a um dos padrões de abertura acima."
-      },
-      "strengthLabels": {
-        "strong": "Leitura fácil",
-        "good": "Praticamente fácil",
-        "needsPolish": "Requer foco",
-        "drafty": "Leitura exigente"
-      },
-      "readabilityLabels": {
-        "veryEasy": "Muito fácil",
-        "easy": "Fácil",
-        "fairlyEasy": "Bastante fácil",
-        "plainEnglish": "Inglês simples",
-        "fairlyDifficult": "Bastante difícil",
-        "difficult": "Difícil",
-        "veryDifficult": "Muito difícil"
-      },
-      "averageWords": "{{count}} palavras/média",
-      "paragraphDensity": "Densidade do parágrafo",
-      "structure": "Estrutura",
-      "sentenceOpener": "Abridor de frase",
       "searchPlaceholder": "Pesquisar palavra...",
       "searchAriaLabel": "Pesquisar uso de palavra",
-      "saveWordAriaLabel": "Salvar palavra pesquisada",
-      "queryCount": "\"{{word}}\" aparece {{count}} vezes",
-      "searchHelper": "Busque ou escolha uma palavra comum para ver sua contagem de uso.",
-      "frequentWords": "Palavras frequentes",
-      "savedWords": "Palavras salvas",
-      "noSavedWords": "Ainda não há palavras salvas.",
-      "removeSavedWord": "Remover palavra salva {{word}}",
-      "help": {
-        "vocabulary": "A variedade lexical estima quantas palavras novas e incomuns aparecem a cada 100 palavras. Descreve a textura do texto; não é uma nota de qualidade.",
-        "readability": "Um guia aproximado do esforço de leitura do texto, baseado em padrões quantificáveis como comprimento das frases, repetição, voz passiva, advérbios, termos técnicos, palavras vagas e grafias informais. Um texto exigente não é necessariamente pior; o público, o gênero e o propósito importam.",
-        "flow": "Cada barra vertical é uma frase, colorida por comprimento. Selecione um tamanho abaixo para destacar as frases correspondentes no editor.",
-        "structure": "Densidade baseada em palavras por parágrafo. Inícios de frase usam listas de palavras para analisar como as frases começam."
-      },
-      "updatingProjectWords": "Updating project vocabulary…",
-      "projectWordsError": "Project vocabulary could not be updated. Edit the document or reopen Text Insights to retry."
+      "frequentWords": "Palavras frequentes"
     }
   }
 }
